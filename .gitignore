@@ -1,0 +1,7 @@
+# kept locally, not published
+Source material/
+.claude/
+.DS_Store
+__pycache__/
+src/banned.txt
+*.zip

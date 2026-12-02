@@ -1,0 +1,69 @@
+<!--
+title: Door studio
+description: Design a solid wooden door in 3D: choose a design, one of eight woods, a finish and the hardware, open it, then add it to your quote list with D.S. Doors.
+nav: studio
+-->
+<section class="studio" data-studio>
+  <div class="studio-stage" data-door3d="studio" aria-label="Your door in 3D. Drag to turn it.">
+    <img class="d3-fallback" src="assets/doors/dsw-459b.webp" alt="A solid wooden panel door" data-eager>
+    <div class="st-overlay">
+      <span class="label no-line">Door studio</span>
+      <p class="st-title" data-st-title>Six-panel door in Nagpur teak</p>
+      <p class="st-dims mono">2134 × 914 × 42 mm · single leaf</p>
+    </div>
+    <div class="st-tools">
+      <button type="button" class="st-tool" data-d3-open aria-pressed="false"><span class="o1">Open</span><span class="o2">Close</span></button>
+      <button type="button" class="st-tool" data-d3-light aria-pressed="false"><span class="o1">Evening light</span><span class="o2">Daylight</span></button>
+      <button type="button" class="st-tool" data-d3-reset>Front view</button>
+    </div>
+    <p class="d3-hint mono" aria-hidden="true">Drag to turn · Pinch or scroll to zoom</p>
+  </div>
+  <aside class="studio-panel" aria-label="Choose your door">
+    <div class="sp-group">
+      <h2 class="sp-h">Design</h2>
+      <div class="sp-designs" role="radiogroup" aria-label="Design" data-st-designs>
+        <button type="button" role="radio" aria-checked="true" data-design="sixpanel" data-family="panel"><svg viewBox="0 0 30 60" aria-hidden="true"><rect x="1" y="1" width="28" height="58"/><rect x="5" y="5" width="9" height="13"/><rect x="16" y="5" width="9" height="13"/><rect x="5" y="22" width="9" height="16"/><rect x="16" y="22" width="9" height="16"/><rect x="5" y="42" width="9" height="13"/><rect x="16" y="42" width="9" height="13"/></svg><span>Six-panel</span></button>
+        <button type="button" role="radio" aria-checked="false" data-design="wave" data-family="designer"><svg viewBox="0 0 30 60" aria-hidden="true"><rect x="1" y="1" width="28" height="58"/><path d="M8 6c8 10-6 18 2 28s-6 16 2 20M15 6c8 10-6 18 2 28s-6 16 2 20M22 6c8 10-6 18 2 28s-6 16 2 20"/></svg><span>CNC wave</span></button>
+        <button type="button" role="radio" aria-checked="false" data-design="arch" data-family="carved"><svg viewBox="0 0 30 60" aria-hidden="true"><rect x="1" y="1" width="28" height="58"/><path d="M6 30V16a9 9 0 0 1 18 0v14z"/><path d="M15 7v9M9 10l6 6 6-6M7 16h16"/><rect x="6" y="35" width="18" height="20"/></svg><span>Arched carved</span></button>
+        <button type="button" role="radio" aria-checked="false" data-design="glass" data-family="glass"><svg viewBox="0 0 30 60" aria-hidden="true"><rect x="1" y="1" width="28" height="58"/><rect x="5" y="5" width="20" height="30"/><path d="M15 5v30M5 15h20M5 25h20"/><rect x="5" y="40" width="20" height="15"/></svg><span>Glass &amp; wood</span></button>
+        <button type="button" role="radio" aria-checked="false" data-design="flush" data-family="flush"><svg viewBox="0 0 30 60" aria-hidden="true"><rect x="1" y="1" width="28" height="58"/><path d="M5 20h20M5 24h20M5 40h20"/></svg><span>Flush, steel strips</span></button>
+        <button type="button" role="radio" aria-checked="false" data-design="grooves" data-family="designer"><svg viewBox="0 0 30 60" aria-hidden="true"><rect x="1" y="1" width="28" height="58"/><path d="M5 9h20M5 15h20M5 21h20M5 27h20M5 33h20M5 39h20M5 45h20M5 51h20"/></svg><span>Horizontal grooves</span></button>
+        <button type="button" role="radio" aria-checked="false" data-design="inlay" data-family="carved"><svg viewBox="0 0 30 60" aria-hidden="true"><rect x="1" y="1" width="28" height="58"/><path d="M15 10l8 20-8 20-8-20z"/><path d="M15 18l4 12-4 12-4-12z"/></svg><span>Diamond inlay</span></button>
+        <button type="button" role="radio" aria-checked="false" data-design="double" data-family="entrance"><svg viewBox="0 0 30 60" aria-hidden="true"><rect x="1" y="1" width="28" height="58"/><path d="M15 1v58"/><rect x="4" y="6" width="8" height="20"/><rect x="18" y="6" width="8" height="20"/><rect x="4" y="32" width="8" height="22"/><rect x="18" y="32" width="8" height="22"/></svg><span>Double entrance</span></button>
+      </div>
+    </div>
+    <div class="sp-group">
+      <h2 class="sp-h">Wood <span class="sp-val" data-st-wood-name>Nagpur teak</span></h2>
+      <div class="sp-woods" role="radiogroup" aria-label="Wood" data-st-woods>
+        <button type="button" role="radio" aria-checked="true" data-wood="nagpur-teak" style="background-image:url(assets/wood/nagpur-teak-sw.jpg)"><span>Nagpur teak</span></button>
+        <button type="button" role="radio" aria-checked="false" data-wood="ghana-teak" style="background-image:url(assets/wood/ghana-teak-sw.jpg)"><span>Ghana teak</span></button>
+        <button type="button" role="radio" aria-checked="false" data-wood="sheesham" style="background-image:url(assets/wood/sheesham-sw.jpg)"><span>Sheesham</span></button>
+        <button type="button" role="radio" aria-checked="false" data-wood="rosewood" style="background-image:url(assets/wood/rosewood-sw.jpg)"><span>Rosewood</span></button>
+        <button type="button" role="radio" aria-checked="false" data-wood="sal" style="background-image:url(assets/wood/sal-sw.jpg)"><span>Sal</span></button>
+        <button type="button" role="radio" aria-checked="false" data-wood="european-oak" style="background-image:url(assets/wood/european-oak-sw.jpg)"><span>European oak</span></button>
+        <button type="button" role="radio" aria-checked="false" data-wood="european-ash" style="background-image:url(assets/wood/european-ash-sw.jpg)"><span>European ash</span></button>
+        <button type="button" role="radio" aria-checked="false" data-wood="meranti" style="background-image:url(assets/wood/meranti-sw.jpg)"><span>Meranti</span></button>
+      </div>
+    </div>
+    <div class="sp-group sp-row">
+      <div>
+        <h2 class="sp-h">Finish</h2>
+        <div class="seg" role="radiogroup" aria-label="Finish" data-st-finish><button type="button" role="radio" aria-checked="false" data-finish="matt">Matt</button><button type="button" role="radio" aria-checked="true" data-finish="satin">Satin</button><button type="button" role="radio" aria-checked="false" data-finish="gloss">Gloss</button></div>
+      </div>
+      <div>
+        <h2 class="sp-h">Handle</h2>
+        <div class="seg" role="radiogroup" aria-label="Handle" data-st-metal><button type="button" role="radio" aria-checked="true" data-metal="brass">Brass</button><button type="button" role="radio" aria-checked="false" data-metal="steel">Steel</button><button type="button" role="radio" aria-checked="false" data-metal="black">Black</button></div>
+      </div>
+    </div>
+    <div class="sp-group sp-similar">
+      <h2 class="sp-h">Like this in our catalogue</h2>
+      <p class="sp-price" data-st-price></p>
+      <div class="sp-models" data-st-models></div>
+    </div>
+    <div class="sp-actions">
+      <button type="button" class="btn" data-st-add>Add this door to my quote list</button>
+      <p class="sp-note">The model shows the design, wood and finish. We confirm sizes, hardware and the price with your quote.</p>
+    </div>
+  </aside>
+</section>
+{{studiomodels}}

@@ -1,0 +1,87 @@
+<!--
+title: Contact
+description: Ask D.S. Doors for a quote: build a list of doors and furniture, add sizes and wood, and send it. Works at 11/7 Mile Stone, Delhi–Mathura Road, Faridabad. Call 080 4388 4729.
+nav: contact
+-->
+<section class="page-hero">
+  <div class="wrap page-hero-grid">
+    <div>
+      <span class="label">Contact</span>
+      <h1 class="display">Send us your <em>list</em>.</h1>
+    </div>
+    <p class="lead">The more we know, the closer the first price: what you are looking for, sizes, the wood, where the door goes and how many you need. One door is enough to order.</p>
+  </div>
+</section>
+
+<section class="section quote-sec" id="quote" data-quote-page>
+  <div class="wrap quote-grid">
+    <div class="qp-list">
+      <h2 class="h3">Your list</h2>
+      <ol class="qp-items" data-qp-items></ol>
+      <div class="qp-empty" data-qp-empty>
+        <p>Your list is empty. Add doors from the <a href="doors.html">catalogue</a>, furniture from <a href="interiors.html">interiors</a>, or a door you design in the <a href="studio.html">door studio</a>. Or simply describe what you need here.</p>
+      </div>
+    </div>
+    <form class="qp-form" data-qp-form data-email="{{site email}}" novalidate>
+      <h2 class="h3">About the job</h2>
+      <div class="f-row">
+        <label class="field"><span>Your name</span><input name="name" autocomplete="name" required></label>
+        <label class="field"><span>Town or city</span><input name="city" autocomplete="address-level2"></label>
+      </div>
+      <div class="f-row">
+        <label class="field"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+        <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email"></label>
+      </div>
+      <fieldset class="field opts"><legend>Where do the doors go?</legend>
+        <label><input type="radio" name="position" value="Interior"><span>Inside</span></label>
+        <label><input type="radio" name="position" value="Exterior"><span>Outside</span></label>
+        <label><input type="radio" name="position" value="Both inside and outside"><span>Both</span></label>
+      </fieldset>
+      <div class="f-row">
+        <label class="field"><span>Wood, if you know</span><select name="wood"><option value="">Advise me</option><option>Nagpur teak</option><option>Ghana teak</option><option>Ivory Coast teak</option><option>Mango teak</option><option>Sheesham</option><option>Rosewood</option><option>Sal</option><option>Champ</option><option>Hollock</option><option>Cedar</option><option>European oak</option><option>European ash</option><option>European beech</option><option>European maple</option><option>Meranti</option><option>Rubber wood</option></select></label>
+        <label class="field"><span>Finish</span><select name="finish"><option value="">Advise me</option><option>Polished</option><option>Veneer</option><option>Laminate</option><option>Membrane</option><option>Paint</option></select></label>
+      </div>
+      <label class="field"><span>Sizes and anything else</span><textarea name="notes" rows="4" placeholder="For example: 6 internal doors, 7 ft × 3 ft, with frames. One main door, 8 ft × 4 ft double."></textarea></label>
+      <div class="qp-out">
+        <h3 class="mono">Your message</h3>
+        <pre class="qp-preview" data-qp-preview></pre>
+      </div>
+      <div class="qp-actions">
+        <a class="btn" href="{{site phone_href}}" data-qp-call>Call {{site phone}}</a>
+        <button type="button" class="btn btn-ghost" data-qp-copy>Copy the message</button>
+        <a class="btn btn-ghost" href="{{site enquiry}}" target="_blank" rel="noopener" data-qp-enquiry>Copy and open our enquiry form {{out}}</a>
+        <a class="btn btn-ghost" href="#" data-qp-email hidden>Email the list</a>
+      </div>
+      <p class="qp-status" data-qp-status role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="section visit">
+  <div class="wrap visit-grid">
+    <div>
+      <span class="label">Visit the works</span>
+      <h2 class="h2">On the Delhi–Mathura <em>Road</em>.</h2>
+      <address class="addr">D.S. Doors India Limited<br>{{site address_html}}</address>
+      <p><a class="link-line" href="{{site map}}" target="_blank" rel="noopener">Get directions {{out}}</a></p>
+      <p class="visit-note">Our design studio, D.S. Design Sense, is on the first floor of D.S. Towers at the same address. <a href="{{site sister}}" data-sister>Visit its site</a>.</p>
+    </div>
+    <figure class="visit-img" data-reveal-img><img src="assets/company/building.jpg" alt="The D.S. Doors building on the Delhi–Mathura Road" data-sizes="(max-width: 900px) 100vw, 45vw"></figure>
+  </div>
+</section>
+
+<section class="section faq-sec">
+  <div class="wrap faq-grid">
+    <div><span class="label">Questions</span><h2 class="h2">Before you <em>order</em>.</h2></div>
+    <div class="faq">
+      <details><summary>What is the smallest order? <i aria-hidden="true"></i></summary><p>One door. Most doors are priced by the square foot, so a single door is quoted like any other.</p></details>
+      <details><summary>Can you make a door to my size and design? <i aria-hidden="true"></i></summary><p>Yes. Apart from all the standard sizes, we make doors to the customer's size and design, in any wood on our list. Send a drawing or a photo.</p></details>
+      <details><summary>How thick are your doors? <i aria-hidden="true"></i></summary><p>Solid doors are usually 40 to 42 mm thick. Flush doors have a 2-inch solid wooden frame round a wood-based core.</p></details>
+      <details><summary>Is the wood treated against termites? <i aria-hidden="true"></i></summary><p>Every product is made of seasoned wood treated by vacuum and pressure against termites and other insects. Extra treatment can be done on request.</p></details>
+      <details><summary>How long does an order take? <i aria-hidden="true"></i></summary><p>It depends on the design and quantity, and we confirm it with your quote. A catalogue door such as DS-1013 takes about 15 to 20 days.</p></details>
+      <details><summary>Do you make frames and windows too? <i aria-hidden="true"></i></summary><p>Yes: door frames (chowkhats) and window frames, as well as kitchens, wardrobes, beds, staircases and furniture.</p></details>
+      <details><summary>Do you export? <i aria-hidden="true"></i></summary><p>Yes. We have exported to the UK, Denmark, France and the USA, with payment by letter of credit or D/A and D/P terms.</p></details>
+      <details><summary>Do you offer service after the sale? <i aria-hidden="true"></i></summary><p>Yes. We give after-sales support on what we supply.</p></details>
+    </div>
+  </div>
+</section>
