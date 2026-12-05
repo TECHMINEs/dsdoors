@@ -827,7 +827,7 @@ html[data-theme="dark"] .rt-bars dd { color: #15110d; }
   .foot-brand { grid-column: span 3; }
 }
 @media (max-width: 1100px) {
-  .sister-mast span:not(.sis-logo) small { display: none; }
+  .sister-mast { display: none; }
   .fams { grid-template-columns: repeat(3, 1fr); row-gap: 3rem; }
   .fams::after { display: none; }
   .steps { grid-template-columns: repeat(3, 1fr); row-gap: 2.4rem; }
@@ -840,7 +840,7 @@ html[data-theme="dark"] .rt-bars dd { color: #15110d; }
   .sp-designs { grid-template-columns: repeat(8, 1fr); }
 }
 @media (max-width: 960px) {
-  .mast-nav, .theme-toggle:not(.minibar .theme-toggle), .sister-mast { display: none; }
+  .mast-nav, .theme-toggle:not(.minibar .theme-toggle) { display: none; }
   .menu-btn { display: inline-flex; }
   .mini-nav { display: none; }
   .minibar .theme-toggle { margin-left: auto; }

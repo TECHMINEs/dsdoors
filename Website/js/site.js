@@ -57,12 +57,14 @@ function setupDialog(dialog, closeSelector) {
   let opener;
   closeControls.forEach((el) => el.addEventListener("click", () => dialog.close()));
   dialog.addEventListener("close", () => {
+    if (dialog.returnValue === "navigate") return;
     if (opener?.isConnected && !opener.hidden) opener.focus({ preventScroll: true });
     else $("#main").focus({ preventScroll: true });
   });
   return (from) => {
     if (dialog.open) return;
     opener = from || document.activeElement;
+    dialog.returnValue = "";
     dialog.showModal();
     closeControls.find((el) => el.tagName === "BUTTON").focus({ preventScroll: true });
   };
@@ -173,7 +175,19 @@ function catalogue() {
 /* ---------------- Quote list ---------------- */
 const Quote = {
   key: "dsd-quote",
-  items() { return store.get(this.key, this.memory || []); },
+  items() {
+    const saved = store.get(this.key, this.memory || []);
+    if (!Array.isArray(saved)) return [];
+    return saved.filter((item) => typeof item?.id === "string" && item.id.trim() &&
+      typeof item.name === "string" && item.name.trim()).map((item) => {
+      const quantity = typeof item.qty === "number" || typeof item.qty === "string" ? Number(item.qty) : 1;
+      const record = { ...item, qty: Math.max(1, Math.min(999, Math.trunc(quantity) || 1)) };
+      for (const key of ["sub", "img", "wood", "size"]) {
+        if (typeof record[key] !== "string") delete record[key];
+      }
+      return record;
+    });
+  },
   save(items) { this.memory = items; store.set(this.key, items); this.refresh(); },
   refresh() { this.render(); document.dispatchEvent(new CustomEvent("quotechange")); },
   add(item) {
@@ -209,6 +223,10 @@ function setupQuote() {
   Quote.render();
   const drawer = $("[data-quote-drawer]");
   const open = setupDialog(drawer, "[data-quote-close]");
+  $(".q-foot a", drawer).addEventListener("click", (event) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    drawer.close("navigate");
+  });
   $$("[data-quote-open]").forEach((b) => b.addEventListener("click", () => open(b)));
   document.addEventListener("click", (e) => {
     const button = e.target.closest("[data-q-inc], [data-q-dec], [data-q-rm]");
