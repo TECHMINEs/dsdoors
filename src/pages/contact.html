@@ -43,13 +43,15 @@ nav: contact
       </div>
       <label class="field"><span>Sizes and anything else</span><textarea name="notes" rows="4" placeholder="For example: 6 internal doors, 7 ft × 3 ft, with frames. One main door, 8 ft × 4 ft double."></textarea></label>
       <div class="qp-out">
-        <h3 class="mono">Your message</h3>
+        <h3 class="mono">Your quote brief</h3>
         <pre class="qp-preview" data-qp-preview></pre>
       </div>
+      <p class="qp-instructions">Copy the brief, open the enquiry form, paste the brief into the description field and submit the form there.</p>
       <div class="qp-actions">
         <a class="btn" href="{{site phone_href}}" data-qp-call>Call {{site phone}}</a>
-        <button type="button" class="btn btn-ghost" data-qp-copy>Copy the message</button>
-        <a class="btn btn-ghost" href="{{site enquiry}}" target="_blank" rel="noopener" data-qp-enquiry>Copy and open our enquiry form {{out}}</a>
+        <button type="button" class="btn btn-ghost" data-qp-copy>Copy the brief</button>
+        <button type="button" class="btn btn-ghost" data-qp-download>Download as text</button>
+        <a class="btn btn-ghost" href="{{site enquiry}}" target="_blank" rel="noopener">Open the enquiry form {{out}}</a>
         <a class="btn btn-ghost" href="#" data-qp-email hidden>Email the list</a>
       </div>
       <p class="qp-status" data-qp-status role="status" aria-live="polite"></p>

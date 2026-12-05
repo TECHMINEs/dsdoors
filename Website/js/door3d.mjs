@@ -12,22 +12,7 @@ const small = matchMedia("(max-width: 760px)").matches || (navigator.deviceMemor
 const MM = 0.001;
 const H_MM = 2134, W_MM = 914, T_MM = 42;
 
-export const DESIGNS = {
-  sixpanel: { name: "Six-panel door", family: "panel" },
-  wave: { name: "CNC wave door", family: "designer" },
-  arch: { name: "Arched carved door", family: "carved" },
-  glass: { name: "Glass and wood door", family: "glass" },
-  flush: { name: "Flush door with steel strips", family: "flush" },
-  grooves: { name: "Horizontal groove door", family: "designer" },
-  inlay: { name: "Diamond inlay door", family: "carved" },
-  double: { name: "Double entrance door", family: "entrance", double: true },
-};
-export const WOODS = {
-  "nagpur-teak": "Nagpur teak", "ghana-teak": "Ghana teak", sheesham: "Sheesham", rosewood: "Rosewood", sal: "Sal",
-  "european-oak": "European oak", "european-ash": "European ash", meranti: "Meranti", "ivory-coast-teak": "Ivory Coast teak",
-  "mango-teak": "Mango teak", champ: "Champ", hollock: "Hollock", cedar: "Cedar", "european-beech": "European beech",
-  "european-maple": "European maple", "rubber-wood": "Rubber wood",
-};
+const isDouble = (design) => design === "double";
 const FINISH = { matt: { r: 0.7, cc: 0, ccr: 0.5 }, satin: { r: 0.48, cc: 0.35, ccr: 0.28 }, gloss: { r: 0.3, cc: 1, ccr: 0.06 } };
 const METAL = { brass: { c: 0xc9a25e, r: 0.28, m: 1 }, steel: { c: 0xc9ccd0, r: 0.22, m: 1 }, black: { c: 0x1d1c1b, r: 0.45, m: 0.6 } };
 const INLAY_FOR = (w) => (["rosewood", "sheesham", "ivory-coast-teak", "meranti", "hollock", "sal"].includes(w) ? "european-maple" : "rosewood");
@@ -312,7 +297,7 @@ class DoorScene {
     rfloor.rotation.x = -Math.PI / 2; rfloor.position.set(0.4, 0.002, -2.25); rfloor.receiveShadow = true; s.add(rfloor);
     void Hd; void fw;
   }
-  doorWidth() { return (DESIGNS[this.state.design].double ? 1372 : W_MM) * MM; }
+  doorWidth() { return (isDouble(this.state.design) ? 1372 : W_MM) * MM; }
   rebuildWall(W) {
     const g = this.wallGroup;
     while (g.children.length) { const c = g.children.pop(); c.geometry && c.geometry.dispose(); }
@@ -382,8 +367,8 @@ class DoorScene {
 
   /* the door leaf (or two) */
   async buildDoor() {
-    const st = this.state, D = DESIGNS[st.design];
-    const wmm = D.double ? 1372 / 2 : W_MM;
+    const st = this.state, double = isDouble(st.design);
+    const wmm = double ? 1372 / 2 : W_MM;
     const W = this.doorWidth();
     if (Math.abs((this.ho || 0) - (W / 2 + 0.003 + 0.072)) > 0.001) this.rebuildWall(W);
     const dm = designMaps(st.design, wmm);
@@ -403,7 +388,7 @@ class DoorScene {
     const metal = this.metalMat = new THREE.MeshPhysicalMaterial({ color: METAL[st.metal].c, metalness: METAL[st.metal].m, roughness: METAL[st.metal].r, clearcoat: 0.3 });
     const glassMat = new THREE.MeshPhysicalMaterial({ color: 0xdfeaec, transparent: true, opacity: 0.32, roughness: 0.08, metalness: 0, envMapIntensity: 1.4, side: THREE.DoubleSide, depthWrite: false });
     const Hd = H_MM * MM, T = T_MM * MM, lw = wmm * MM, gap = 0.003;
-    const count = D.double ? 2 : 1;
+    const count = double ? 2 : 1;
     this.frameMat.map = await this.frameMap(st.wood); this.frameMat.roughness = fin.r; this.frameMat.clearcoat = fin.cc * 0.6; this.frameMat.needsUpdate = true;
     for (let k = 0; k < count; k++) {
       const right = k === 1;
@@ -431,7 +416,7 @@ class DoorScene {
         });
       });
       // hardware: lever handles both sides near the free edge, three hinges on the hinge edge
-      const hx = right ? -(lw - (D.double ? 0.075 : 0.07)) : lw - 0.07;
+      const hx = right ? -(lw - (double ? 0.075 : 0.07)) : lw - 0.07;
       [1, -1].forEach((side) => pivot.add(this.handle(metal, hx, 1.0, side * T / 2, side, right)));
       [0.23, Hd / 2 + 0.05, Hd - 0.25].forEach((y) => { const h = new THREE.Mesh(new THREE.CylinderGeometry(0.007, 0.007, 0.1, 12), metal); h.position.set(0, y, T / 2 - 0.004); pivot.add(h); });
       this.scene.add(pivot);
@@ -481,7 +466,7 @@ class DoorScene {
     this.camera.aspect = w / h;
     // keep the whole door in view whatever the shape of the box
     const fit = this.mode === "hero" ? 2.95 : 3.0, vfov = THREE.MathUtils.degToRad(this.camera.fov);
-    const needH = fit, needW = fit * 0.78 + (DESIGNS[this.state.design].double ? 0.5 : 0);
+    const needH = fit, needW = fit * 0.78 + (isDouble(this.state.design) ? 0.5 : 0);
     const dH = needH / 2 / Math.tan(vfov / 2), dW = needW / 2 / (Math.tan(vfov / 2) * this.camera.aspect);
     this.dist = Math.max(dH, dW, 2.6);
     this.camera.updateProjectionMatrix();
@@ -565,6 +550,7 @@ class DoorScene {
   async set(changes) {
     const prev = { ...this.state };
     Object.assign(this.state, changes);
+    if (Object.keys(changes).every((key) => prev[key] === this.state[key])) return;
     if (changes.metal && this.metalMat && Object.keys(changes).length === 1) {
       const m = METAL[changes.metal]; this.metalMat.color.set(m.c); this.metalMat.metalness = m.m; this.metalMat.roughness = m.r; this.kick(); return;
     }
@@ -579,7 +565,7 @@ class DoorScene {
       if (prev.design !== this.state.design) this.resize();
     }
   }
-  toggleOpen(force) { const open = force ?? this.target < 0.5; this.target = open ? (DESIGNS[this.state.design].double ? 1.15 : 1.3) : (this.mode === "hero" ? 0.07 : 0); this.kick(3000); return open; }
+  toggleOpen(force) { const open = force ?? this.target < 0.5; this.target = open ? (isDouble(this.state.design) ? 1.15 : 1.3) : (this.mode === "hero" ? 0.07 : 0); this.kick(3000); return open; }
   setNight(n, lock) { this.lightLocked = !!lock; this.state.night = n; this.applyTheme(); }
 }
 
@@ -592,69 +578,16 @@ function plasterTexture() {
 }
 
 /* ------------------------------------------------------------------ wiring */
-function webgl() { try { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); } catch (e) { return false; } }
-
-async function boot() {
-  const host = document.querySelector("[data-door3d]");
-  if (!host || !webgl()) return;
-  const mode = host.dataset.door3d;
-  const ds = new DoorScene(host, mode);
-  const params = new URLSearchParams(location.search);
-  if (mode === "studio") {
-    if (DESIGNS[params.get("design")]) ds.state.design = params.get("design");
-    if (WOODS[params.get("wood")]) ds.state.wood = params.get("wood");
+export async function createDoorPreview(host, selection) {
+  const scene = new DoorScene(host, host.dataset.door3d);
+  Object.assign(scene.state, selection);
+  try {
+    await scene.init();
+    return scene;
+  } catch (error) {
+    scene.disposed = true;
+    scene.renderer?.dispose();
+    scene.renderer?.domElement.remove();
+    throw error;
   }
-  try { await ds.init(); } catch (e) { console.warn("3D door unavailable", e); return; }
-  window.__door = ds;
-  const openBtns = document.querySelectorAll("[data-d3-open]");
-  openBtns.forEach((b) => b.addEventListener("click", () => { const o = ds.toggleOpen(); openBtns.forEach((x) => x.setAttribute("aria-pressed", String(o))); }));
-  document.querySelectorAll("[data-d3-wood]").forEach((b) => b.addEventListener("click", async () => {
-    document.querySelectorAll("[data-d3-wood]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    await ds.set({ wood: b.dataset.d3Wood });
-  }));
-  if (mode === "studio") wireStudio(ds);
 }
-
-function wireStudio(ds) {
-  const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
-  let models = {};
-  try { models = JSON.parse($("#studio-models").textContent); } catch (e) { /* */ }
-  const title = $("[data-st-title]"), woodName = $("[data-st-wood-name]"), price = $("[data-st-price]"), list = $("[data-st-models]");
-  const fmt = (v) => v.toLocaleString("en-IN");
-  const radio = (group, attr, val) => $$(`${group} [${attr}]`).forEach((b) => b.setAttribute("aria-checked", String(b.getAttribute(attr) === val)));
-  const refresh = () => {
-    const s = ds.state, D = DESIGNS[s.design];
-    title.textContent = `${D.name.replace(/ door$/, "")} in ${WOODS[s.wood]}`.replace(/^(\w)/, (m) => m.toUpperCase());
-    woodName.textContent = WOODS[s.wood];
-    radio("[data-st-designs]", "data-design", s.design); radio("[data-st-woods]", "data-wood", s.wood);
-    radio("[data-st-finish]", "data-finish", s.finish); radio("[data-st-metal]", "data-metal", s.metal);
-    const dims = document.querySelector(".st-dims"); if (dims) dims.textContent = D.double ? "2134 × 1372 × 42 mm · double leaf" : "2134 × 914 × 42 mm · single leaf";
-    const m = models[D.family];
-    if (m) {
-      price.textContent = m.lo ? `${m.name}: ₹${fmt(m.lo)} to ₹${fmt(m.hi)} per sq ft in our catalogue.` : m.name;
-      list.innerHTML = m.m.slice(0, 4).map(([id, n, mo, img]) => `<a href="doors.html?door=${encodeURIComponent(id)}"><span><img src="${img}" alt="${n}${mo ? " " + mo : ""}" loading="lazy"></span><span class="mono">${mo || n}</span></a>`).join("");
-    }
-    const u = new URL(location.href); u.searchParams.set("design", s.design); u.searchParams.set("wood", s.wood); history.replaceState(null, "", u);
-  };
-  $$("[data-st-designs] [data-design]").forEach((b) => b.addEventListener("click", async () => { radio("[data-st-designs]", "data-design", b.dataset.design); await ds.set({ design: b.dataset.design }); refresh(); }));
-  $$("[data-st-woods] [data-wood]").forEach((b) => b.addEventListener("click", async () => { radio("[data-st-woods]", "data-wood", b.dataset.wood); await ds.set({ wood: b.dataset.wood }); refresh(); }));
-  $$("[data-st-finish] [data-finish]").forEach((b) => b.addEventListener("click", () => { ds.set({ finish: b.dataset.finish }); refresh(); }));
-  $$("[data-st-metal] [data-metal]").forEach((b) => b.addEventListener("click", () => { ds.set({ metal: b.dataset.metal }); refresh(); }));
-  const lightBtn = $("[data-d3-light]");
-  if (lightBtn) {
-    lightBtn.setAttribute("aria-pressed", String(ds.state.night));
-    lightBtn.addEventListener("click", () => { const n = !ds.state.night; ds.setNight(n, true); lightBtn.setAttribute("aria-pressed", String(n)); });
-    document.addEventListener("themechange", (e) => { if (!ds.lightLocked) lightBtn.setAttribute("aria-pressed", String(e.detail.dark)); });
-  }
-  const reset = $("[data-d3-reset]"); if (reset) reset.addEventListener("click", () => ds.resetView(false));
-  $("[data-st-add]").addEventListener("click", (e) => {
-    const s = ds.state, D = DESIGNS[s.design];
-    const Q = window.DSDQuote; if (!Q) return;
-    Q.add({ id: `studio-${s.design}-${s.wood}-${s.finish}-${s.metal}`, name: `${D.name}, ${WOODS[s.wood]}`, sub: `Door studio · ${s.finish} finish · ${s.metal} handle`, wood: s.wood });
-    e.currentTarget.textContent = "Added to your quote list";
-    setTimeout(() => (e.currentTarget.textContent = "Add this door to my quote list"), 2200);
-  });
-  refresh();
-}
-
-boot();

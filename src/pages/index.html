@@ -2,21 +2,22 @@
 title: Home
 description: D.S. Doors India Limited, Faridabad: solid wooden doors, window frames, modular kitchens and furniture, seasoned, treated, finger-jointed and CNC-cut in our own works since 1977.
 nav: index
-loader: yes
 -->
 <section class="hero" data-hero>
   <div class="hero-copy wrap">
     <span class="label">Faridabad · Since 1977</span>
     <h1 class="display">Doors made from the <em>log</em> up.</h1>
-    <p class="lead">We season, treat, join and cut solid wood into doors, window frames, kitchens and furniture, for homes across India and for buyers in the UK, Denmark, France and the USA.</p>
+    <p class="lead">Solid wooden doors, window frames, kitchens and furniture made in our Faridabad workshop.</p>
     <div class="hero-cta">
-      <a class="btn" href="studio.html">Design your door {{arrow}}</a>
-      <a class="btn btn-ghost" href="doors.html">See all {{count doors}} doors</a>
+      <a class="btn" href="doors.html">Browse all {{count doors}} doors {{arrow}}</a>
+      <a class="btn btn-ghost" href="studio.html">Design your door</a>
     </div>
   </div>
-  <div class="hero-stage" data-door3d="hero" aria-label="A solid wooden door in its frame. Drag to turn it, scroll to open it.">
+  <div class="hero-stage" data-door3d="hero" aria-label="Solid wooden door preview">
     <img class="d3-fallback" src="assets/doors/dsw-459b.webp" alt="A solid wooden panel door, model DSW-459B" data-eager>
-    <div class="d3-ui">
+    <button type="button" class="st-tool d3-load" data-d3-load hidden>View in 3D</button>
+    <p class="d3-status mono" role="status" data-d3-status></p>
+    <div class="d3-ui" data-d3-controls hidden>
       <div class="d3-woods" role="group" aria-label="Wood">
         <button type="button" data-d3-wood="nagpur-teak" aria-pressed="true" style="background-image:url(assets/wood/nagpur-teak-sw.jpg)"><span>Nagpur teak</span></button>
         <button type="button" data-d3-wood="sheesham" aria-pressed="false" style="background-image:url(assets/wood/sheesham-sw.jpg)"><span>Sheesham</span></button>
@@ -26,7 +27,7 @@ loader: yes
       </div>
       <button type="button" class="d3-open" data-d3-open aria-pressed="false"><span class="o1">Open the door</span><span class="o2">Close the door</span></button>
     </div>
-    <p class="d3-hint mono" aria-hidden="true">Drag to turn · Scroll to open</p>
+    <p class="d3-hint mono" data-d3-controls hidden aria-hidden="true">Drag to turn · Scroll to open</p>
   </div>
 </section>
 

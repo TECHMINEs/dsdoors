@@ -30,13 +30,19 @@ Then open <http://localhost:5700>.
 
 ## Pages
 
-- **Home**: a 3D door in its frame (drag to turn it, scroll to open it), the six door families, a corridor of doors, the making in six steps, interiors, the family story.
-- **Doors**: all 174 doors, filterable by family and searchable by model number, with a side panel for sizes, specs and indicative prices.
+- **Home**: a photographed door with optional interactive 3D, the six door families, a corridor of doors, the making in six steps, interiors, the family story.
+- **Doors**: all 174 doors, filterable by family and searchable by name and model number, with a side panel for sizes, specs and indicative prices.
 - **Interiors**: kitchens, wardrobes, bedrooms, dining, living, staircases, office furniture and timber.
 - **How we make**: seasoning, vacuum-pressure treatment, finger joints, CNC and sanding; an anatomy of a panel door; the sixteen woods; the works.
-- **Door studio**: eight designs, eight woods, three finishes and three handle metals in 3D, with matching catalogue doors.
+- **Door studio**: eight designs, sixteen woods, three finishes and three handle metals, with a front elevation, an optional 3D view, shareable designs and matching catalogue doors.
 - **Company**: the Chairman's message, leadership, the story since 1977, the DSW Group, markets and company facts.
-- **Contact**: a quote list that composes a message to call, copy or paste into the firm's enquiry form.
+- **Contact**: a saved quote list and brief that customers can copy or download, then submit through the firm's enquiry form.
+
+## Deploy
+
+Run `python3 build.py` from the repository root and commit the changes to the editable files and generated `Website/` files together. A push to `main` publishes `Website/` through the [GitHub Pages workflow](.github/workflows/pages.yml). The site uses relative paths and serves the optional 3D viewer as a JavaScript module.
+
+The contact page builds a brief in the browser. To send it, customers copy the brief into the linked D.S. Doors enquiry form and submit it there.
 
 ## Content rules
 
@@ -48,5 +54,5 @@ Then open <http://localhost:5700>.
 
 - Product and company photographs: D.S. Doors India Limited.
 - Wood grain, door designs and the 3D door are drawn in code.
-- Fonts: Fraunces, Jost, Oswald, DM Mono and Open Sans (Google Fonts, SIL Open Font License). The logo is drawn with Alfa Slab One and Tiro Devanagari Sanskrit (SIL Open Font License).
-- Three.js (MIT), GSAP and ScrollTrigger, Lenis (MIT).
+- Font: local Open Sans (SIL Open Font License, included in Website/assets/fonts). The logo is drawn with Alfa Slab One and Tiro Devanagari Sanskrit (SIL Open Font License).
+- Three.js (MIT).

@@ -94,6 +94,7 @@ WALL = ['dsw-739', 'ds-1054', 'dsw-763', 'dsw-459b', 'dsw-775', 'dsw-1070', 'dsw
         'dsw-051', 'fancy-glass', 'dsw-772', 'ds-1011', 'main-entrance-door-2', 'dsw-430', 'ds-1066']
 COVER = {'designer': 'ds-1054', 'carved': 'dsw-739', 'entrance': 'dsw-763', 'panel': 'dsw-459b',
          'glass': 'fancy-glass', 'flush': 'dsw-051'}
+FEATURED = ['dsw-459b', 'dsw-739', 'dsw-763']
 ROOM_COVER = {'kitchens': 'modern-kitchen-furniture', 'wardrobes': 'dsw-041', 'beds': 'dsw-designer-010', 'dining': 'dsw-034',
               'living': 'sofa-set', 'stairs': 'staircase-sets', 'office': 'executive-office-furniture', 'timber': 'fine-timber-logs'}
 
@@ -183,6 +184,12 @@ def block_families(_arg='') -> str:
     return f'<div class="fams" data-reveal-group>{"".join(out)}</div>'
 
 
+def block_featured(_arg='') -> str:
+    return '<div class="featured-doors" aria-label="Featured doors">' + ''.join(
+        door_card(by_id(slug)) for slug in FEATURED
+    ) + '</div>'
+
+
 def block_doorgrid(_arg='') -> str:
     doors = door_products()
     # cut-out photographs first within each family, so the wall reads evenly
@@ -197,11 +204,15 @@ def block_doorgrid(_arg='') -> str:
                      for s, f in FAMILIES.items() if f['kind'] == 'door')
     return f'''<div class="cat-tools" data-cat-tools>
   <div class="chips" role="group" aria-label="Door families">{"".join(chips)}</div>
-  <label class="cat-search"><span class="visually-hidden">Find a model number</span><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg><input type="search" placeholder="Model no., e.g. DSW-739" data-cat-search autocomplete="off"></label>
+  <label class="cat-search"><span class="visually-hidden">Find a door by name or model</span><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg><input type="search" placeholder="Door name or model number" data-cat-search autocomplete="off"></label>
+</div>
+<div class="cat-summary">
+  <p data-cat-count role="status">{len(doors)} doors</p>
+  <button class="link-line" type="button" data-cat-clear disabled>Clear filters</button>
 </div>
 <div class="fam-lines">{intros}</div>
 <div class="door-grid" data-door-grid>{"".join(door_card(p) for p in doors)}</div>
-<p class="cat-empty" data-cat-empty hidden>No door matches that. Try a model number such as DSW-739, or <a href="contact.html">send us a photo of the door you want</a>.</p>'''
+<p class="cat-empty" data-cat-empty hidden>No door matches that. Try another name or model number, or <a href="contact.html">send us a photo of the door you want</a>.</p>'''
 
 
 def block_doorwall(_arg='') -> str:
@@ -252,9 +263,19 @@ def block_woods(_arg='') -> str:
     return f'<div class="woods" data-woods>{"".join(out)}</div>'
 
 
-def block_catalogue(_arg='') -> str:
+def block_studio_woods(_arg='') -> str:
+    return ''.join(
+        f'<button type="button" role="radio" aria-checked="{str(i == 0).lower()}" tabindex="{0 if i == 0 else -1}" '
+        f'data-wood="{slug}" style="background-image:url(assets/wood/{slug}-sw.jpg)"><span>{e(name)}</span></button>'
+        for i, (slug, name, _) in enumerate(WOODS)
+    )
+
+
+def block_catalogue(kind) -> str:
     data = {}
     for p in PRODUCTS:
+        if FAMILIES[p['family']]['kind'] != kind:
+            continue
         data[p['id']] = dict(n=p['name'], m=p['model'], f=p['family'], d=p['desc'], s=p['specs'],
                              p=price_text(p), i=[[im['src'], im['sm'], im['w'], im['h'], 1 if im.get('cut') else 0] for im in p['images']])
     fams = {k: [v['name'], v['short'], v['kind']] for k, v in FAMILIES.items()}
@@ -286,7 +307,7 @@ def block_studio_models(_arg='') -> str:
 
 BLOCKS = {'families': block_families, 'doorgrid': block_doorgrid, 'doorwall': block_doorwall, 'rooms': block_rooms,
           'roomindex': block_roomindex, 'woods': block_woods, 'catalogue': block_catalogue, 'count': block_count,
-          'studiomodels': block_studio_models}
+          'studiomodels': block_studio_models, 'studiowoods': block_studio_woods, 'featured': block_featured}
 
 
 def expand_blocks(html: str) -> str:
@@ -314,7 +335,6 @@ def grain_drawing() -> str:
     W, H = 1600, 150
     knots = [(rnd.uniform(260, 420), 70, 34), (rnd.uniform(1150, 1330), 92, 26)]
     paths = []
-    i = 0
     for k in range(-6, 30):
         y0 = k * 6.2 + rnd.uniform(-1.2, 1.2)
         ph, amp, per = rnd.uniform(0, 6.3), rnd.uniform(1.5, 4.5), rnd.uniform(160, 340)
@@ -332,26 +352,19 @@ def grain_drawing() -> str:
         if all(p[1] < -4 or p[1] > H + 4 for p in pts):
             continue
         d = f'M{pts[0][0]} {pts[0][1]:.1f}'
-        L = 0
         for a, b in zip(pts, pts[1:]):
             mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2
             d += f' Q{a[0]} {a[1]:.1f} {mx:.1f} {my:.1f}'
-            L += math.hypot(b[0] - a[0], b[1] - a[1])
         w = rnd.choice([.6, .7, .8, 1.0, 1.2])
         o = rnd.uniform(.35, .9)
-        paths.append(f'<path d="{d}" style="--l:{L:.0f};--i:{i};--w:{w};--o:{o:.2f}"/>')
-        i += 1
+        paths.append(f'<path d="{d}" stroke-width="{w}" opacity="{o:.2f}"/>')
     # the knots: a few closed rings each
     for kx, ky, kr in knots:
         for r in (kr * .2, kr * .38, kr * .58, kr * .8):
             rx, ry = r * 1.7, r * .62
-            L = math.pi * (3 * (rx + ry) - math.sqrt((3 * rx + ry) * (rx + 3 * ry)))
-            paths.append(f'<ellipse cx="{kx:.0f}" cy="{ky}" rx="{rx:.1f}" ry="{ry:.1f}" style="--l:{L:.0f};--i:{i};--w:.9;--o:.8"/>')
-            i += 1
-    out = []
-    for n, p in enumerate(paths):
-        out.append(p.replace(f'--i:{n};', f'--i:{n};--d:{2 + ((n * 37) % 170) / 10:.1f}s;'))
-    return f'<svg class="mast-grain" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{"".join(out)}</svg>'
+            paths.append(f'<ellipse cx="{kx:.0f}" cy="{ky}" rx="{rx:.1f}" ry="{ry:.1f}" stroke-width=".9" opacity=".8"/>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid slice">'
+            f'<g fill="none" stroke="#795233">{"".join(paths)}</g></svg>')
 
 
 THEME_TOGGLE = '''<div class="theme-toggle" role="group" aria-label="Theme"><span class="tt-thumb" aria-hidden="true"></span><button type="button"{t} data-theme-set="light" aria-pressed="false" aria-label="Day" title="Day"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></svg></button><button type="button"{t} data-theme-set="system" aria-pressed="true" aria-label="Match my device" title="Match my device"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path class="fill" d="M12 4.5a7.5 7.5 0 0 1 0 15Z"/></svg></button><button type="button"{t} data-theme-set="dark" aria-pressed="false" aria-label="Night" title="Night"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5Z"/></svg></button></div>'''
@@ -390,7 +403,7 @@ def head(meta: dict, has_3d: bool) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>try{{var d=document.documentElement;var p=localStorage.getItem("ds-theme")||"system";d.dataset.themePref=p;if(p==="dark"||(p==="system"&&matchMedia("(prefers-color-scheme: dark)").matches))d.dataset.theme="dark";if(sessionStorage.getItem("dsd-wipe"))d.classList.add("wipe-in")}}catch(e){{}}</script>
+<script>try{{var d=document.documentElement;var p=localStorage.getItem("ds-theme")||"system";d.dataset.themePref=p;if(p==="dark"||(p==="system"&&matchMedia("(prefers-color-scheme: dark)").matches))d.dataset.theme="dark"}}catch(e){{}}</script>
 {import_map() if has_3d else ""}
 <title>{e(full)}</title>
 <meta name="description" content="{e(desc)}">
@@ -403,9 +416,6 @@ def head(meta: dict, has_3d: bool) -> str:
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Jost:wght@300;400;500;600&family=Oswald:wght@400;500&family=Open+Sans:wght@700&display=swap">
 <link rel="stylesheet" href="css/site.css">
 </head>'''
 
@@ -413,7 +423,6 @@ def head(meta: dict, has_3d: bool) -> str:
 def masthead(current: str) -> str:
     return f'''<header class="masthead">
   <div class="mast-top">
-    {grain_drawing()}
     <a class="lockup" href="index.html" aria-label="{SITE["name"]}, home">
       <span class="lockup-logo"><img class="lg-day" src="assets/logo.svg" alt="" width="424" height="168" data-eager><img class="lg-night" src="assets/logo-night.svg" alt="" width="424" height="168" data-eager></span>
       <span class="lockup-text"><strong>{SITE["name"]}</strong><span class="tag">Wooden Doors <i>|</i> Window Frames <i>|</i> Kitchens <i>|</i> Furniture</span></span>
@@ -433,28 +442,28 @@ def masthead(current: str) -> str:
     <button class="menu-btn mini-menu" type="button" data-menu-open tabindex="-1">Menu <i aria-hidden="true"></i></button>
   </div>
 </div>
-<div class="menu" id="menu" aria-hidden="true" role="dialog" aria-label="Site menu">
+<dialog class="menu" id="menu" aria-label="Site menu">
   <div class="menu-head"><img src="assets/logo-night.svg" alt="" width="424" height="168"><button class="menu-close" type="button" aria-label="Close menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M1 1l16 16M17 1L1 17" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
   <ol>{"".join(f'<li><a href="{h}"{" aria-current=page" if k == current else ""}>{l}</a></li>' for k, l, h in NAV)}</ol>
   <div class="menu-foot">{sister_link("sister sister-menu")}<a href="{SITE["phone_href"]}">{SITE["phone"]}</a><span>{SITE["address"][0]}, Faridabad</span></div>
-</div>'''
+</dialog>'''
 
 
 QUOTE_UI = '''<button class="q-fab" type="button" data-quote-open aria-label="Your quote list" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="1"/><path d="M9 3v18M15.5 12h.01"/></svg><span>Quote list</span><b data-quote-count>0</b></button>
-<aside class="q-drawer" aria-hidden="true" aria-label="Your quote list" data-quote-drawer>
+<dialog class="q-drawer" aria-label="Your quote list" data-quote-drawer>
   <div class="q-head"><div><span class="label no-line">Your quote list</span><p>Doors and furniture you want priced. It stays on this device.</p></div><button type="button" class="q-close" data-quote-close aria-label="Close"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M1 1l16 16M17 1L1 17" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
   <ol class="q-items" data-quote-items></ol>
-  <p class="q-empty" data-quote-empty>Nothing here yet. Open any door and choose <em>Add to quote list</em>.</p>
-  <div class="q-foot"><a class="btn" href="contact.html#quote">Send this list <svg class="arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a></div>
-</aside>
-<div class="panel" aria-hidden="true" role="dialog" aria-label="Product" data-panel>
+  <p class="q-empty" data-quote-empty>Add a product or studio design to start your list.</p>
+  <div class="q-foot"><a class="btn" href="contact.html#quote">Prepare an enquiry <svg class="arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a></div>
+</dialog>
+<dialog class="panel" aria-labelledby="product-title" data-panel>
   <div class="panel-scrim" data-panel-close></div>
   <article class="panel-box">
     <button type="button" class="panel-x" data-panel-close aria-label="Close"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M1 1l16 16M17 1L1 17" stroke="currentColor" stroke-width="1.4"/></svg></button>
     <div class="panel-media"><div class="pm-stage" data-pm-stage></div><div class="pm-thumbs" data-pm-thumbs></div></div>
-    <div class="panel-text">
+    <div class="panel-text" tabindex="0">
       <span class="label no-line" data-pt-family></span>
-      <h2 class="h3" data-pt-name></h2>
+      <h2 class="h3" id="product-title" data-pt-name></h2>
       <p class="pt-model mono" data-pt-model></p>
       <p class="pt-desc" data-pt-desc></p>
       <dl class="pt-specs" data-pt-specs></dl>
@@ -463,7 +472,7 @@ QUOTE_UI = '''<button class="q-fab" type="button" data-quote-open aria-label="Yo
       <div class="pt-nav"><button type="button" data-pt-step="-1" aria-label="Previous"><svg viewBox="0 0 18 10" aria-hidden="true"><path d="M18 5H2M6 1 2 5l4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button><span data-pt-pos></span><button type="button" data-pt-step="1" aria-label="Next">''' + ARROW + '''</button></div>
     </div>
   </article>
-</div>'''
+</dialog>'''
 
 
 def footer() -> str:
@@ -498,27 +507,7 @@ def next_page(current: str) -> str:
             f'<span class="np-arr" aria-hidden="true">{ARROW}</span></a></div></nav>')
 
 
-LOADER = '''<div class="loader" aria-hidden="true">
-  <div class="loader-inner">
-    <div class="loader-blocks"><i>D</i><i>S</i><i>D</i></div>
-    <div class="loader-log"></div>
-    <div class="loader-year"><span>Since</span> <b>1977</b></div>
-  </div>
-</div>'''
-
-CHROME_TOP = '''<a class="skip-link" href="#main">Skip to content</a>
-<div class="wipe" aria-hidden="true"><div class="wipe-under"></div><div class="wipe-frame"><div class="leaf leaf-l"><i class="lp lp1"></i><i class="lp lp2"></i><i class="lp lp3"></i></div><div class="leaf leaf-r"><i class="lp lp1"></i><i class="lp lp2"></i><i class="lp lp3"></i><span class="handle"></span></div><div class="wipe-plate"><span class="wipe-label">&nbsp;</span></div></div></div>
-<div class="cursor" aria-hidden="true"><div class="cursor-ring"></div><div class="cursor-dot"></div></div>'''
-
-
-def scripts(has_3d: bool) -> str:
-    out = ['<script src="vendor/gsap.min.js" defer></script>',
-           '<script src="vendor/ScrollTrigger.min.js" defer></script>',
-           '<script src="vendor/lenis.min.js" defer></script>',
-           '<script src="js/site.js" defer></script>']
-    if has_3d:
-        out.append('<script type="module" src="./js/door3d.mjs"></script>')
-    return '\n'.join(out)
+CHROME_TOP = '<a class="skip-link" href="#main">Skip to content</a>'
 
 
 # ---------------------------------------------------------------------------
@@ -605,11 +594,9 @@ def render(meta: dict, body: str) -> str:
     body = expand_blocks(body)
     has_3d = 'data-door3d' in body
     nav = meta.get('nav', '')
-    loader = LOADER if meta.get('loader') == 'yes' else ''
     page = f'''{head(meta, has_3d)}
 <body data-page="{nav}" class="page-{nav}">
 {CHROME_TOP}
-{loader}
 {masthead(nav)}
 <main id="main" tabindex="-1">
 {body.strip()}
@@ -617,7 +604,7 @@ def render(meta: dict, body: str) -> str:
 </main>
 {footer()}
 {QUOTE_UI}
-{scripts(has_3d)}
+<script src="js/site.js" defer></script>
 </body>
 </html>
 '''
@@ -650,13 +637,14 @@ def check(pages: dict) -> list:
                         problems.append(f'{rel}: missing anchor {url}')
             elif frag and frag not in ids[rel]:
                 problems.append(f'{rel}: missing in-page anchor #{frag}')
-        for i in WALL + list(COVER.values()) + list(ROOM_COVER.values()):
+        for i in WALL + FEATURED + list(COVER.values()) + list(ROOM_COVER.values()):
             if i not in BY_ID:
                 problems.append(f'chosen door "{i}" is not in the catalogue')
     return sorted(set(problems))
 
 
 def main() -> int:
+    (OUT / 'assets' / 'mast-grain.svg').write_text(grain_drawing() + '\n')
     pages = {}
     for src in sorted(SRC.glob('*.html')):
         meta, body = parse_page(src.read_text())

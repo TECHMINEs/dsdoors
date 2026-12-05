@@ -1,15 +1,11 @@
 /* D.S. Doors India Ltd. - site behaviour.
-   Theme, banner and compact bar, menu, smooth scrolling, the door-leaf page transition,
-   reveals, the catalogue (filters, search, side panel), the quote list, and the
+   Theme, navigation, catalogue, door studio, quote list, and the
    How-we-make page. The 3D door lives in door3d.mjs. */
 "use strict";
 
 const root = document.documentElement;
 root.classList.add("js");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches || /[?&]static\b/.test(location.search);
-const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-const hasGSAP = () => typeof window.gsap !== "undefined";
-let lenis = null;
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -56,136 +52,33 @@ function setupMasthead() {
   window.addEventListener("scroll", update, { passive: true });
 }
 
-function trapFocus(container, e) {
-  if (e.key !== "Tab") return;
-  const f = $$("a[href], button:not([disabled]), input, select, textarea", container).filter((el) => el.offsetParent !== null);
-  if (!f.length) return;
-  const first = f[0], last = f[f.length - 1];
-  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+function setupDialog(dialog, closeSelector) {
+  const closeControls = $$(closeSelector, dialog);
+  let opener;
+  closeControls.forEach((el) => el.addEventListener("click", () => dialog.close()));
+  dialog.addEventListener("close", () => {
+    if (opener?.isConnected && !opener.hidden) opener.focus({ preventScroll: true });
+    else $("#main").focus({ preventScroll: true });
+  });
+  return (from) => {
+    if (dialog.open) return;
+    opener = from || document.activeElement;
+    dialog.showModal();
+    closeControls.find((el) => el.tagName === "BUTTON").focus({ preventScroll: true });
+  };
 }
 
 function setupMenu() {
   const menu = $("#menu");
-  if (!menu) return;
-  let last = null;
-  const open = () => { last = document.activeElement; menu.classList.add("open"); menu.setAttribute("aria-hidden", "false"); $$("[data-menu-open]").forEach((b) => b.setAttribute("aria-expanded", "true")); if (lenis) lenis.stop(); document.body.style.overflow = "hidden"; setTimeout(() => $(".menu-close", menu).focus(), 60); };
-  const close = () => { menu.classList.remove("open"); menu.setAttribute("aria-hidden", "true"); $$("[data-menu-open]").forEach((b) => b.setAttribute("aria-expanded", "false")); if (lenis) lenis.start(); document.body.style.overflow = ""; if (last) last.focus(); };
-  $$("[data-menu-open]").forEach((b) => b.addEventListener("click", open));
-  $(".menu-close", menu).addEventListener("click", close);
-  menu.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); trapFocus(menu, e); });
-  $$("a", menu).forEach((a) => a.addEventListener("click", () => setTimeout(close, 50)));
-}
-
-/* ---------------- Smooth scrolling ---------------- */
-function setupSmoothScroll() {
-  if (reduceMotion || typeof window.Lenis === "undefined" || !finePointer) return;
-  lenis = new window.Lenis({ lerp: 0.11, wheelMultiplier: 1, smoothWheel: true });
-  const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
-  requestAnimationFrame(raf);
-  if (hasGSAP() && window.ScrollTrigger) lenis.on("scroll", window.ScrollTrigger.update);
-  window.__lenis = lenis;
-  document.addEventListener("click", (e) => {
-    const a = e.target.closest('a[href^="#"]');
-    if (!a || a.getAttribute("href") === "#") return;
-    const t = document.getElementById(a.getAttribute("href").slice(1));
-    if (!t) return;
-    e.preventDefault();
-    lenis.scrollTo(t, { offset: -70 });
-    history.replaceState(null, "", a.getAttribute("href"));
-  });
-}
-
-/* ---------------- Loader (Home, once a visit) ---------------- */
-function setupLoader() {
-  const loader = $(".loader");
-  if (!loader) return;
-  let seen = false;
-  try { seen = sessionStorage.getItem("dsd-loaded") === "1"; sessionStorage.setItem("dsd-loaded", "1"); } catch (e) { /* */ }
-  if (seen || reduceMotion || root.classList.contains("wipe-in")) { root.classList.add("no-loader"); return; }
-  const b = $(".loader-year b", loader);
-  // the year runs back from today to the year it all began
-  const t0 = performance.now(), from = new Date().getFullYear(), to = 1977;
-  const tick = (now) => {
-    const k = Math.min(1, (now - t0) / 1100);
-    b.textContent = Math.round(from + (to - from) * (1 - Math.pow(1 - k, 3)));
-    if (k < 1) requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
-  setTimeout(() => {
-    loader.style.transition = "opacity .7s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.22,1,.36,1)";
-    loader.style.opacity = "0";
-    setTimeout(() => root.classList.add("loaded"), 750);
-  }, 1500);
-}
-
-/* ---------------- Page transition: two door leaves close, and open on the next page ---------------- */
-function setupPageTransitions() {
-  const wipe = $(".wipe");
-  let stored = null;
-  try { stored = sessionStorage.getItem("dsd-wipe"); sessionStorage.removeItem("dsd-wipe"); } catch (e) { /* */ }
-  if (!wipe || !hasGSAP() || reduceMotion) { root.classList.remove("wipe-in"); return; }
-  const under = $(".wipe-under", wipe), L = $(".leaf-l", wipe), R = $(".leaf-r", wipe), plate = $(".wipe-plate", wipe), label = $(".wipe-label", wipe);
-  const NAMES = { "": "Home", index: "Home", doors: "Doors", interiors: "Interiors", making: "How we make", studio: "Door studio", company: "Company", contact: "Contact" };
-  const nameFor = (u) => NAMES[u.pathname.split("/").pop().replace(/\.html$/, "")] || "";
-  gsap.set(L, { rotationY: stored ? 0 : -100 }); gsap.set(R, { rotationY: stored ? 0 : 100 });
-  if (stored) {
-    label.textContent = nameFor(location) || stored;
-    wipe.classList.add("active");
-    gsap.set(under, { opacity: .85 }); gsap.set(plate, { opacity: 1 });
-    root.classList.remove("wipe-in");
-    gsap.timeline({ delay: 0.12, onComplete: () => wipe.classList.remove("active") })
-      .to(plate, { opacity: 0, duration: 0.25, ease: "power1.in" }, 0)
-      .to(L, { rotationY: -100, duration: 1.05, ease: "power3.inOut" }, 0.12)
-      .to(R, { rotationY: 100, duration: 1.05, ease: "power3.inOut" }, 0.16)
-      .to(under, { opacity: 0, duration: 0.8, ease: "power2.out" }, 0.35);
-  }
-  const internal = (a) => {
-    if (a.hasAttribute("data-sister") || a.target === "_blank" || a.hasAttribute("download")) return null;
-    const u = new URL(a.href, location.href);
-    const base = location.pathname.replace(/[^/]*$/, "");
-    if (u.origin !== location.origin || !u.pathname.startsWith(base) || u.pathname.slice(base.length).includes("/")) return null;
-    if (u.pathname === location.pathname && u.hash) return null;
-    return /\.html$|\/$/.test(u.pathname) ? u : null;
-  };
-  const seen = new Set();
-  const prefetch = (e) => {
-    const a = e.target.closest && e.target.closest("a[href]");
-    const u = a && internal(a);
-    if (!u || seen.has(u.pathname)) return;
-    seen.add(u.pathname);
-    document.head.appendChild(Object.assign(document.createElement("link"), { rel: "prefetch", href: u.href }));
-  };
-  document.addEventListener("pointerover", prefetch, { passive: true });
-  let leaving = false;
-  document.addEventListener("click", (e) => {
-    const a = e.target.closest("a[href]");
-    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-    const u = internal(a);
-    if (!u || u.href === location.href) return;
-    e.preventDefault();
-    if (leaving) return;
-    leaving = true;
-    const name = nameFor(u);
-    try { sessionStorage.setItem("dsd-wipe", name || "1"); } catch (err) { /* */ }
-    label.textContent = name || " ";
-    wipe.classList.add("active");
-    let gone = false;
-    const go = () => { if (!gone) { gone = true; location.href = u.href; } };
-    gsap.timeline({ onComplete: go })
-      .to(under, { opacity: .85, duration: 0.5, ease: "power2.out" }, 0)
-      .fromTo(L, { rotationY: -100 }, { rotationY: 0, duration: 0.75, ease: "power3.inOut" }, 0)
-      .fromTo(R, { rotationY: 100 }, { rotationY: 0, duration: 0.75, ease: "power3.inOut" }, 0.05)
-      .fromTo(plate, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.62);
-    setTimeout(go, 1500);
-  });
-  window.addEventListener("pageshow", (e) => {
-    if (!e.persisted) return;
-    leaving = false;
-    gsap.killTweensOf([under, L, R, plate]);
-    gsap.set(L, { rotationY: -100 }); gsap.set(R, { rotationY: 100 }); gsap.set([under, plate], { opacity: 0 });
-    wipe.classList.remove("active");
-  });
+  const buttons = $$("[data-menu-open]");
+  const open = setupDialog(menu, ".menu-close");
+  buttons.forEach((b) => b.addEventListener("click", () => {
+    menu.scrollTop = 0;
+    open(b);
+    buttons.forEach((button) => button.setAttribute("aria-expanded", "true"));
+  }));
+  menu.addEventListener("close", () => buttons.forEach((b) => b.setAttribute("aria-expanded", "false")));
+  $$("a", menu).forEach((a) => a.addEventListener("click", () => menu.close()));
 }
 
 /* ---------------- Reveals, statement, counters ---------------- */
@@ -257,22 +150,15 @@ function setupWall() {
   const wall = $("[data-wall]");
   if (!wall) return;
   let down = false, sx = 0, sl = 0, moved = 0, v = 0, lastX = 0, raf = 0;
-  wall.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse") return; down = true; moved = 0; sx = lastX = e.clientX; sl = wall.scrollLeft; cancelAnimationFrame(raf); wall.classList.add("dragging"); });
+  wall.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse" || e.button !== 0) return; down = true; moved = v = 0; sx = lastX = e.clientX; sl = wall.scrollLeft; cancelAnimationFrame(raf); wall.classList.add("dragging"); });
   window.addEventListener("pointermove", (e) => { if (!down) return; const dx = e.clientX - sx; moved = Math.max(moved, Math.abs(dx)); v = e.clientX - lastX; lastX = e.clientX; wall.scrollLeft = sl - dx; });
   window.addEventListener("pointerup", () => {
     if (!down) return; down = false; wall.classList.remove("dragging");
     const glide = () => { v *= 0.94; wall.scrollLeft -= v; if (Math.abs(v) > 0.4) raf = requestAnimationFrame(glide); };
     if (!reduceMotion) raf = requestAnimationFrame(glide);
   });
-  wall.addEventListener("click", (e) => { if (moved > 6) { e.preventDefault(); e.stopPropagation(); } }, true);
-  // a vertical wheel over the corridor moves it sideways until it reaches an end
-  wall.addEventListener("wheel", (e) => {
-    if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
-    const max = wall.scrollWidth - wall.clientWidth;
-    if ((e.deltaY > 0 && wall.scrollLeft >= max - 1) || (e.deltaY < 0 && wall.scrollLeft <= 0)) return;
-    e.preventDefault(); e.stopPropagation();
-    wall.scrollLeft += e.deltaY;
-  }, { passive: false });
+  wall.addEventListener("click", (e) => { if (e.detail && moved > 6) { e.preventDefault(); e.stopPropagation(); } }, true);
+
 }
 
 /* ---------------- Catalogue data ---------------- */
@@ -287,12 +173,13 @@ function catalogue() {
 /* ---------------- Quote list ---------------- */
 const Quote = {
   key: "dsd-quote",
-  items() { return store.get(this.key, []); },
-  save(items) { store.set(this.key, items); this.render(); document.dispatchEvent(new CustomEvent("quotechange")); },
+  items() { return store.get(this.key, this.memory || []); },
+  save(items) { this.memory = items; store.set(this.key, items); this.refresh(); },
+  refresh() { this.render(); document.dispatchEvent(new CustomEvent("quotechange")); },
   add(item) {
     const items = this.items();
     const found = items.find((i) => i.id === item.id);
-    if (found) found.qty += 1; else items.push({ qty: 1, ...item });
+    if (found) Object.assign(found, item, { qty: Math.min(999, found.qty + 1) }); else items.push({ qty: 1, ...item });
     this.save(items);
     const fab = $(".q-fab");
     if (fab) { fab.classList.remove("bump"); void fab.offsetWidth; fab.classList.add("bump"); }
@@ -321,23 +208,26 @@ const Quote = {
 function setupQuote() {
   Quote.render();
   const drawer = $("[data-quote-drawer]");
-  let last = null;
-  const open = () => { last = document.activeElement; drawer.classList.add("open"); drawer.setAttribute("aria-hidden", "false"); setTimeout(() => $("[data-quote-close]", drawer).focus(), 50); };
-  const close = () => { drawer.classList.remove("open"); drawer.setAttribute("aria-hidden", "true"); if (last) last.focus(); };
-  $$("[data-quote-open]").forEach((b) => b.addEventListener("click", open));
-  $("[data-quote-close]", drawer).addEventListener("click", close);
-  drawer.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); trapFocus(drawer, e); });
+  const open = setupDialog(drawer, "[data-quote-close]");
+  $$("[data-quote-open]").forEach((b) => b.addEventListener("click", () => open(b)));
   document.addEventListener("click", (e) => {
-    const li = e.target.closest("[data-qid]");
-    if (!li) return;
-    const id = li.dataset.qid, it = Quote.items().find((i) => i.id === id);
-    if (!it) return;
-    if (e.target.closest("[data-q-inc]")) Quote.setQty(id, it.qty + 1);
-    else if (e.target.closest("[data-q-dec]")) Quote.setQty(id, it.qty - 1);
-    else if (e.target.closest("[data-q-rm]")) Quote.remove(id);
+    const button = e.target.closest("[data-q-inc], [data-q-dec], [data-q-rm]");
+    const row = button?.closest("[data-qid]");
+    if (!row) return;
+    const list = row.parentElement;
+    const { qid } = row.dataset;
+    const item = Quote.items().find((entry) => entry.id === qid);
+    if (!item) return;
+    const next = row.nextElementSibling || row.previousElementSibling;
+    const action = ["data-q-inc", "data-q-dec", "data-q-rm"].find((attr) => button.hasAttribute(attr));
+    const remove = action === "data-q-rm";
+    if (remove) Quote.remove(qid); else Quote.setQty(qid, item.qty + (action === "data-q-inc" ? 1 : -1));
+    const targetId = remove ? next?.dataset.qid : qid;
+    const target = targetId ? $(`[data-qid="${CSS.escape(targetId)}"] [${action}]`, list) : null;
+    (target || $("[data-quote-close]", list.parentElement) || $("[data-qp-form] input")).focus({ preventScroll: true });
   });
-  window.addEventListener("storage", (e) => { if (e.key === Quote.key) Quote.render(); });
-  window.DSDQuote = Quote;
+  window.addEventListener("storage", (e) => { if (e.key === Quote.key || e.key === null) { Quote.memory = null; Quote.refresh(); } });
+  window.addEventListener("pageshow", (e) => { if (e.persisted) Quote.refresh(); });
 }
 
 /* ---------------- Catalogue: filters and search ---------------- */
@@ -345,32 +235,39 @@ function setupCatalogue() {
   const grid = $("[data-door-grid]");
   if (!grid) return;
   const chips = $$("[data-filter]"), input = $("[data-cat-search]"), empty = $("[data-cat-empty]");
+  const clear = $("[data-cat-clear]"), count = $("[data-cat-count]");
   const cards = $$(".door", grid);
-  let fam = "all";
+  let family = "all";
+  const normalize = (value) => value.toLowerCase().replace(/[\s-]+/g, "");
   const apply = () => {
-    const q = (input.value || "").trim().toLowerCase().replace(/\s+/g, "");
-    let n = 0;
-    cards.forEach((c) => {
-      const okF = fam === "all" || c.dataset.family === fam;
-      const okQ = !q || c.dataset.search.replace(/[\s-]/g, "").includes(q.replace(/-/g, ""));
-      const show = okF && okQ;
-      c.classList.toggle("is-hidden", !show);
-      if (show) n++;
+    const query = normalize(input.value);
+    let matches = 0;
+    cards.forEach((card) => {
+      const show = (family === "all" || card.dataset.family === family) && normalize(card.dataset.search).includes(query);
+      card.hidden = !show;
+      if (show) matches++;
     });
-    empty.hidden = n > 0;
-    chips.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === fam)));
-    $$("[data-line]").forEach((p) => (p.hidden = p.dataset.line !== fam));
-    if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+    empty.hidden = matches > 0;
+    count.textContent = `${matches} ${matches === 1 ? "door" : "doors"}`;
+    clear.disabled = family === "all" && !input.value;
+    chips.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === family)));
+    $$("[data-line]").forEach((p) => (p.hidden = p.dataset.line !== family));
   };
-  const setFam = (f, scroll) => {
-    fam = f;
+  const select = (value) => {
+    family = value;
+    const url = new URL(location.href);
+    url.hash = value === "all" ? "" : value;
+    history.replaceState(history.state, "", url);
     apply();
-    if (f !== "all") history.replaceState(null, "", "#" + f); else history.replaceState(null, "", location.pathname);
-    if (scroll) { const t = $("[data-cat-tools]"); const y = t.getBoundingClientRect().top + window.scrollY - 60; if (lenis) lenis.scrollTo(y); else window.scrollTo({ top: y, behavior: "smooth" }); }
   };
-  chips.forEach((b) => b.addEventListener("click", (e) => { e.preventDefault(); setFam(b.dataset.filter, false); }));
+  chips.forEach((b) => b.addEventListener("click", () => select(b.dataset.filter)));
+  clear.addEventListener("click", () => { input.value = ""; select("all"); input.focus(); });
   input.addEventListener("input", apply);
-  const fromHash = () => { const h = location.hash.slice(1); if (h && chips.some((b) => b.dataset.filter === h)) setFam(h, true); };
+  const fromHash = () => {
+    const hash = location.hash.slice(1);
+    family = chips.some((b) => b.dataset.filter === hash) ? hash : "all";
+    apply();
+  };
   fromHash();
   window.addEventListener("hashchange", fromHash);
 }
@@ -383,10 +280,12 @@ function setupPanel() {
   const P = data.p, F = data.f;
   const stage = $("[data-pm-stage]", panel), thumbs = $("[data-pm-thumbs]", panel);
   const STUDIO = { designer: "wave", carved: "arch", entrance: "double", panel: "sixpanel", glass: "glass", flush: "flush" };
-  let list = [], idx = 0, lastFocus = null;
+  const show = setupDialog(panel, "[data-panel-close]");
+  const details = $(".panel-text", panel);
+  let list = [], idx = 0;
   const visibleIds = (fromEl) => {
-    const scope = fromEl.closest("[data-door-grid], .rooms") || document;
-    return $$("[data-product]", scope).filter((el) => !el.classList.contains("is-hidden")).map((el) => el.dataset.product);
+    const scope = fromEl.closest("[data-door-grid], .rooms, .featured-doors") || document;
+    return $$("[data-product]", scope).filter((el) => !el.hidden).map((el) => el.dataset.product);
   };
   const showImg = (p, i) => {
     const im = p.i[i];
@@ -418,47 +317,44 @@ function setupPanel() {
     $("[data-pt-pos]", panel).textContent = list.length > 1 ? `${idx + 1} / ${list.length}` : "";
     $$("[data-pt-step]", panel).forEach((b) => (b.hidden = list.length < 2));
     panel.dataset.current = id;
+    details.scrollTop = 0;
   };
   const open = (id, fromEl) => {
+    if (!Object.hasOwn(P, id)) return;
     list = fromEl ? visibleIds(fromEl) : [id];
-    idx = Math.max(0, list.indexOf(id));
-    lastFocus = document.activeElement;
+    if (!list.includes(id)) list = [id];
+    idx = list.indexOf(id);
     fill(id);
-    panel.classList.add("open");
-    panel.setAttribute("aria-hidden", "false");
-    document.body.style.overflow = "hidden";
-    if (lenis) lenis.stop();
-    setTimeout(() => $(".panel-x", panel).focus(), 60);
+    show(fromEl || $("#main"));
   };
-  const close = () => {
-    panel.classList.remove("open");
-    panel.setAttribute("aria-hidden", "true");
-    document.body.style.overflow = "";
-    if (lenis) lenis.start();
-    if (lastFocus) lastFocus.focus();
+  const step = (direction) => {
+    if (list.length < 2) return;
+    idx = (idx + direction + list.length) % list.length;
+    fill(list[idx]);
+    if (!panel.contains(document.activeElement)) $(".panel-x", panel).focus({ preventScroll: true });
   };
-  const step = (d) => { if (list.length < 2) return; idx = (idx + d + list.length) % list.length; fill(list[idx]); };
   document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-product]");
-    if (b && !b.closest("[data-panel]")) { e.preventDefault(); open(b.dataset.product, b); }
+    const button = e.target.closest("[data-product]");
+    if (button) { e.preventDefault(); open(button.dataset.product, button); }
   });
-  $$("[data-panel-close]", panel).forEach((b) => b.addEventListener("click", close));
   $$("[data-pt-step]", panel).forEach((b) => b.addEventListener("click", () => step(+b.dataset.ptStep)));
   panel.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") close();
-    else if (e.key === "ArrowRight") step(1);
-    else if (e.key === "ArrowLeft") step(-1);
-    trapFocus(panel, e);
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    e.preventDefault();
+    step(e.key === "ArrowRight" ? 1 : -1);
   });
   $("[data-pt-add]", panel).addEventListener("click", (e) => {
     const id = panel.dataset.current, p = P[id];
-    Quote.add({ id, name: p.n, sub: [p.m, F[p.f] ? F[p.f][1] : ""].filter(Boolean).join(" · "), img: p.i[0][1] });
+    Quote.add({ id, name: p.n, sub: [p.m, F[p.f] ? F[p.f][1] : ""].filter(Boolean).join(" · "), img: p.i[0][1], size: p.s.Size || p.s.Sizes || p.s.Dimensions });
     e.currentTarget.textContent = "Added · add one more";
     e.currentTarget.classList.add("added");
   });
   // a door chosen on Home or in the studio opens straight away
   const want = new URLSearchParams(location.search).get("door");
-  if (want && P[want]) { const el = $(`[data-product="${CSS.escape(want)}"]`); open(want, el); }
+  if (want && Object.hasOwn(P, want)) {
+    const el = $(`[data-door-grid] [data-product="${CSS.escape(want)}"], .rooms [data-product="${CSS.escape(want)}"]`);
+    open(want, el);
+  }
 }
 
 /* ---------------- Contact: build the message ---------------- */
@@ -467,26 +363,33 @@ function setupQuotePage() {
   if (!form) return;
   const preview = $("[data-qp-preview]"), status = $("[data-qp-status]");
   const email = form.dataset.email || "";
-  const saved = store.get("dsd-form", {});
-  Object.entries(saved).forEach(([k, v]) => {
-    const f = form.elements[k];
-    if (!f) return;
-    if (f instanceof RadioNodeList) [...f].forEach((r) => (r.checked = r.value === v)); else f.value = v;
-  });
+  const draftKey = "dsd-form";
+  const restore = () => {
+    const saved = store.get(draftKey, {}) || {};
+    for (const name of ["name", "city", "phone", "email", "position", "wood", "finish", "notes"]) {
+      const field = form.elements[name];
+      if (field instanceof RadioNodeList) [...field].forEach((radio) => { radio.checked = radio.value === saved[name]; });
+      else field.value = saved[name] || "";
+    }
+  };
+  restore();
   const text = () => {
     const fd = new FormData(form);
     const items = Quote.items();
     const lines = ["Hello D.S. Doors,", "", "Please quote for the following."];
     if (items.length) {
       lines.push("");
-      items.forEach((i, k) => lines.push(`${k + 1}. ${i.name}${i.sub ? ` (${i.sub})` : ""} × ${i.qty}`));
+      items.forEach((i, k) => {
+        lines.push(`${k + 1}. ${i.name}${i.sub ? ` (${i.sub})` : ""} × ${i.qty}`);
+        if (i.size) lines.push(`   Size: ${i.size}`);
+      });
     }
     const pos = fd.get("position"), wood = fd.get("wood"), fin = fd.get("finish"), notes = (fd.get("notes") || "").trim();
     if (pos || wood || fin) lines.push("");
     if (pos) lines.push(`Where: ${pos}`);
     if (wood) lines.push(`Wood: ${wood}`);
     if (fin) lines.push(`Finish: ${fin}`);
-    if (notes) lines.push("", notes);
+    if (notes) lines.push("", "Requested sizes and notes:", notes);
     const name = (fd.get("name") || "").trim(), city = (fd.get("city") || "").trim(), phone = (fd.get("phone") || "").trim(), mail = (fd.get("email") || "").trim();
     lines.push("", "Thank you,");
     lines.push([name || "[your name]", city].filter(Boolean).join(", "));
@@ -496,28 +399,205 @@ function setupQuotePage() {
   };
   const update = () => {
     preview.textContent = text();
-    const fd = Object.fromEntries(new FormData(form));
-    store.set("dsd-form", fd);
     const em = $("[data-qp-email]");
     if (email) { em.hidden = false; em.href = `mailto:${email}?subject=${encodeURIComponent("Quote request")}&body=${encodeURIComponent(text())}`; }
   };
-  form.addEventListener("input", update);
-  form.addEventListener("change", update);
+  form.addEventListener("input", () => {
+    store.set(draftKey, Object.fromEntries(new FormData(form)));
+    update();
+  });
+  window.addEventListener("pageshow", (e) => { if (e.persisted) { restore(); update(); } });
   document.addEventListener("quotechange", update);
-  const copy = async () => {
-    const t = text();
-    try { await navigator.clipboard.writeText(t); return true; }
-    catch (e) {
-      const ta = Object.assign(document.createElement("textarea"), { value: t });
-      ta.style.position = "fixed"; ta.style.opacity = "0";
-      document.body.appendChild(ta); ta.select();
-      let ok = false; try { ok = document.execCommand("copy"); } catch (err) { /* */ }
-      ta.remove(); return ok;
-    }
-  };
-  $("[data-qp-copy]").addEventListener("click", async () => { status.textContent = (await copy()) ? "Copied. Paste it into a message, a WhatsApp chat or an email to us." : "Select the message above and copy it."; });
-  $("[data-qp-enquiry]").addEventListener("click", async () => { status.textContent = (await copy()) ? "Copied. Paste it into the description box on our enquiry form." : "Select the message above, copy it, then paste it into the form."; });
+  $("[data-qp-copy]").addEventListener("click", async () => {
+    status.textContent = await copyText(text()) ? "Brief copied." : "Select and copy the brief above.";
+  });
+  $("[data-qp-download]").addEventListener("click", () => {
+    const url = URL.createObjectURL(new Blob([text()], { type: "text/plain;charset=utf-8" }));
+    const link = Object.assign(document.createElement("a"), { href: url, download: "ds-doors-quote-brief.txt" });
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    status.textContent = "Quote brief downloaded.";
+  });
+  form.addEventListener("submit", (e) => e.preventDefault());
   update();
+}
+
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    const active = document.activeElement;
+    const target = Object.assign(document.createElement("textarea"), { value: text, readOnly: true });
+    Object.assign(target.style, { position: "fixed", opacity: "0" });
+    document.body.append(target);
+    target.select();
+    let copied = false;
+    try { copied = document.execCommand("copy"); } catch { /* Clipboard unavailable. */ }
+    target.remove();
+    active.focus({ preventScroll: true });
+    return copied;
+  }
+}
+
+/* ---------------- Studio and optional 3D preview ---------------- */
+function setupDoorPreview(readSelection = () => ({})) {
+  const host = $("[data-door3d]");
+  if (!host) return null;
+  const load = $("[data-d3-load]", host), status = $("[data-d3-status]", host);
+  let scene, pending = Promise.resolve();
+  const fail = () => {
+    if (scene) { scene.disposed = true; scene.renderer.dispose(); }
+    host.classList.remove("d3-ready");
+    $("canvas", host)?.remove();
+    $$("[data-d3-controls]", host).forEach((el) => { el.hidden = true; });
+    scene = null;
+    load.hidden = true;
+    status.textContent = "3D is unavailable on this device.";
+  };
+  const sync = (changes) => {
+    const active = scene;
+    if (!active) return pending;
+    pending = pending.then(() => {
+      if (scene === active) return active.set(changes);
+    }).catch(fail);
+    return pending;
+  };
+  load.hidden = false;
+  load.addEventListener("click", async () => {
+    load.disabled = true;
+    status.textContent = "Loading the 3D preview…";
+    try {
+      const { createDoorPreview } = await import("./door3d.mjs");
+      scene = await createDoorPreview(host, readSelection());
+      await sync(readSelection());
+      if (!scene) return;
+      $$("[data-d3-controls]", host).forEach((el) => { el.hidden = false; });
+      if (document.activeElement === load || document.activeElement === document.body) {
+        $("[data-d3-open]", host).focus({ preventScroll: true });
+      }
+      load.hidden = true;
+      status.textContent = "";
+    } catch {
+      fail();
+    }
+  });
+  $("[data-d3-open]", host).addEventListener("click", (e) => {
+    if (scene) e.currentTarget.setAttribute("aria-pressed", String(scene.toggleOpen()));
+  });
+  $$("[data-d3-wood]", host).forEach((button) => button.addEventListener("click", () => {
+    $$("[data-d3-wood]", host).forEach((swatch) => swatch.setAttribute("aria-pressed", String(swatch === button)));
+    sync({ wood: button.dataset.d3Wood });
+  }));
+  const light = $("[data-d3-light]", host);
+  if (light) {
+    light.addEventListener("click", () => {
+      if (!scene) return;
+      const night = !scene.state.night;
+      scene.setNight(night, true);
+      light.setAttribute("aria-pressed", String(night));
+    });
+    document.addEventListener("themechange", (e) => {
+      if (!scene?.lightLocked) light.setAttribute("aria-pressed", String(e.detail.dark));
+    });
+    light.setAttribute("aria-pressed", String(root.dataset.theme === "dark"));
+  }
+  $("[data-d3-reset]", host)?.addEventListener("click", () => scene?.resetView(false));
+  return sync;
+}
+
+function setupStudio() {
+  const studio = $("[data-studio]");
+  if (!studio) { setupDoorPreview(); return; }
+  const options = Object.fromEntries(["design", "wood", "finish", "metal"].map((key) =>
+    [key, $$(`[role="radio"][data-${key}]`, studio)]));
+  const params = new URLSearchParams(location.search);
+  const selected = Object.fromEntries(Object.entries(options).map(([key, buttons]) =>
+    [key, buttons.find((b) => b.dataset[key] === params.get(key)) || buttons.find((b) => b.getAttribute("aria-checked") === "true")]));
+  const readSelection = () => Object.fromEntries(Object.entries(selected).map(([key, button]) => [key, button.dataset[key]]));
+  const sync = setupDoorPreview(readSelection);
+  const models = JSON.parse($("#studio-models").textContent);
+  const elevation = $("[data-st-elevation] svg", studio), leaf = $("[data-st-leaf]", elevation);
+  const status = $("[data-st-status]", studio), add = $("[data-st-add]", studio);
+  const addLabel = add.textContent;
+  let addedTimer;
+
+  const render = (updateModels) => {
+    const { design, wood, finish, metal } = readSelection();
+    const designName = selected.design.dataset.name;
+    const woodName = selected.wood.textContent.trim();
+    const double = design === "double";
+    Object.entries(options).forEach(([key, buttons]) => buttons.forEach((button) => {
+      const checked = button === selected[key];
+      button.setAttribute("aria-checked", String(checked));
+      button.tabIndex = checked ? 0 : -1;
+    }));
+    $("[data-st-title]", studio).textContent = `${designName} in ${woodName}`;
+    $(".st-dims", studio).textContent = `2134 × ${double ? "1372" : "914"} × 42 mm · ${double ? "double" : "single"} leaf`;
+    $("[data-st-wood-name]", studio).textContent = woodName;
+    $("title", elevation).textContent = `${designName} in ${woodName}, ${finish} finish, ${metal} handle. Front elevation.`;
+    $("image", elevation).setAttribute("href", `assets/wood/${wood}-sw.jpg`);
+    const detail = $("[data-st-detail]", elevation);
+    detail.replaceChildren(...[...$("svg", selected.design).children].slice(1).map((shape) => shape.cloneNode(true)));
+    leaf.dataset.design = design;
+    leaf.setAttribute("transform", double ? "scale(1.5 1)" : "");
+    elevation.setAttribute("viewBox", double ? "0 0 45 60" : "0 0 30 60");
+    $("[data-st-second-handle]", elevation).toggleAttribute("hidden", !double);
+    $("[data-st-sheen]", elevation).setAttribute("opacity", { matt: .06, satin: .22, gloss: .5 }[finish]);
+    $("[data-st-hardware]", elevation).setAttribute("fill", { brass: "#c9a25e", steel: "#c9ccd0", black: "#252323" }[metal]);
+    if (updateModels) {
+      const model = models[selected.design.dataset.family];
+      const price = (value) => value.toLocaleString("en-IN");
+      $("[data-st-price]", studio).textContent = model.lo ?
+        `${model.name}: ₹${price(model.lo)} to ₹${price(model.hi)} per sq ft in our catalogue.` : model.name;
+      $("[data-st-models]", studio).innerHTML = model.m.slice(0, 4).map(([id, name, number, img]) =>
+        `<a href="doors.html?door=${encodeURIComponent(id)}"><span><img src="${esc(img)}" alt="" loading="lazy"></span><span class="mono">${esc(number || name)}</span></a>`).join("");
+    }
+    const url = new URL(location.href);
+    Object.entries(readSelection()).forEach(([key, value]) => url.searchParams.set(key, value));
+    history.replaceState(history.state, "", url);
+  };
+
+  Object.entries(options).forEach(([key, buttons]) => buttons.forEach((button, index) => {
+    const select = (choice) => {
+      if (selected[key] === choice) return;
+      selected[key] = choice;
+      render(key === "design");
+      sync({ [key]: choice.dataset[key] });
+      clearTimeout(addedTimer);
+      add.textContent = addLabel;
+      status.textContent = "";
+    };
+    button.addEventListener("click", () => select(button));
+    button.addEventListener("keydown", (e) => {
+      const offset = { ArrowLeft: -1, ArrowUp: -1, ArrowRight: 1, ArrowDown: 1 }[e.key];
+      if (!offset) return;
+      e.preventDefault();
+      const choice = buttons[(index + offset + buttons.length) % buttons.length];
+      select(choice);
+      choice.focus();
+    });
+  }));
+  add.addEventListener("click", () => {
+    const { design, wood, finish, metal } = readSelection();
+    Quote.add({
+      id: `studio-${design}-${wood}-${finish}-${metal}`,
+      name: `${selected.design.dataset.name}, ${selected.wood.textContent.trim()}`,
+      sub: `Door studio · ${finish} finish · ${metal} handle`,
+      size: `2134 × ${design === "double" ? "1372" : "914"} × 42 mm (preview)`,
+      wood,
+    });
+    add.textContent = "Added to your quote list";
+    status.textContent = "Design added to your quote list.";
+    clearTimeout(addedTimer);
+    addedTimer = setTimeout(() => { add.textContent = addLabel; }, 2200);
+  });
+  $("[data-st-share]", studio).addEventListener("click", async () => {
+    status.textContent = await copyText(location.href) ? "Design link copied." : "Copy the design link from your address bar.";
+  });
+  render(true);
 }
 
 /* ---------------- How we make ---------------- */
@@ -562,38 +642,17 @@ function setupWoods() {
     btns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
     const s = b.dataset.wood;
     const pre = new Image();
-    pre.onload = () => { img.src = pre.src; img.alt = `${b.dataset.name} grain on a full door face`; };
+    img.src = `assets/wood/${s}-sw.jpg`;
+    img.alt = `${b.dataset.name} grain on a full door face`;
+    pre.onload = () => {
+      if (b.getAttribute("aria-pressed") === "true") img.src = pre.src;
+    };
     pre.src = `assets/wood/${s}.jpg`;
     nm.textContent = b.dataset.name; org.textContent = b.dataset.origin;
     link.href = `studio.html?wood=${s}`;
   };
   btns.forEach((b) => b.addEventListener("click", () => pick(b)));
-  pick(btns[0]);
-}
-
-/* ---------------- Cursor ---------------- */
-function setupCursor() {
-  const c = $(".cursor");
-  if (!c || !finePointer || reduceMotion) return;
-  root.classList.add("has-cursor");
-  const ring = $(".cursor-ring", c), dot = $(".cursor-dot", c);
-  let x = innerWidth / 2, y = innerHeight / 2, rx = x, ry = y, shown = false;
-  window.addEventListener("pointermove", (e) => {
-    if (e.pointerType !== "mouse") return;
-    x = e.clientX; y = e.clientY;
-    if (!shown) { rx = x; ry = y; shown = true; c.classList.remove("is-hidden"); }
-    const t = e.target;
-    c.classList.toggle("is-link", !!t.closest("a, button, [role=button], label, summary, [data-product]"));
-    c.classList.toggle("is-text", !!t.closest("input, textarea, select, canvas"));
-  }, { passive: true });
-  document.addEventListener("pointerleave", () => c.classList.add("is-hidden"));
-  const tick = () => {
-    rx += (x - rx) * 0.2; ry += (y - ry) * 0.2;
-    ring.style.transform = `translate3d(${rx}px,${ry}px,0)`;
-    dot.style.transform = `translate3d(${x}px,${y}px,0)`;
-    requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
+  btns.forEach((b, i) => b.setAttribute("aria-pressed", String(i === 0)));
 }
 
 /* ---------------- Misc ---------------- */
@@ -612,11 +671,8 @@ function setupStale() {
 
 function init() {
   setupTheme();
-  setupLoader();
-  setupPageTransitions();
   setupMasthead();
   setupMenu();
-  setupSmoothScroll();
   setupReveals();
   setupStatement();
   setupCounters();
@@ -625,10 +681,10 @@ function init() {
   setupCatalogue();
   setupPanel();
   setupQuotePage();
+  setupStudio();
   setupProcess();
   setupAnatomy();
   setupWoods();
-  setupCursor();
   setupYear();
   setupStale();
 }
