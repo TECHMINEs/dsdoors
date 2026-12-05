@@ -53,6 +53,7 @@
   --f-brand: "Open Sans", "Helvetica Neue", Arial, sans-serif;
 
   --gutter: clamp(1rem, 4vw, 3.5rem);
+  --mast-height: clamp(108px, 8.8vw, 152px);
   --max: 1440px;
   --ease: cubic-bezier(.22, 1, .36, 1);
   --ease-in-out: cubic-bezier(.65, 0, .35, 1);
@@ -177,7 +178,7 @@ html[data-theme="dark"] .btn-light { --bg: #f1ebe3; --fg: #15110d; }
 /* ---------- 4. Masthead: the firm's banner ---------- */
 .masthead { position: relative; z-index: 50; background: #e7dfd2; color: #1d1814; transition: background-color .6s var(--ease); }
 .mast-top {
-  position: relative; overflow: hidden; height: clamp(108px, 8.8vw, 152px); display: grid; place-items: center;
+  position: relative; overflow: hidden; height: var(--mast-height); display: grid; place-items: center;
   background: linear-gradient(180deg, #e6ddcf 0%, #ece4d8 55%, #e3d9ca 100%); transition: background .6s var(--ease);
 }
 .mast-top::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: #2a1d14; z-index: 1; }
@@ -675,7 +676,7 @@ html[data-theme="dark"] .anatomy g.on .ap, html[data-theme="dark"] .anatomy g:ho
 
 /* ---------- 17. Door studio ---------- */
 .studio { display: grid; grid-template-columns: 1fr minmax(340px, 420px); min-height: calc(100svh - 60px); border-bottom: 1px solid var(--line); }
-.studio-stage { position: sticky; top: 0; height: 100svh; max-height: 980px; overflow: hidden; background: radial-gradient(ellipse 60% 70% at 50% 55%, #f7f1e8, #e4dacb); }
+.studio-stage { position: sticky; top: 0; height: max(440px, calc(100svh - var(--mast-height) - 3.7rem)); max-height: 980px; overflow: hidden; background: radial-gradient(ellipse 60% 70% at 50% 55%, #f7f1e8, #e4dacb); }
 html[data-theme="dark"] .studio-stage { background: radial-gradient(ellipse 60% 70% at 50% 55%, #2a1f17, #100c0a); }
 .studio-stage canvas { position: absolute; inset: 0; width: 100% !important; height: 100% !important; touch-action: none; }
 .st-elevation { height: 66%; width: min(60%, 25rem); }
