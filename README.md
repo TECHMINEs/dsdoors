@@ -83,10 +83,8 @@ Change these, then build.
 | What | File | Line |
 |---|---|---|
 | Main phone, email, address, map | `build.py` | 35–38 |
-| Phone given to search engines | `build.py` | 445 |
-| D.K. Jangid's visiting card | `build.py` | 362–366 |
-| The contact page | `src/pages/contact.html` | 3, 27–35 |
-| The contact card people save | `Website/assets/files/dk-jangid.vcf` | 8–11 |
+| Phone given to search engines | `build.py` | 437 |
+| The contact page | `src/pages/contact.html` | 3, 26–34 |
 
 To find every place a number is used:
 

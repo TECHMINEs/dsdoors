@@ -358,14 +358,6 @@ def block_make(_):
     return f'<div class="make">{cols}</div>'
 
 
-def block_card(_):
-    tel = '<a href="tel:+919899992808"><i>Mobile</i>98999 92808</a><span><i>Office</i><a href="tel:+911294199702">0129 419 9702</a>, <a href="tel:+911294199777">9777</a></span>'
-    return f'''<div class="vcw"><article class="vc" aria-label="D.K. Jangid's visiting card"><div class="vc-p"></div><span class="vc-e"><img src="assets/images/brand/emblem.svg" alt="The company's emblem, established 1961" width="146" height="100"></span>
-<svg class="vc-tri" viewBox="0 0 56 146" aria-hidden="true"><path d="M36 0 18 30h36zM18 31 0 61h36zM56 92 38 62h18zM36 93 18 123h36zM18 124 0 146h36zM56 124l-14 22h14z"/></svg>
-<div class="vc-t"><p class="vc-1"><b>D.K. Jangid</b>(M.Arch, AIIA)<br>Managing Director</p><p class="vc-2"><img src="assets/images/brand/word.svg" alt="D.S. Doors India Ltd." width="300" height="22"></p><p class="vc-3">Leader in high quality<br>wooden products</p><p class="vc-n">{tel}<a href="mailto:sales@dsdoors.net"><i>Email</i>sales@dsdoors.net</a></p></div></article>
-<div class="acts"><a class="btn" href="assets/files/dk-jangid.vcf" download="D.K. Jangid, D.S. Doors.vcf">Save the contact</a><a class="btn btn2" href="tel:+919899992808">Call</a></div></div>'''
-
-
 def page_name(n):
     return {1: 'Cover', 20: 'Back cover'}.get(n, f'Page {n - 1}')
 
@@ -414,7 +406,7 @@ def block_hung(arg):
 
 
 BLOCKS = {'rack': block_rack, 'kinds': block_kinds, 'tones': block_tones, 'doorgrid': block_doorgrid, 'rooms': block_rooms, 'videos': block_videos,
-          'woods': block_woods, 'windows': block_windows, 'windowscene': block_windowscene, 'make': block_make, 'book': block_book, 'card': block_card, 'card2': block_card2, 'img': block_img, 'door': block_door, 'hung': block_hung, 'arrow': lambda _: ARROW, 'out': lambda _: OUTL, 'plus': lambda _: PLUS}
+          'woods': block_woods, 'windows': block_windows, 'windowscene': block_windowscene, 'make': block_make, 'book': block_book, 'card2': block_card2, 'img': block_img, 'door': block_door, 'hung': block_hung, 'arrow': lambda _: ARROW, 'out': lambda _: OUTL, 'plus': lambda _: PLUS}
 
 
 def expand(html):

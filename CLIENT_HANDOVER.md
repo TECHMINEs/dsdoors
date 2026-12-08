@@ -12,7 +12,7 @@ Address: <https://techmines.github.io/dsdoors/>
 | Windows, Interiors, The works | The rest of what the firm makes, and how |
 | Try a door | Any door on any wall, or in a visitor's own photograph. The photograph stays on their device |
 | Catalogue | The printed 2025–26 catalogue as a book, and as a PDF |
-| Company | The founders, the directors and D.K. Jangid's visiting card |
+| Company | The founders, the directors and the company's history |
 | My list | A list of doors with sizes and an estimate, to print, email or share |
 
 **Enquiries.** The site has no server, so the list opens in the visitor's own email app, addressed to sales@dsdoors.net. Nothing is sent until they press send there.
