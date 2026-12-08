@@ -1,0 +1,24 @@
+<!--
+title: Try a door
+description: Try any D.S. Doors door on a painted wall or on a photo of your own house. Change the polish finish, swing it open, match the light, and save the picture.
+nav: studio
+js: warp studio
+-->
+<h1 class="vh">Try a door</h1>
+<section class="st" id="yours" data-studio>
+  <div class="st-view">
+    <div class="st-wall wallpaint" data-st-wall><div class="dp-hang" data-st-hang></div><div class="dp-floor" aria-hidden="true"></div></div>
+    <div class="st-own" data-st-own hidden><canvas></canvas><div class="st-h" data-st-h></div>
+      <div class="st-drop" data-st-drop><p>Choose a photo of your wall, doorway or old door</p><div class="acts"><label class="btn">Choose a photo<input type="file" accept="image/*" class="vh" data-st-file></label><label class="btn btn2 cam">Use the camera<input type="file" accept="image/*" capture="environment" class="vh" data-st-file></label></div><p class="st-s">Or start with one of ours</p><div class="st-sm"><button type="button" data-sample="hall">{{img hall The hall|160px}}<span>A hall</span></button><button type="button" data-sample="roomdoor">{{img roomdoor The bathroom|160px}}<span>A bathroom</span></button></div><p class="st-n">Your photo stays on this device.</p></div>
+    </div>
+    <div class="st-bar"><div class="seg" role="group" aria-label="Where to hang it"><button type="button" data-mode="wall" aria-pressed="true">Painted wall</button><button type="button" data-mode="own" aria-pressed="false">My own wall</button></div><div class="st-bt"><button type="button" class="pill" data-open aria-pressed="false"><span>Open it</span><span>Close it</span></button><button type="button" class="pill" data-st-ba hidden>Hold to see before</button><button type="button" class="pill" data-st-new hidden>Another photo</button></div></div>
+  </div>
+  <aside class="st-p">
+    <div class="st-now"><div><b data-st-name></b><span data-st-meta></span></div><a class="more" data-st-link href="doors.html">Details</a></div>
+    <div class="st-g"><h2>Door</h2><div class="st-k" data-st-kinds role="group" aria-label="Kind"></div><div class="st-ds" data-st-doors role="listbox" aria-label="Doors"></div></div>
+    <div class="st-g"><h2>Polish finish <span data-st-stain-n>As made</span></h2><div class="st-c" data-st-stains role="group" aria-label="Polish finish"></div></div>
+    <div class="st-g" data-only="wall"><h2>Wall</h2><div class="paint paint-l" role="group" aria-label="Paint the wall" data-paint></div></div>
+    <div class="st-g" data-only="own" hidden><h2>Match the light</h2><label class="rng"><span>Brightness</span><input type="range" min="35" max="150" value="100" data-st-r="bright"></label><label class="rng"><span>Warmth</span><input type="range" min="-50" max="50" value="0" data-st-r="warm"></label><button type="button" class="more" data-st-auto>Match it for me</button></div>
+    <div class="st-a"><button type="button" class="btn" data-st-add>Add to my list</button><button type="button" class="btn btn2" data-st-save>Save the picture</button><button type="button" class="more" data-st-share>Copy a link to this</button><p class="st-n">The polish finish brings out the grain and the beauty of the wood. We will show you real samples before your door is polished.</p></div>
+  </aside>
+</section>

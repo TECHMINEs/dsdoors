@@ -1,0 +1,144 @@
+# id	source	model	family	price	name	line	tone	flat	opts
+ds-745	6c151591	DS-745	carved	2358	Garland	A Ganesha in an oval wreath, swags and a carved apron above one plain panel		.25	crop=0.6,1.2,0.6,0.3 heal=side:.2-.79
+dsw-735	9bd6e1cc	DSW-735	carved	1993	Brass star	Twenty-one framed squares, each with a cast brass star, and studs between them		.2	nolabel crop=0.8,0.8,0.8,0.8
+dsw-775	1bbc2d90	DSW-775	carved	2870	Ganesha	A dancing Ganesha cut in deep relief, with a border of vines	walnut	.3	nolabel crop=0.5,0.5,0.8,1.4
+chakra	Client 2026-12-07/sun-double-door.jpg		entrance		Chakra	A wheel of carved rings and rays across two leaves, in a frame of herringbone and lotus			own=2,64 438,62 433,1 637,1 630,62 1069,62 1069,1463 2,1463|154,1409,914,1463|136,330,160,1130
+haveli	da9e9129		entrance	4101	Haveli	A pair of carved leaves under a keystone arch, between two columns	mahogany	.3
+dsw-791	cb4223bb	DSW-791	entrance	4439	Moon gate	Double doors with a round pierced screen and turned posts	walnut	.35
+dsw-1228	04e4b977	DSW-1228	entrance	1178	Peacock	Double doors inlaid in green, rust, blue and bleached wood		0	nolabel
+dsw-1221	3cb77654	DSW-1221	entrance	1178	Surya	A sun split across two leaves, its rays cut as shallow grooves		.3
+dsw-902	e41ba3c3	DSW-902	glass	1935	Three-fold	Three leaves that fold back on themselves, with leaded glass		.1	nolabel crop=1,0.6,1,0.8
+ds-739	0135a955	DS-739	carved	2252	Roshandan	An arched door of rosettes and scrolls under a fanlight of carved wood		.2	arch=.503,.482,.455,.02,1.94
+ds-772	8b2e2fe1	DS-772	carved	2117	Temple arch	Figures, animals and flowers carved edge to edge in an arched frame		.15	arch=.4985,.474,.47,.018,1.94
+dsw-734	bea14b58	DSW-734	carved	1689	Bagh	Foliage carved into an oval above and a square below	teak	.3
+dsw-780	73c74ce5	DSW-780	carved	1235	Poppy	Poppies cut into pale ash, left close to its natural colour		.25	heal=side:.12-.9
+dsw-625	83d2f9e5	DSW-625	carved	1617	Basket	Curved blocks that pass over and under like woven cane		.2
+ds-1083b	5cc10529	DS-1083B	carved	2668	Scroll	One scroll from top to bottom, cut in three dimensions on the CNC		.2
+dsw-623	28046941	DSW-623	carved		Bowed column	Rounded staves with a window, two bow ties and a ribbed belt	mahogany	.4	heal=fsr
+ds-733	7c217591	DS-733	carved	1403	Brass spray	Brass let into dark panels as small flowering sprays		.1	heal=side:.2-.79
+ds-740	bea9f114	DS-740	carved	2001	Round light	A carved pediment round a porthole of etched glass		.2	heal=fsr
+ds-777	ae1be871	DS-777	carved	1557	Painted inlay	Fielded panels with dark sprays and an eye at the centre		.2	heal=side:.2-.79
+dsw-622	877af4c3	DSW-622	designer	1480	Spine	A red wood spine let into pale boards, under a small window		.2
+ds-1014	68942968	DS-1014	designer	1096	Fort	Pointed arches picked out in round studs, finished black	charcoal	.3	heal=side:.16-.84
+ds-2002	44aaa73e	DS-2002	designer	2799	Kite	Cut diamonds with a brass stud at every crossing		.2
+dsw-1054	0ae78c6d	DSW-1054	designer	991	Lattice	Long hexagons and diamonds in raised moulding	mahogany	.35	nolabel crop=0.5,0,2.6,0
+ds-1056	bd47deae	DS-1056	designer	897	River	A groove that wanders between a grid and a plain field	mahogany	.3
+dsw-1032	02b2a31b	DSW-1032	designer	946	Bow	A ribbed bow on one side, six raised squares on the other	mahogany	.4
+ds-1039	8e994f40	DSW-1039	designer	991	Seven squares	Seven raised squares between two strips of scrolls	walnut	.35
+dsw-1046	3279f97a	DSW-1046	designer	861	Medallion	A turned rosette between two moulded panels		.35
+dsw-1201	46cac9b1	DSW-1201	designer	897	Three moons	Three rings over a long diagonal, with three rules at the foot		.3
+dsw-1013	5c69d945	DSW-1013	designer	992	Bastion	A studded ring across two studded panels	mahogany	.45	heal=side:.08-.92
+ds-1031	5b465f75	DSW-1031	designer	586	Lily	Two buds on one stem, drawn in a fine groove	charcoal	.45
+ds-1082	deb418ae	DS-1082	designer	1084	Parquet	Grooved blocks laid left and right like a parquet floor		.35
+ds-1071b	ba052f6d	DS-1071B	designer	1178	Pyramid	Sixty-five cut pyramids in an even grid		.35
+ds-1016	fd574200	DSW-1016	designer	897	Mosaic	Squares and bars in a pattern that turns from top to bottom		.3	heal=side:.2-.79
+ds-1015	9df9bebc	DS-1015	designer	991	Three ovals	Three ovals tied together with raised moulding	walnut	.35	heal=side:.2-.79
+ds-1012	72c2d246	DS-1012	designer	897	Sail	Curved rails that cut the door like the ribs of a sail	teak	.3	heal=side:.15-.85
+dsw-1007	7fd715d5	DSW-1007	designer	850	Bullseye	A ringed disc on the lock rail, with one arched panel above	mahogany	.75	heal=side:.2-.79
+ds-1027	41b3ed4c	DSW-1027	designer	991	Cathedral	Two panels with soft shouldered curves	mahogany	.5
+ds-1009	326bae8f	DS-1009	designer	850	Two-panel arch	A tall arched panel over a square one	mahogany	.8	heal=side:.2-.79
+ds-1002	2fe63f4e	DSW-1002	designer	861	Colonial	Two long panels over four small ones		.45
+dsw-1003	5b5d8f36	DSW-1003	designer	897	Keyhole	A tall arch with panels stepped round it		.25	crop=0.4,0.3,0.6,0
+plank	d1738d3b		designer	894	Plank	Broad boards with a shadow line between each	mahogany	.4
+ds-504	308005a3	DS-504	panel	1116	Eighteen panel	Eighteen deep raised panels in pale unpolished wood	ash	.2	nolabel crop=0.6,0.6,0.6,0.2
+heavy-arch	10e5779e		panel	1026	Nine panel arch	A central arch with eight raised panels round it	teak	.35
+ds-430	ee3ef660	DS-430	panel	1006	Four panel	Four fielded panels in strong open grain		.15	heal=side:.2-.79
+ds-431	2ece9ad0	DS-431	panel	1302	Eyebrow	Two arched panels in pale, figured wood		.2	crop=0.8,0.8,1.2,0.4
+ds-455	9271d8c8	DS-455	panel	1213	Oval	One long oval above a pair of panels		.2	heal=side:.2-.79
+dsw-446	2b8ea858	DSW-446	panel	896	Rosette corners	One flat panel with a turned rosette in each corner		.2	heal=side:.2-.79
+dsw-452b	1b997b8e	DSW-452B	panel	976	Rosewood grid	Three heavy panels scored with fine grids		.15	crop=0.6,0.6,0.6,0.6 heal=side:.2-.79
+ds-201	5e97b860	DS-201	panel	991	Two panel	Two flat veneered panels in a square frame		.2
+dsw-220	c860b69f	DSW-220	panel	1333	Arch panel	A single arched panel inside a moulded frame		.15
+dsw-611	d5f3c834	DSW-611	panel	670	Louvre	Horizontal slats in a plain frame		.2	heal=side:.2-.8
+ds-441	c289aff4	DSW-441	panel	858	Curved rail	Two panels either side of a curved middle rail	walnut	.35
+four-plank	dbeb2ce6		panel	721	Book match	Four flat panels in matched dark veneer		.35
+ds-1001	c2253556	DSW-1001	panel	850	Eight panel	Eight plain panels, two across and four high		.3	heal=side:.2-.79
+ds-1017	168e1adf	DS-1017	panel	850	Plain panel	One flat panel with a fine bead round it		.25	heal=side:.2-.79
+sun-squares	0a4ede11		glass	1865	Sunrise	A stained-glass sun over fourteen bevelled lights		.2
+dsw-347	1c90e182	DSW-347	glass	759	Crescent	A half moon of glass against reeded wood		.2
+dsw-335	4b7200a7	DSW-335	glass	831	Ten light	Ten panes in a plain wooden grid		.15	nolabel crop=0.5,0.3,0.5,0.3
+ds-110	00f07baa	DSW-110	glass	951	Mesh door	Insect mesh behind glazing bars, for a second door		.15	heal=side:.15-.82
+mesh-18	e0cdf068	DSW-117	glass	1050	Eighteen light	A fine grid of mesh under a curved top rail		.2
+dsw-122	fc8ebd36	DSW-122	glass	832	Verandah	Two tall lights with a row above and below		.1	heal=side:.18-.8
+ds-154	ee285cf0	DSW-154	veneer	2188	Steel frame	Steel strips and squares let into dark veneer		.35
+dsw-1259	24eb70cd	DSW-1259	veneer	1366	Pale inlay	Two thin pale lines that cross at the head		.35
+dsw-061	f98cd3fe	DSW-061	veneer	603	Three bands	Veneer turned three ways between black lines		.3
+ds-155	42191212	DSW-155	veneer	608	Bird	A bird in outline, its feathers in lighter veneer		.3	
+dsw-068	92a4f87c	DSW-068	veneer	843	Ladder	Pale cross-grain veneer between two dark edges		.35
+dsw-014	742d56bc	DSW-014	veneer	582	Graph	A strip of black grid on pale veneer		.2	nolabel crop=0,0,0,5.2
+dsw-010	1a5b479d	DSW-010	veneer	488	Moulded skin	A pressed two-panel skin in light ash		.15	crop=0.8,0.8,0.8,0.2 heal=side:.2-.79
+dsw-1104	b41d6391	DSW-1104	veneer	798	Black weave	Over-and-under blocks in a black membrane	charcoal	.35	heal=side:.2-.79
+dsw-1103	cce5bce7	DSW-1103	veneer	746	Wheel	A spoked wheel between two arched panels		.2	heal=side:.13-.87
+# cut out of the 2025-26 catalogue by tools/catalogue.py
+dsw-061a	catalogue-2025/cut/dsw-061a.png	DSW-061A	veneer		Shisham veneer door	Shisham veneer laid in blocks, the grain turning from one to the next		.1	cut
+dsw-089	catalogue-2025/cut/dsw-089.png	DSW-089	veneer		Ledger	One wide stile and six grooved bands of dark veneer	walnut	.2	cut
+dsw-167	catalogue-2025/cut/dsw-167.png	DSW-167	veneer		Three leaves	Three leaves linked down the middle, with small flowers above and below		.1	cut
+dsw-171	catalogue-2025/cut/dsw-171.png	DSW-171	veneer		Cherry arch	A moulded face with an arched panel over a smaller one	mahogany	.15	cut
+dsw-156	catalogue-2025/cut/dsw-156.png	DSW-156	veneer		Comet	Three discs and a long blade sweeping from corner to corner	walnut	.15	cut
+dsw-159	catalogue-2025/cut/dsw-159.png	DSW-159	veneer		Goblet	An oval above a tall flared stem, crossed by four bars		.15	cut
+dsw-162	catalogue-2025/cut/dsw-162.png	DSW-162	veneer		Shoreline	Grooves that run out to a long curving edge		.15	cut
+dsw-164	catalogue-2025/cut/dsw-164.png	DSW-164	veneer		Ribbon	Two ribbons crossing under three discs		.15	cut
+dsw-179	catalogue-2025/cut/dsw-179.png	DSW-179	veneer		Greek key	A key pattern round the edge and down the middle, on pale veneer		.15	cut
+dsw-001	catalogue-2025/cut/dsw-001.png	DSW-001	veneer		Driftwood	A plain face in weathered-looking veneer, in its own frame		.1	cut
+dsw-176	catalogue-2025/cut/dsw-176.png	DSW-176	veneer		Reeded spine	Diagonal veneer either side of a reeded band, with a long pull handle		.25	cut
+dsw-091	catalogue-2025/cut/dsw-091.png	DSW-091	veneer		Twelve boards	Narrow boards across, between two plain stiles	mahogany	.2	cut
+dsw-075	catalogue-2025/cut/dsw-075.png	DSW-075	veneer		Twin lines	Two pairs of bright lines on dark veneer	walnut	.2	cut
+dsw-090	catalogue-2025/cut/dsw-090.png	DSW-090	veneer		Dart	Dark veneer split by fine pale lines, with darts of sapwood	walnut	.1	cut
+dsw-094	catalogue-2025/cut/dsw-094.png	DSW-094	veneer		Strata	The grain runs straight across, edge to edge		.15	cut
+dsw-095	catalogue-2025/cut/dsw-095.png	DSW-095	veneer		Long slot	A polished face with a narrow sunk column and one square block		.15	cut
+dsw-088	catalogue-2025/cut/dsw-088.png	DSW-088	veneer		Red band	Two red bands edged in silver across dark veneer	mahogany	.2	cut
+dsw-158	catalogue-2025/cut/dsw-158.png	DSW-158	veneer		Stepping stones	Six small blocks set on two grooved lines, on pale veneer		.15	cut
+dsw-061s	catalogue-2025/cut/dsw-061s.png	DSW-061S	veneer		Interlock	Two large panels, one stepped past the other		.15	cut
+dsw-169	catalogue-2025/cut/dsw-169.png	DSW-169	veneer		Metro	Steel strips laid out like lines on a railway map		.1	cut
+dsw-2011a-chevron	catalogue-2025/cut/dsw-2011a-chevron.png	DSW-2011A	veneer		Dark chevron	A dark diagonal face in a white moulded frame		.05	cut
+hdhmr-010	catalogue-2025/cut/hdhmr-010.png	HDHMR-010	laminate		Creeper	A climbing plant cut into a wood-grain face		.15	cut
+hdhmr-006	catalogue-2025/cut/hdhmr-006.png	HDHMR-006	laminate		Wings	A pair of wings round a ring, grooved into grey oak		.1	cut
+hdhmr-008	catalogue-2025/cut/hdhmr-008.png	HDHMR-008	laminate		Domino	Six small squares down one side of a striped face		.15	cut
+dsw-031	catalogue-2025/cut/dsw-031.png	DSW-031	laminate		Pinstripe	Four fine silver lines across a striped face		.1	cut
+hdhmr-002	catalogue-2025/cut/hdhmr-002.png	HDHMR-002	laminate		Smoke	A plain face in smoky grey wood grain		.1	cut
+hdhmr-011	catalogue-2025/cut/hdhmr-011.png	HDHMR-011	laminate		Winter oak	Three panels in grey oak, the middle one slim		.1	cut
+dsw-045a	catalogue-2025/cut/dsw-045a.png	DSW-045A	veneer		Teak veneer door	Teak veneer in four bands beside one wide upright		.1	cut
+dsw-040	catalogue-2025/cut/dsw-040.png	DSW-040	laminate		Midnight	Two dark panels, each with a small moulded garland		.15	cut
+dsw-039	catalogue-2025/cut/dsw-039.png	DSW-039	laminate		Arch and square	An arched panel over a square one		.15	cut
+dsw-046b	catalogue-2025/cut/dsw-046b.png	DSW-046B	laminate		Wicker	Raised blocks woven over and under, in near black	walnut	.15	cut
+dsw-049a	catalogue-2025/cut/dsw-049a.png	DSW-049A	laminate		Twin peaks	Four panels, the upper two drawn up to a point		.15	cut
+dsw-026	catalogue-2025/cut/dsw-026.png	DSW-026	laminate		Macassar	Dark stripes across, between two silver lines		.1	cut
+dsw-123	catalogue-2025/cut/dsw-123.png	DSW-123	glass		Ice	Patterned glass, like blocks of ice, in a plain teak frame		.1	cut
+dsw-127	catalogue-2025/cut/dsw-127.png	DSW-127	glass		Mandap	Carved columns and an arch in front of steel mesh		.1	cut
+dsw-124	catalogue-2025/cut/dsw-124.png	DSW-124	glass		White grid	Glass behind a grid of white bars		.1	cut
+dsw-126	catalogue-2025/cut/dsw-126.png	DSW-126	glass		Eyelet	Rows of pointed openings cut through the face		.1	cut
+dsw-128	catalogue-2025/cut/dsw-128.png	DSW-128	glass		Half mesh	Steel mesh above, a raised wooden panel below		.15	cut
+dsw-125b	catalogue-2025/cut/dsw-125b.png	DSW-125B	glass		Steel rain	Steel safety bars in pairs across mesh, in a dark frame		.05	cut
+dsw-414	catalogue-2025/cut/dsw-414.png	DSW-414	panel		Drawers	Six wide raised panels, like a chest of drawers	walnut	.15	cut
+dsw-454	catalogue-2025/cut/dsw-454.png	DSW-454	panel		Open grain	Three panels in pale open-grained wood		.15	cut
+dsw-451	catalogue-2025/cut/dsw-451.png	DSW-451	panel		Brass lever	Two panels in golden wood, with a brass handle	teak	.25	cut
+dsw-505a	catalogue-2025/cut/dsw-505a.png	DSW-505A	panel		Twelve panel	Four rows of three, in red wood	mahogany	.15	cut
+dsw-453	catalogue-2025/cut/dsw-453.png	DSW-453	panel		Twin arch	Four panels, the upper two with peaked tops, in golden wood		.3	cut
+dsw-632	catalogue-2025/cut/dsw-632.png	DSW-632	panel		Pillows	Seven cushioned boards between two stiles	walnut	.2	cut
+dsw-091b	catalogue-2025/cut/dsw-091b.png	DSW-091B	designer		Rungs	Seven dark bars let into pale solid wood		.1	cut
+dsw-1087b	catalogue-2025/cut/dsw-1087b.png	DSW-1087B	designer		Pilaster	A grooved face standing between two fluted columns		.1	cut
+dsw-633	catalogue-2025/cut/dsw-633.png	DSW-633	designer		Backbone	A raised spine with scooped blocks down it		.15	cut
+dsw-1010	catalogue-2025/cut/dsw-1010.png	DSW-1010	designer	944	Cameo	A long oval over a curved rail and two small panels	mahogany	.3	cut
+dsw-1020	catalogue-2025/cut/dsw-1020.png	DSW-1020	designer	894	Slats	Fine grooves across, with one plain edge	walnut	.2	cut
+dsw-2002c	catalogue-2025/cut/dsw-2002c.png	DSW-2002C	designer		Facets	A field of cut diamonds meeting a stepped edge		.1	cut
+dsw-2011a	catalogue-2025/cut/dsw-2011a.png	DSW-2011A	designer		Fan	Ribs swept out of solid wood like a fan opening, with a long black handle		.1	cut
+dsw-1043	catalogue-2025/cut/dsw-1043.png	DSW-1043	designer	861	Maze	Three squares stepping up through the middle		.15	cut
+dsw-1085	catalogue-2025/cut/dsw-1085.png	DSW-1085	designer		Locket	A small oval held between two shaped panels	walnut	.15	cut
+dsw-1094	catalogue-2025/cut/dsw-1094.png	DSW-1094	designer		Half moon	A deep half circle over two small panels		.15	cut
+dsw-490	catalogue-2025/cut/dsw-490.png	DSW-490	designer		Live edge	Boards left with their natural edge, and darker wood between		.1	cut
+dsw-491	catalogue-2025/cut/dsw-491.png	DSW-491	designer		Riverbank	Natural-edged boards with mirror running between them		.1	cut
+dsw-493	catalogue-2025/cut/dsw-493.png	DSW-493	designer		Two streams	Two ribbons of textured glass between natural-edged boards		.1	cut
+dsw-735a	catalogue-2025/cut/dsw-735a.png	DSW-735A	carved		Jharokha	Twenty-four little arched windows, each carved in its own square		.15	cut
+dsw-797a	catalogue-2025/cut/dsw-797a.png	DSW-797A	carved		Half sun	Half a sun in hammered brass, its rays crossing the whole door		.1	cut
+dsw-450	catalogue-2025/cut/dsw-450.png	DSW-450	white		Georgian	Two tall panels over a wide one, painted white		0	cut
+dsw-450a	catalogue-2025/cut/dsw-450a.png	DSW-450A	white		Dover	Three square panels in a white moulded frame		0	cut
+dsw-1068	catalogue-2025/cut/dsw-1068.png	DSW-1068	white		Little window	One small patterned pane over two panels		0	cut
+dsw-2011	catalogue-2025/cut/dsw-2011.png	DSW-2011	white		Brass bar	Flat white with fine reeding and a bar of brass at handle height		0	cut
+wpc-01	catalogue-2025/cut/wpc-01.png	WPC-01	white		Six panes	White, with six glazed panes		0	cut
+wpc-02	catalogue-2025/cut/wpc-02.png	WPC-02	white		Paper	A plain white face with the faintest grooves		0	cut smooth
+# photographed in houses and at the works
+jali	From Downloads/Photos/WhatsApp Image 2026-12-06 at 01.31.36 (2).jpeg		carved		Jali	A pierced screen of straight bars between two small carved panels		.2	quad=.0975,.1085;.6415,.1105;.6365,.7945;.1665,.8085@.44
+honeycomb	From Downloads/Photos/20260305_151359_IMG_4521.JPG		designer		Honeycomb	Hundreds of small wooden hexagons, each with its own grain, set like a floor		.45	quad=.2815,.2775;.6535,.3005;.6325,.9535;.2295,.9675@.46
+bronze-slat	Client 2026-12-07/bronze-slat-door-clean.png		designer		Bronze slats	Fine upright slats, with light coming through above a slanting line		0	cut nolabel
+teak-ash	Client 2026-12-07/teak-ash-door-clean.png		designer		Teak and white ash	A live edge of carved teak beside white ash, made to order for a hotel		0	cut nolabel
+black-arch	Client 2026-12-07/black-arch-door-clean.png		panel		Jet black arch	Z black PU painted door with a round arc top		0	nolabel arch=.5007,.3700,.5417,.0950,2.2

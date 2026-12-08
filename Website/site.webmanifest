@@ -1,0 +1,20 @@
+{
+ "name": "D.S. Doors India Ltd.",
+ "short_name": "D.S. Doors",
+ "start_url": "./",
+ "display": "browser",
+ "background_color": "#f2f2ed",
+ "theme_color": "#9b262b",
+ "icons": [
+  {
+   "src": "assets/images/brand/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/images/brand/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Jangid;D.K.;;;
+FN:D.K. Jangid
+ORG:D.S. Doors India Ltd.
+TITLE:Managing Director
+NOTE:M.Arch\, AIIA
+TEL;TYPE=CELL,VOICE:+919899992808
+TEL;TYPE=WORK,VOICE:+911294199702
+TEL;TYPE=WORK,VOICE,PREF:+911294199777
+EMAIL;TYPE=WORK,PREF:sales@dsdoors.net
+ADR;TYPE=WORK:;;D.S. Towers\, 11/7 Mile Stone\, Delhi-Mathura Road\, Badarpur Border;Faridabad;Haryana;121003;India
+URL:https://techmines.github.io/dsdoors/
+END:VCARD

@@ -1,0 +1,7504 @@
+{
+ "families": {
+  "designer": {
+   "kind": "door",
+   "name": "Designer solid doors",
+   "short": "Designer",
+   "line": "Solid wood, finger-jointed, with the design cut by CNC on both faces."
+  },
+  "carved": {
+   "kind": "door",
+   "name": "Carved & inlay doors",
+   "short": "Carved & inlay",
+   "line": "Hand-finished carving and contrasting woods set into the face."
+  },
+  "entrance": {
+   "kind": "door",
+   "name": "Main entrance doors",
+   "short": "Entrance",
+   "line": "Double-leaf doors for the front of the house, 40 to 42 mm thick."
+  },
+  "panel": {
+   "kind": "door",
+   "name": "Panel doors",
+   "short": "Panel",
+   "line": "Stiles, rails and raised panels: the classic way to build a door."
+  },
+  "glass": {
+   "kind": "door",
+   "name": "Glass, mesh & folding doors",
+   "short": "Glass & folding",
+   "line": "Glazed lites, insect mesh and doors that slide or fold away."
+  },
+  "flush": {
+   "kind": "door",
+   "name": "Flush, veneer & membrane doors",
+   "short": "Flush & membrane",
+   "line": "Calm, flat faces in veneer, laminate or pressed membrane."
+  },
+  "kitchens": {
+   "kind": "room",
+   "name": "Modular kitchens",
+   "short": "Kitchens",
+   "line": "L-shaped, U-shaped and island kitchens, laid out to your plan."
+  },
+  "wardrobes": {
+   "kind": "room",
+   "name": "Wardrobes",
+   "short": "Wardrobes",
+   "line": "Hinged and sliding wardrobes, with or without mirrors and lockers."
+  },
+  "beds": {
+   "kind": "room",
+   "name": "Beds & bedrooms",
+   "short": "Bedrooms",
+   "line": "King and queen beds, carved or plain, and furniture for children's rooms."
+  },
+  "dining": {
+   "kind": "room",
+   "name": "Dining",
+   "short": "Dining",
+   "line": "Tables and chairs from six to eight seats, in wood, glass or Corian."
+  },
+  "living": {
+   "kind": "room",
+   "name": "Living & dressing",
+   "short": "Living",
+   "line": "Sofas, TV units and dressing tables made to match the room."
+  },
+  "stairs": {
+   "kind": "room",
+   "name": "Staircases",
+   "short": "Staircases",
+   "line": "Straight, curved and spiral stairs in solid wood, sized to the house."
+  },
+  "office": {
+   "kind": "room",
+   "name": "Office furniture",
+   "short": "Office",
+   "line": "Workstations, executive tables and storage for working floors."
+  },
+  "timber": {
+   "kind": "room",
+   "name": "Timber",
+   "short": "Timber",
+   "line": "Seasoned logs and sawn timber from our own yard."
+  }
+ },
+ "products": [
+  {
+   "id": "dsw-733",
+   "family": "carved",
+   "name": "Wood inlay doors",
+   "model": "DSW-733",
+   "desc": "These doors are designed by the fusion woods and metals inlaid, available in both modern and ancient designs. We are manufacturers & exporters of inlay doors from India. The wide variety of wooden inlay doors we offer are available in different designs, colors, finishes and sizes. From luxurious and heavy worked carved inlay doors to simple & elegant designer inlay doors, we hold a vast stock to meet urgent orders of clients. Apart from good inventory, our in-house production unit is our strength that backs us to custom design inlay doors as per client.",
+   "specs": {
+    "Model": "DSW-733",
+    "Thickness": "Made to order",
+    "Position": "Made to order",
+    "Opens": "Made to order",
+    "Use": "Internal",
+    "Size": "Made to order",
+    "Design": "Made to order",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 1403,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-733.jpg",
+     "sm": "assets/doors/dsw-733-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "teak-wood-carving-door",
+   "family": "carved",
+   "name": "Teak wood carving door",
+   "model": "",
+   "desc": "Wood carved doors are made from 100% seasoned & chemically treated wood sheesham, ivory coast teak, Nagpur teak, rose wood, white cedar, maple, white ash, steam beech, sal, champ, mango, meranti etc.",
+   "specs": {
+    "Thickness": "42 mm",
+    "Wood": "Solid Wood",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Office"
+   },
+   "price": {
+    "value": 1689,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/teak-wood-carving-door.jpg",
+     "sm": "assets/doors/teak-wood-carving-door-sm.jpg",
+     "w": 459,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": [
+    "urqnDEMf_eg"
+   ]
+  },
+  {
+   "id": "ds-775",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DS-775",
+   "desc": "Classical carving doors for main entrance & drawing rooms. Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove 3D Design Front Side and 2D Design Back Side by CNC Machine as per Sample 40mm to 42mm Thickness.",
+   "specs": {
+    "Model": "DS-775",
+    "Thickness": "42 mm",
+    "Wood": "Solid Wood",
+    "Finish": "Polished",
+    "Position": "Exterior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 2870,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-775.jpg",
+     "sm": "assets/doors/ds-775-sm.jpg",
+     "w": 486,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": [
+    "e3qjxjq26Fc"
+   ]
+  },
+  {
+   "id": "wood-carved-doors",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "",
+   "desc": "Classical carving doors for main entrance & drawing rooms. Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Wood": "Made to order",
+    "Finish": "Polished",
+    "Position": "Exterior",
+    "Opens": "Hinge",
+    "Use": "Home",
+    "Delivery": "15 Days"
+   },
+   "price": {
+    "value": 2213,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wood-carved-doors.jpg",
+     "sm": "assets/doors/wood-carved-doors-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wood-carved-doors-2",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "",
+   "desc": "Classical carving doors for main entrance & drawing rooms. Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Position": "Made to order",
+    "Opens": "Made to order",
+    "Use": "Internal",
+    "Design": "Made to order"
+   },
+   "price": {
+    "value": 2252,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wood-carved-doors-2.webp",
+     "sm": "assets/doors/wood-carved-doors-2-sm.webp",
+     "w": 532,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wood-carved-doors-3",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "",
+   "desc": "Classical carving doors for main entrance & drawing rooms. Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Finish": "Finished",
+    "Position": "Exterior",
+    "Use": "Home"
+   },
+   "price": null,
+   "images": [
+    {
+     "src": "assets/doors/wood-carved-doors-3.jpg",
+     "sm": "assets/doors/wood-carved-doors-3-sm.jpg",
+     "w": 500,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wood-carved-doors-4",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "",
+   "desc": "Classical carving doors for main entrance & drawing rooms. Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Finish": "Polished",
+    "Position": "Exterior",
+    "Use": "Home",
+    "Design": "Standard"
+   },
+   "price": {
+    "value": 1689,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wood-carved-doors-4.jpg",
+     "sm": "assets/doors/wood-carved-doors-4-sm.jpg",
+     "w": 459,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wood-carved-doors-5",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "",
+   "desc": "Classical carving doors for main entrance & drawing rooms. Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Opens": "Sliding",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 2252,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wood-carved-doors-5.webp",
+     "sm": "assets/doors/wood-carved-doors-5-sm.webp",
+     "w": 532,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wood-carved-doors-6",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "",
+   "desc": "Classical carving doors for main entrance & drawing rooms. Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Finish": "Polished",
+    "Position": "Exterior",
+    "Opens": "Sliding",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 2308,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wood-carved-doors-6.jpg",
+     "sm": "assets/doors/wood-carved-doors-6-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-775",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DSW-775",
+   "desc": "Classical carving doors for main entrance & drawing rooms. Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Model": "DSW-775",
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 2870,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-775.webp",
+     "sm": "assets/doors/dsw-775-sm.webp",
+     "w": 451,
+     "h": 919,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": [
+    "556HyxMLpdM"
+   ]
+  },
+  {
+   "id": "dsw-734",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DSW-734",
+   "desc": "Classical carving doors for main entrance & drawing rooms. Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Model": "DSW-734",
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1689,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-734.jpg",
+     "sm": "assets/doors/dsw-734-sm.jpg",
+     "w": 459,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-735",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DSW-735",
+   "desc": "Classical carving doors for main entrance & drawing rooms. Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Model": "DSW-735",
+    "Finish": "Polished",
+    "Position": "Exterior",
+    "Opens": "Sliding",
+    "Use": "Home"
+   },
+   "price": null,
+   "images": [
+    {
+     "src": "assets/doors/dsw-735.jpg",
+     "sm": "assets/doors/dsw-735-sm.jpg",
+     "w": 500,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-740",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DSW-740",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-740"
+   },
+   "price": {
+    "value": 2001,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-740.webp",
+     "sm": "assets/doors/dsw-740-sm.webp",
+     "w": 437,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": [
+    "556HyxMLpdM"
+   ]
+  },
+  {
+   "id": "dsw-772",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DSW-772",
+   "desc": "Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Model": "DSW-772"
+   },
+   "price": {
+    "value": 2054,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-772.webp",
+     "sm": "assets/doors/dsw-772-sm.webp",
+     "w": 423,
+     "h": 923,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-745",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DSW-745",
+   "desc": "Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Model": "DSW-745"
+   },
+   "price": {
+    "value": 2358,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-745.webp",
+     "sm": "assets/doors/dsw-745-sm.webp",
+     "w": 438,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-739",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DSW-739",
+   "desc": "Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Model": "DSW-739"
+   },
+   "price": {
+    "value": 1221,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-739.webp",
+     "sm": "assets/doors/dsw-739-sm.webp",
+     "w": 446,
+     "h": 970,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-777",
+   "family": "designer",
+   "name": "Custom wood doors",
+   "model": "DSW-777",
+   "desc": "These doors are designed by the fusion woods and metals inlaid, available in both modern and ancient designs. We are manufacturers & exporters of inlay doors from India. The wide variety of wooden inlay doors we offer are available in different designs, colors, finishes and sizes. From luxurious and heavy worked carved inlay doors to simple & elegant designer inlay doors, we hold a vast stock to meet urgent orders of clients. Apart from good inventory, our in-house production unit is our strength that backs us to custom design inlay doors as per client.",
+   "specs": {
+    "Model": "DSW-777",
+    "Thickness": "40 mm",
+    "Material": "Solid wood",
+    "Finish": "Polished",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1557,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-777.jpg",
+     "sm": "assets/doors/dsw-777-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "carved-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wood-inlay-doors",
+   "family": "carved",
+   "name": "Wood inlay doors",
+   "model": "",
+   "desc": "These doors are designed by the fusion woods and metals inlaid, available in both modern and ancient designs.",
+   "specs": {
+    "Material": "Solid wood",
+    "Position": "Interior",
+    "Use": "Home",
+    "Design": "Standard"
+   },
+   "price": {
+    "value": 1403,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wood-inlay-doors.jpg",
+     "sm": "assets/doors/wood-inlay-doors-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wood-inlay-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1228",
+   "family": "entrance",
+   "name": "Main entrance door",
+   "model": "DSW-1228",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Design by CNC Machine, Both Side Same Design 42mm Thickness.",
+   "specs": {
+    "Model": "DSW-1228",
+    "Thickness": "42 mm",
+    "Material": "Solid wood",
+    "Opens": "Double Leaf"
+   },
+   "price": {
+    "value": 1178,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1228.jpg",
+     "sm": "assets/doors/dsw-1228-sm.jpg",
+     "w": 703,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/dsw-1228-2.webp",
+     "sm": "assets/doors/dsw-1228-2-sm.webp",
+     "w": 668,
+     "h": 938,
+     "cut": true
+    },
+    {
+     "src": "assets/doors/dsw-1228-3.jpg",
+     "sm": "assets/doors/dsw-1228-3-sm.jpg",
+     "w": 703,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "main-entrance-door-double"
+   ],
+   "yt": [
+    "xXDnKL-0_7c"
+   ]
+  },
+  {
+   "id": "dsw-791",
+   "family": "entrance",
+   "name": "Main entrance door",
+   "model": "DSW-791",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Front Side 3D Design and Back Side 2D Design by CNC Machine as per Sample 40mm to 42mm Thickness.",
+   "specs": {
+    "Model": "DSW-791",
+    "Material": "Solid wood",
+    "Use": "Home",
+    "Minimum order": "1 sq ft",
+    "Delivery": "25 Days"
+   },
+   "price": {
+    "value": 4439,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-791.jpg",
+     "sm": "assets/doors/dsw-791-sm.jpg",
+     "w": 678,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/dsw-791-2.webp",
+     "sm": "assets/doors/dsw-791-2-sm.webp",
+     "w": 649,
+     "h": 944,
+     "cut": true
+    },
+    {
+     "src": "assets/doors/dsw-791-3.jpg",
+     "sm": "assets/doors/dsw-791-3-sm.jpg",
+     "w": 652,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/dsw-791-4.jpg",
+     "sm": "assets/doors/dsw-791-4-sm.jpg",
+     "w": 668,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "main-entrance-door-double"
+   ],
+   "yt": [
+    "iM5AdSeMpd0"
+   ]
+  },
+  {
+   "id": "main-entrance-door",
+   "family": "entrance",
+   "name": "Main entrance door",
+   "model": "",
+   "desc": "Solid Wooden Door with Front Side 3D Design and Back Side Plain as per Sample.",
+   "specs": {
+    "Material": "Solid wood",
+    "Use": "Home",
+    "Minimum order": "1 sq ft"
+   },
+   "price": {
+    "value": 4101,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/main-entrance-door.jpg",
+     "sm": "assets/doors/main-entrance-door-sm.jpg",
+     "w": 802,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/main-entrance-door-2.webp",
+     "sm": "assets/doors/main-entrance-door-2-sm.webp",
+     "w": 812,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "main-entrance-door-double"
+   ],
+   "yt": [
+    "ZWju-7xohKM"
+   ]
+  },
+  {
+   "id": "dsw-1221",
+   "family": "entrance",
+   "name": "Main entrance door",
+   "model": "DSW-1221",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine 40mm Thickness, Design may be one Side or Both Sides as per customer requirement.",
+   "specs": {
+    "Model": "DSW-1221",
+    "Material": "Solid wood",
+    "Use": "Made to order",
+    "Size": "Made to order",
+    "Design": "Made to order"
+   },
+   "price": {
+    "value": 1178,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1221.jpg",
+     "sm": "assets/doors/dsw-1221-sm.jpg",
+     "w": 726,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "main-entrance-door-double"
+   ],
+   "yt": [
+    "-lvoMrYBzM4"
+   ]
+  },
+  {
+   "id": "main-entrance-door-2",
+   "family": "entrance",
+   "name": "Main entrance door",
+   "model": "",
+   "desc": "Available in various styles our array of entrance doors (double door) exhibit fine workmanship. Catering to the elegant taste to household buyers, architects, interior designers, contractors etc., all our entrance doors, main door, front door and modern front door are moth proof, moisture proof, heat resistance, break resistance and do not deform with time. The doors can be integrated to the door frame perfectly and are convenient to install.",
+   "specs": {
+    "Material": "Solid wood",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1570,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/main-entrance-door-2.webp",
+     "sm": "assets/doors/main-entrance-door-2-sm.webp",
+     "w": 771,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "main-entrance-door-double"
+   ],
+   "yt": [
+    "xXDnKL-0_7c"
+   ]
+  },
+  {
+   "id": "dsw-763",
+   "family": "entrance",
+   "name": "Main entrance door",
+   "model": "DSW-763",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-763"
+   },
+   "price": {
+    "value": 1550,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-763.webp",
+     "sm": "assets/doors/dsw-763-sm.webp",
+     "w": 671,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "main-entrance-door-double"
+   ],
+   "yt": [
+    "xXDnKL-0_7c"
+   ]
+  },
+  {
+   "id": "interior-glass-wood-panel-doors",
+   "family": "glass",
+   "name": "Interior glass & wood panel doors",
+   "model": "",
+   "desc": "Our array of glass & wood panel doors are widely preferred by furnishing contractors and other commercial & domestic buyers for obvious advantages.",
+   "specs": {
+    "Material": "Solid wood",
+    "Finish": "Polished",
+    "Size": "Made to order",
+    "Design": "Made to order"
+   },
+   "price": {
+    "value": 1585,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/interior-glass-wood-panel-doors.jpg",
+     "sm": "assets/doors/interior-glass-wood-panel-doors-sm.jpg",
+     "w": 431,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "glass-and-wood-panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "glass-wood-panel-doors",
+   "family": "glass",
+   "name": "Glass & wood panel doors",
+   "model": "",
+   "desc": "Perfect combination of glass & wood in variety make our array of glass & wood panel doors.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1865,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/glass-wood-panel-doors.jpg",
+     "sm": "assets/doors/glass-wood-panel-doors-sm.jpg",
+     "w": 437,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "glass-and-wood-panel-doors"
+   ],
+   "yt": [
+    "6_wdK-PrVMA"
+   ]
+  },
+  {
+   "id": "glass-wood-panel-doors-2",
+   "family": "glass",
+   "name": "Glass & wood panel doors",
+   "model": "",
+   "desc": "Perfect combination of glass & wood in variety make our array of glass & wood panel doors. Design and durability are the two terms that define these doors well. Available in variety of designs, finishes & polishes, our array of glass & wood panel doors are widely preferred by furnishing contractors and other commercial & domestic buyers for obvious advantages.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 831,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/glass-wood-panel-doors-2.jpg",
+     "sm": "assets/doors/glass-wood-panel-doors-2-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "glass-and-wood-panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wood-panel-doors",
+   "family": "glass",
+   "name": "Wood panel doors",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 831,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wood-panel-doors.webp",
+     "sm": "assets/doors/wood-panel-doors-sm.webp",
+     "w": 431,
+     "h": 937,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "glass-and-wood-panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-154",
+   "family": "flush",
+   "name": "Flush doors",
+   "model": "DS-154",
+   "desc": "Flush Door with Both Side Veneer with S.S. Strips work as per Sample 42mm Thickness and inside wood based particle board filling outer 2\" Solid Wooden framing.",
+   "specs": {
+    "Model": "DS-154",
+    "Thickness": "40 mm",
+    "Material": "Flush",
+    "Finish": "Veneer",
+    "Use": "Home",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 2188,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-154.jpg",
+     "sm": "assets/doors/ds-154-sm.jpg",
+     "w": 376,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/ds-154-2.jpg",
+     "sm": "assets/doors/ds-154-2-sm.jpg",
+     "w": 735,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": [
+    "-z0GxQNsAGI"
+   ]
+  },
+  {
+   "id": "dsw-061",
+   "family": "flush",
+   "name": "Engineered veneer doors",
+   "model": "DSW-061",
+   "desc": "Solid wooden doors made by finger and butt joint technology with self cut moulding design made by latest CNC machine.",
+   "specs": {
+    "Model": "DSW-061",
+    "Material": "Veneer",
+    "Finish": "Polish",
+    "Use": "Internal",
+    "Size": "Made to order",
+    "Design": "Made to order"
+   },
+   "price": {
+    "value": 603,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-061.jpg",
+     "sm": "assets/doors/dsw-061-sm.jpg",
+     "w": 398,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/dsw-061-2.jpg",
+     "sm": "assets/doors/dsw-061-2-sm.jpg",
+     "w": 398,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": [
+    "6_wdK-PrVMA"
+   ]
+  },
+  {
+   "id": "flush-doors",
+   "family": "flush",
+   "name": "Flush doors",
+   "model": "",
+   "desc": "D.S Skin & Flush Doors .. Initial Series Beauty lies in simplicity Justifying 'beauty lies in simplicity', our array of flush doors are a perfect solution to areas that demand something more sturdy to combat climatic & work area hazards. Flush doors we offer are made of seasoned and chemically treated timber, making them dimensionally more stable. Flush doors in variety of designs, finishes, colours are available with us. The doors we offer are also available in combination with glass panels.",
+   "specs": {
+    "Thickness": "42 mm",
+    "Wood": "Flush Door",
+    "Position": "Interior",
+    "Opens": "Hinge",
+    "Use": "Home",
+    "Size": "Made to order",
+    "Design": "Plain",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 488,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/flush-doors.jpg",
+     "sm": "assets/doors/flush-doors-sm.jpg",
+     "w": 450,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": [
+    "-z0GxQNsAGI"
+   ]
+  },
+  {
+   "id": "dsw-068",
+   "family": "flush",
+   "name": "Flush doors",
+   "model": "DSW-068",
+   "desc": "Flush Door with Both Side Same Design as per Image and Manufacturer and exporter of interior decorative doors.",
+   "specs": {
+    "Model": "DSW-068",
+    "Thickness": "40 mm",
+    "Material": "Solid wood",
+    "Use": "Home",
+    "Size": "Made to order",
+    "Design": "Made to order"
+   },
+   "price": {
+    "value": 843,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-068.jpg",
+     "sm": "assets/doors/dsw-068-sm.jpg",
+     "w": 340,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-155",
+   "family": "flush",
+   "name": "Flush doors",
+   "model": "DS-155",
+   "desc": "Flush Door with Both Side Veneer Like Sheesham Veneer/ Teak Veneer/ Mango Veneer/ Arjun Veneer and Inside Particle board Filling and Self Cut Groove Design by CNC Machine 40mm Thick.",
+   "specs": {
+    "Model": "DS-155",
+    "Thickness": "40 mm",
+    "Material": "Flush",
+    "Use": "Made to order",
+    "Size": "Made to order",
+    "Design": "Made to order"
+   },
+   "price": {
+    "value": 608,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-155.jpg",
+     "sm": "assets/doors/ds-155-sm.jpg",
+     "w": 385,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": [
+    "I0i2H6vt0Iw"
+   ]
+  },
+  {
+   "id": "modern-flush-doors",
+   "family": "flush",
+   "name": "Modern flush doors",
+   "model": "",
+   "desc": "Flush doors in variety of designs, finishes, colours are available with us.",
+   "specs": {
+    "Material": "Flush",
+    "Opens": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 582,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/modern-flush-doors.jpg",
+     "sm": "assets/doors/modern-flush-doors-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": [
+    "-z0GxQNsAGI"
+   ]
+  },
+  {
+   "id": "dsw-022",
+   "family": "flush",
+   "name": "Flush doors",
+   "model": "DSW-022",
+   "desc": "Manufacturer and exporter of interior decorative doors.",
+   "specs": {
+    "Model": "DSW-022",
+    "Material": "Solid wood",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1188,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-022.jpg",
+     "sm": "assets/doors/dsw-022-sm.jpg",
+     "w": 439,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "flush-doors-2",
+   "family": "flush",
+   "name": "Flush doors",
+   "model": "",
+   "desc": "We offer are made of seasoned and chemically treated timber filled inside. HDF Top Surface.",
+   "specs": {
+    "Material": "Flush",
+    "Position": "Interior",
+    "Opens": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 488,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/flush-doors-2.jpg",
+     "sm": "assets/doors/flush-doors-2-sm.jpg",
+     "w": 450,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "craft-flush-doors",
+   "family": "flush",
+   "name": "Craft flush doors",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 698,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/craft-flush-doors.webp",
+     "sm": "assets/doors/craft-flush-doors-sm.webp",
+     "w": 401,
+     "h": 897,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "golden-brown-flush-doors",
+   "family": "flush",
+   "name": "Golden brown flush doors",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 1075,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/golden-brown-flush-doors.webp",
+     "sm": "assets/doors/golden-brown-flush-doors-sm.webp",
+     "w": 433,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-010",
+   "family": "flush",
+   "name": "Flush doors",
+   "model": "DSW-010",
+   "desc": "Flush Doors DSW-014.",
+   "specs": {
+    "Model": "DSW-010"
+   },
+   "price": {
+    "value": 283,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-010.webp",
+     "sm": "assets/doors/dsw-010-sm.webp",
+     "w": 432,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-025",
+   "family": "flush",
+   "name": "Flush doors",
+   "model": "DSW-025",
+   "desc": "Flush Doors DSW-051.",
+   "specs": {
+    "Model": "DSW-025"
+   },
+   "price": {
+    "value": 547,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-025.webp",
+     "sm": "assets/doors/dsw-025-sm.webp",
+     "w": 432,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-069a",
+   "family": "flush",
+   "name": "Flush doors",
+   "model": "DSW-069A",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-069A"
+   },
+   "price": {
+    "value": 529,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-069a.webp",
+     "sm": "assets/doors/dsw-069a-sm.webp",
+     "w": 345,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "flush-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1104",
+   "family": "flush",
+   "name": "Membrane doors",
+   "model": "DSW-1104",
+   "desc": "Indefinable finishing of our range of membrane doors sets standard for markets to follow. We offer a choice of membrane doors ranging from single & elegant to intricate and stylish patterns. The doors have profiled edges and the membrane is pressed with quality veneer, thus assuring durability and safety. These doors are used for kitchen cabinet doors and are available in extensive colours & texture prints. The doors are manufactured at our well integrated facility assuring quality assessment at every stage of development and deliverance of flawless products.",
+   "specs": {
+    "Model": "DSW-1104",
+    "Material": "Membrane",
+    "Finish": "Laminated",
+    "Opens": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 798,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1104.jpg",
+     "sm": "assets/doors/dsw-1104-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "membrane-doors"
+   ],
+   "yt": [
+    "iM5AdSeMpd0"
+   ]
+  },
+  {
+   "id": "wooden-laminated-doors",
+   "family": "flush",
+   "name": "Wooden laminated doors",
+   "model": "",
+   "desc": "Indefinable finishing of our range of membrane doors sets standard for markets to follow. We offer a choice of membrane doors ranging from single & elegant to intricate and stylish patterns. The doors have profiled edges and the membrane is pressed with quality veneer, thus assuring durability and safety. These doors are used for kitchen cabinet doors and are available in extensive colours & texture prints. The doors are manufactured at our well integrated facility assuring quality assessment at every stage of development and deliverance of flawless products.",
+   "specs": {
+    "Material": "Membrane",
+    "Finish": "Laminated",
+    "Opens": "Swing",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 581,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wooden-laminated-doors.jpg",
+     "sm": "assets/doors/wooden-laminated-doors-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "membrane-doors"
+   ],
+   "yt": [
+    "rtOGQPF4LtY"
+   ]
+  },
+  {
+   "id": "ply-panel-doors",
+   "family": "panel",
+   "name": "Ply panel doors",
+   "model": "",
+   "desc": "Embossed well for authentic wood grain texture, our range of ply panel doors are available in variety of designs. These doors add elegance & style to interior and can be painted / polished to match different interiors. These are environmentally friendly products offering long life & trouble free performance and better resistance to transmission of sound. D S Doors offers wide gamut of ply panel doors in myriads of designs, colours, textures and price range for clients from different segments of market.",
+   "specs": {
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 991,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ply-panel-doors.jpg",
+     "sm": "assets/doors/ply-panel-doors-sm.jpg",
+     "w": 422,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "ply-panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "heavy-panel-doors",
+   "family": "panel",
+   "name": "Heavy panel doors",
+   "model": "",
+   "desc": "Solid Wooden Panel Door Made of Natural wood with Seasoned and Chamilaclly tratement with Self Cut Moulding and Both Side Same Design Door 42mm Thickness.",
+   "specs": {
+    "Thickness": "42 mm",
+    "Material": "Solid Wood",
+    "Finish": "Polished",
+    "Opens": "Hinged"
+   },
+   "price": {
+    "value": 1026,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/heavy-panel-doors.jpg",
+     "sm": "assets/doors/heavy-panel-doors-sm.jpg",
+     "w": 454,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/heavy-panel-doors-2.webp",
+     "sm": "assets/doors/heavy-panel-doors-2-sm.webp",
+     "w": 425,
+     "h": 923,
+     "cut": true
+    },
+    {
+     "src": "assets/doors/heavy-panel-doors-3.jpg",
+     "sm": "assets/doors/heavy-panel-doors-3-sm.jpg",
+     "w": 801,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "heavy-panel-doors"
+   ],
+   "yt": [
+    "w3LGm0TQRoE"
+   ]
+  },
+  {
+   "id": "wood-inlay-doors-2",
+   "family": "carved",
+   "name": "Wood inlay doors",
+   "model": "",
+   "desc": "We are manufacturers & exporters of inlay doors from India. The wide variety of wooden inlay doors we offer are available in different designs, colors, finishes and sizes. From luxurious and heavy worked carved inlay doors to simple & elegant designer inlay doors, we hold a vast stock to meet urgent orders of clients. Apart from good inventory, our in-house production unit is our strength that backs us to custom design inlay doors as per client.",
+   "specs": {
+    "Position": "Made to order",
+    "Opens": "Made to order",
+    "Use": "Internal",
+    "Size": "Made to order",
+    "Design": "Made to order",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 1403,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wood-inlay-doors-2.jpg",
+     "sm": "assets/doors/wood-inlay-doors-2-sm.jpg",
+     "w": 515,
+     "h": 588,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-paneling-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-623",
+   "family": "carved",
+   "name": "Wooden inlay doors",
+   "model": "DSW-623",
+   "desc": "Making the best use of our designing capabilities, raw material resources, modern manufacturing facility & flawless workmanship, we manufacture, supply and export a wide range of wooden panel doors. These doors are made using different types of wood such as sheesham, ivory coast teak, Nagpur-teak, rose wood, white cedar, maple, white ash, steam beech, sal and others as per the buyer's requirement. Widely marketed across India and extensively preferred by builders, architects, homemakers etc., our range of wooden panel doors is known for superior quality, durability & high aesthetics.",
+   "specs": {
+    "Model": "DSW-623",
+    "Use": "Internal"
+   },
+   "price": null,
+   "images": [
+    {
+     "src": "assets/doors/dsw-623.jpg",
+     "sm": "assets/doors/dsw-623-sm.jpg",
+     "w": 446,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-paneling-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "multilayer-veneer-doors",
+   "family": "panel",
+   "name": "Multilayer veneer doors",
+   "model": "",
+   "desc": "We are manufacturers & exporters of inlay doors from India. The wide variety of wooden inlay doors we offer are available in different designs, colors, finishes and sizes. From luxurious and heavy worked carved inlay doors to simple & elegant designer inlay doors, we hold a vast stock to meet urgent orders of clients. Apart from good inventory, our in-house production unit is our strength that backs us to custom design inlay doors as per client.",
+   "specs": {
+    "Thickness": "40 mm",
+    "Material": "Solid wood",
+    "Use": "All purpose",
+    "Size": "Made to order",
+    "Design": "Made to order",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 603,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/multilayer-veneer-doors.jpg",
+     "sm": "assets/doors/multilayer-veneer-doors-sm.jpg",
+     "w": 562,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-paneling-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-614",
+   "family": "panel",
+   "name": "Wood paneling doors",
+   "model": "DSW-614",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-614"
+   },
+   "price": {
+    "value": 1691,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-614.webp",
+     "sm": "assets/doors/dsw-614-sm.webp",
+     "w": 465,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-paneling-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-611",
+   "family": "panel",
+   "name": "Wooden paneling doors",
+   "model": "DSW-611",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-611"
+   },
+   "price": {
+    "value": 670,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-611.webp",
+     "sm": "assets/doors/dsw-611-sm.webp",
+     "w": 436,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-paneling-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "glass-wood-panel-doors-3",
+   "family": "glass",
+   "name": "Glass & wood panel doors",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 1301,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/glass-wood-panel-doors-3.webp",
+     "sm": "assets/doors/glass-wood-panel-doors-3-sm.webp",
+     "w": 420,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-paneling-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-474",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DS-474",
+   "desc": "We offer a full range of Wooden Paneling Doors for exterior and interior. The variety we offer includes wooden paneling doors in teak, sal, sheesham, mango, mahogany, and also a new range of composite wooden paneling doors. Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DS-474"
+   },
+   "price": {
+    "value": 576,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-474.webp",
+     "sm": "assets/doors/ds-474-sm.webp",
+     "w": 428,
+     "h": 941,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-paneling-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "fancy-glass",
+   "family": "glass",
+   "name": "Fancy glass",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 1443,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/fancy-glass.webp",
+     "sm": "assets/doors/fancy-glass-sm.webp",
+     "w": 422,
+     "h": 928,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-paneling-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-625",
+   "family": "carved",
+   "name": "Crafted inlay doors",
+   "model": "DSW-625",
+   "desc": "Making the best use of our designing capabilities, raw material resources, modern manufacturing facility & flawless workmanship, we manufacture, supply and export a wide range of wooden panel doors. These doors are made using different types of wood such as sheesham, ivory coast teak, Nagpur-teak, rose wood, white cedar, maple, white ash, steam beech, sal and others as per the buyer's requirement. Widely marketed across India and extensively preferred by builders, architects, homemakers etc., our range of wooden panel doors is known for superior quality, durability & high aesthetics.",
+   "specs": {
+    "Model": "DSW-625",
+    "Material": "Solid wood",
+    "Finish": "Cusomized",
+    "Opens": "Cusomized",
+    "Design": "Made to order",
+    "Shape": "Cusomized"
+   },
+   "price": {
+    "value": 1617,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-625.jpg",
+     "sm": "assets/doors/dsw-625-sm.jpg",
+     "w": 445,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-paneling-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-611-2",
+   "family": "panel",
+   "name": "Wooden paneling doors",
+   "model": "DSW-611",
+   "desc": "Making the best use of our designing capabilities, raw material resources, modern manufacturing facility & flawless workmanship, we manufacture, supply and export a wide range of wooden panel doors.",
+   "specs": {
+    "Model": "DSW-611",
+    "Finish": "Finished",
+    "Position": "Interior",
+    "Minimum order": "1 Piece"
+   },
+   "price": null,
+   "images": [
+    {
+     "src": "assets/doors/dsw-611-2.jpg",
+     "sm": "assets/doors/dsw-611-2-sm.jpg",
+     "w": 446,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-panel-door"
+   ],
+   "yt": [
+    "Kdg7Y8HgBNk"
+   ]
+  },
+  {
+   "id": "dsw-622",
+   "family": "panel",
+   "name": "Wooden paneling doors",
+   "model": "DSW-622",
+   "desc": "Making the best use of our designing capabilities, raw material resources, modern manufacturing facility & flawless workmanship, we manufacture, supply and export a wide range of wooden panel doors. These doors are made using different types of wood such as sheesham, ivory coast teak, Nagpur-teak, rose wood, white cedar, maple, white ash, steam beech, sal and others as per the buyer's requirement. Widely marketed across India and extensively preferred by builders, architects, homemakers etc., our range of wooden panel doors is known for superior quality, durability & high aesthetics.",
+   "specs": {
+    "Model": "DSW-622",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Opens": "Solid Wood Door"
+   },
+   "price": {
+    "value": 1480,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-622.jpg",
+     "sm": "assets/doors/dsw-622-sm.jpg",
+     "w": 414,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-panel-door"
+   ],
+   "yt": [
+    "ZFg7OodGBn4"
+   ]
+  },
+  {
+   "id": "ds-441",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DS-441",
+   "desc": "These doors are made from 100% seasoned & chemically treated wood sheesham, ivory coast teak, Nagpur teak, rose wood, white cedar, maple, white ash, steam beech, sal, champ, mango, meranti etc.",
+   "specs": {
+    "Model": "DS-441",
+    "Thickness": "42 mm",
+    "Material": "Solid wood",
+    "Finish": "Finished",
+    "Position": "Cutomized",
+    "Use": "Home",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 858,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-441.webp",
+     "sm": "assets/doors/ds-441-sm.webp",
+     "w": 460,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-panel-door"
+   ],
+   "yt": [
+    "ZFg7OodGBn4"
+   ]
+  },
+  {
+   "id": "dsw-625-2",
+   "family": "panel",
+   "name": "Wooden paneling doors",
+   "model": "DSW-625",
+   "desc": "Making the best use of our designing capabilities, raw material resources, modern manufacturing facility & flawless workmanship, we manufacture, supply and export a wide range of wooden panel doors. These doors are made using different types of wood such as sheesham, ivory coast teak, Nagpur-teak, rose wood, white cedar, maple, white ash, steam beech, sal and others as per the buyer's requirement. Widely marketed across India and extensively preferred by builders, architects, homemakers etc., our range of wooden panel doors is known for superior quality, durability & high aesthetics.",
+   "specs": {
+    "Model": "DSW-625",
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1617,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-625-2.jpg",
+     "sm": "assets/doors/dsw-625-2-sm.jpg",
+     "w": 445,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-panel-door"
+   ],
+   "yt": [
+    "ZFg7OodGBn4"
+   ]
+  },
+  {
+   "id": "glass-wood-panel-door",
+   "family": "glass",
+   "name": "Glass & wood panel door",
+   "model": "",
+   "desc": "Perfect combination of glass & wood in variety make our array of glass & wood panel doors. Design and durability are the two terms that define these doors well. Available in variety of designs, finishes & polishes, our array of glass & wood panel doors are widely preferred by furnishing contractors and other commercial & domestic buyers for obvious advantages.",
+   "specs": {
+    "Material": "Glass & Wood",
+    "Opens": "Hinged",
+    "Use": "Internal",
+    "Design": "Decorative",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 1236,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/glass-wood-panel-door.webp",
+     "sm": "assets/doors/glass-wood-panel-door-sm.webp",
+     "w": 455,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-panel-door"
+   ],
+   "yt": [
+    "w3LGm0TQRoE"
+   ]
+  },
+  {
+   "id": "ds-772",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DS-772",
+   "desc": "We offer carving Wood door, architectural Wood carving or custom doors.",
+   "specs": {
+    "Model": "DS-772",
+    "Thickness": "40 mm",
+    "Wood": "All Solid Wood",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 2117,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-772.webp",
+     "sm": "assets/doors/ds-772-sm.webp",
+     "w": 431,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": [
+    "-lvoMrYBzM4"
+   ]
+  },
+  {
+   "id": "ds-780",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DS-780",
+   "desc": "We DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Model": "DS-780",
+    "Thickness": "40 mm",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1554,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-780.jpg",
+     "sm": "assets/doors/ds-780-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": [
+    "e3qjxjq26Fc"
+   ]
+  },
+  {
+   "id": "dsw-455",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DSW-455",
+   "desc": "Suitable for your bedrooms & bathrooms. We offer a full range of Wooden Paneling Doors for exterior and interior. The variety we offer includes wooden paneling doors in teak, sal, sheesham, mango, mahogany, and also a new range of composite wooden paneling doors. Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DSW-455",
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1213,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-455.jpg",
+     "sm": "assets/doors/dsw-455-sm.jpg",
+     "w": 446,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-441",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DSW-441",
+   "desc": "Suitable for your bedrooms & bathrooms. We offer a full range of Wooden Paneling Doors for exterior and interior. The variety we offer includes wooden paneling doors in teak, sal, sheesham, mango, mahogany, and also a new range of composite wooden paneling doors. Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DSW-441",
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 858,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-441.jpg",
+     "sm": "assets/doors/dsw-441-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-446",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DSW-446",
+   "desc": "Suitable for your bedrooms & bathrooms. We offer a full range of Wooden Paneling Doors for exterior and interior. The variety we offer includes wooden paneling doors in teak, sal, sheesham, mango, mahogany, and also a new range of composite wooden paneling doors. Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DSW-446",
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 896,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-446.jpg",
+     "sm": "assets/doors/dsw-446-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-431",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DSW-431",
+   "desc": "Suitable for your bedrooms & bathrooms. We offer a full range of Wooden Paneling Doors for exterior and interior. The variety we offer includes wooden paneling doors in teak, sal, sheesham, mango, mahogany, and also a new range of composite wooden paneling doors. Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DSW-431",
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1302,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-431.jpg",
+     "sm": "assets/doors/dsw-431-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-430",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DSW-430",
+   "desc": "Suitable for your bedrooms & bathrooms. We offer a full range of Wooden Paneling Doors for exterior and interior. The variety we offer includes wooden paneling doors in teak, sal, sheesham, mango, mahogany, and also a new range of composite wooden paneling doors. Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DSW-430",
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1006,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-430.webp",
+     "sm": "assets/doors/dsw-430-sm.webp",
+     "w": 471,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-452b",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DSW-452B",
+   "desc": "Suitable for your bedrooms & bathrooms. We offer a full range of Wooden Paneling Doors for exterior and interior. The variety we offer includes wooden paneling doors in teak, sal, sheesham, mango, mahogany, and also a new range of composite wooden paneling doors. Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DSW-452B",
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 976,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-452b.jpg",
+     "sm": "assets/doors/dsw-452b-sm.jpg",
+     "w": 452,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "panel-wooden-door",
+   "family": "panel",
+   "name": "Panel wooden door",
+   "model": "",
+   "desc": "Solid Wooden Door with Chemically Treated and Seasoned Wood with Both Side Same Design 42mm thickness.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 721,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/panel-wooden-door.jpg",
+     "sm": "assets/doors/panel-wooden-door-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-201",
+   "family": "panel",
+   "name": "Ply panel doors",
+   "model": "DS-201",
+   "desc": "Embossed well for authentic wood grain texture, our range of ply panel doors are available in variety of designs.",
+   "specs": {
+    "Model": "DS-201",
+    "Thickness": "40 mm",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 991,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-201.jpg",
+     "sm": "assets/doors/ds-201-sm.jpg",
+     "w": 422,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ply-panel-doors-2",
+   "family": "panel",
+   "name": "Ply panel doors",
+   "model": "",
+   "desc": "Solid Wooden Ply Panel Door with Overlap Moulding. Size as per costomized or as per requirement.",
+   "specs": {
+    "Finish": "Laminate",
+    "Opens": "Swing",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 991,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ply-panel-doors-2.jpg",
+     "sm": "assets/doors/ply-panel-doors-2-sm.jpg",
+     "w": 421,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ply-panel-doors-3",
+   "family": "panel",
+   "name": "Ply panel doors",
+   "model": "",
+   "desc": "Flush Doors are less expensive and provide rich and warm appearance of a traditional door.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Material": "Made to order",
+    "Finish": "Polished",
+    "Use": "Internal",
+    "Size": "Made to order",
+    "Design": "Made to order",
+    "Minimum order": "1 sq ft"
+   },
+   "price": {
+    "value": 721,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ply-panel-doors-3.webp",
+     "sm": "assets/doors/ply-panel-doors-3-sm.webp",
+     "w": 460,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-459b",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DSW-459B",
+   "desc": "We offer a full range of Wooden Paneling Doors for exterior and interior. The variety we offer includes wooden paneling doors in teak, sal, sheesham, mango, mahogany, and also a new range of composite wooden paneling doors. Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DSW-459B"
+   },
+   "price": {
+    "value": 1029,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-459b.webp",
+     "sm": "assets/doors/dsw-459b-sm.webp",
+     "w": 484,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-474",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DSW-474",
+   "desc": "We offer a full range of Wooden Paneling Doors for exterior and interior. The variety we offer includes wooden paneling doors in teak, sal, sheesham, mango, mahogany, and also a new range of composite wooden paneling doors. Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DSW-474"
+   },
+   "price": {
+    "value": 786,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-474.webp",
+     "sm": "assets/doors/dsw-474-sm.webp",
+     "w": 430,
+     "h": 941,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-456",
+   "family": "panel",
+   "name": "Wooden panel",
+   "model": "DSW-456",
+   "desc": "We offer a full range of Wooden Paneling Doors for exterior and interior. The variety we offer includes wooden paneling doors in teak, sal, sheesham, mango, mahogany, and also a new range of composite wooden paneling doors. Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DSW-456"
+   },
+   "price": {
+    "value": 1501,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-456.webp",
+     "sm": "assets/doors/dsw-456-sm.webp",
+     "w": 445,
+     "h": 942,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-233",
+   "family": "panel",
+   "name": "Ply panel doors",
+   "model": "DSW-233",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-233"
+   },
+   "price": {
+    "value": 1204,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-233.webp",
+     "sm": "assets/doors/dsw-233-sm.webp",
+     "w": 459,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-220",
+   "family": "panel",
+   "name": "Ply panel doors",
+   "model": "DSW-220",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-220"
+   },
+   "price": {
+    "value": 1333,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-220.webp",
+     "sm": "assets/doors/dsw-220-sm.webp",
+     "w": 459,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wooden-flush-doors",
+   "family": "flush",
+   "name": "Wooden flush doors",
+   "model": "",
+   "desc": "The doors we offer are also available in combination with glass panels.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1188,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wooden-flush-doors.jpg",
+     "sm": "assets/doors/wooden-flush-doors-sm.jpg",
+     "w": 439,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-051",
+   "family": "flush",
+   "name": "Flush doors",
+   "model": "DSW-051",
+   "desc": "Flush doors we offer are made of seasoned and chemically treated timber, making them dimensionally more stable. Flush doors in variety of designs, finishes, colours are available with us.",
+   "specs": {
+    "Model": "DSW-051",
+    "Material": "Solid wood",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1232,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-051.webp",
+     "sm": "assets/doors/dsw-051-sm.webp",
+     "w": 424,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "panel-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-780",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DSW-780",
+   "desc": "Classical carving doors for main entrance & drawing rooms. Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time, we DS Doors use a combination of machines and computers, to provide higher flexibility in terms of design, workmanship, materials and time. Our range of intricately carved wood door and carved wooden doors have high quality carvings, uniformity across multiple designs and perfect symmetries.",
+   "specs": {
+    "Model": "DSW-780",
+    "Thickness": "40 mm",
+    "Wood": "All Solid Wooden",
+    "Finish": "Clear Polish"
+   },
+   "price": {
+    "value": 1235,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-780.jpg",
+     "sm": "assets/doors/dsw-780-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/dsw-780-2.webp",
+     "sm": "assets/doors/dsw-780-2-sm.webp",
+     "w": 420,
+     "h": 929,
+     "cut": true
+    },
+    {
+     "src": "assets/doors/dsw-780-3.jpg",
+     "sm": "assets/doors/dsw-780-3-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/dsw-780-4.jpg",
+     "sm": "assets/doors/dsw-780-4-sm.jpg",
+     "w": 942,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": [
+    "ZWju-7xohKM"
+   ]
+  },
+  {
+   "id": "dsw-902",
+   "family": "glass",
+   "name": "Sliding & folding door",
+   "model": "DSW-902",
+   "desc": "Offering sliding / folding doors that are robust, flexible and space saving. The Folding Doors are made using matured wood that is well seasoned and are resistant to wear and tear. These Sliding Doors can be availed in different width and height and can comprise of multiple door leaf. These doors have integrated locking system for maximum safety.",
+   "specs": {
+    "Model": "DSW-902",
+    "Material": "Solid wood"
+   },
+   "price": {
+    "value": 1935,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-902.jpg",
+     "sm": "assets/doors/dsw-902-sm.jpg",
+     "w": 700,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/dsw-902-2.webp",
+     "sm": "assets/doors/dsw-902-2-sm.webp",
+     "w": 663,
+     "h": 927,
+     "cut": true
+    },
+    {
+     "src": "assets/doors/dsw-902-3.webp",
+     "sm": "assets/doors/dsw-902-3-sm.webp",
+     "w": 666,
+     "h": 1000,
+     "cut": true
+    },
+    {
+     "src": "assets/doors/dsw-902-4.jpg",
+     "sm": "assets/doors/dsw-902-4-sm.jpg",
+     "w": 852,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": [
+    "G50yPWSCKzg"
+   ]
+  },
+  {
+   "id": "wire-mesh-doors",
+   "family": "glass",
+   "name": "Wire mesh doors",
+   "model": "",
+   "desc": "Designed to cater to the needs of contemporary infrastructure, our wide range of Wire mesh Doors are manufactured with attention every detail. Facets like finish, quality, design & functional aspect are of prime importance and we assure to meet standards in order to deliver quality. Our range of Wire mesh Doors require minimal maintenance and are very durable. The wood used are well seasoned and do not swell or shrink.",
+   "specs": {
+    "Thickness": "42 mm",
+    "Wood": "Solid Wood",
+    "Finish": "Polished",
+    "Position": "Exterior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 832,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wire-mesh-doors.jpg",
+     "sm": "assets/doors/wire-mesh-doors-sm.jpg",
+     "w": 454,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/wire-mesh-doors-2.jpg",
+     "sm": "assets/doors/wire-mesh-doors-2-sm.jpg",
+     "w": 757,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/wire-mesh-doors-3.webp",
+     "sm": "assets/doors/wire-mesh-doors-3-sm.webp",
+     "w": 288,
+     "h": 628,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wire-mesh-doors-2",
+   "family": "glass",
+   "name": "Wire mesh doors",
+   "model": "",
+   "desc": "Our wide range of wire mesh doors are manufactured with attention every detail. Facets like finish, quality, design & functional aspect are of prime importance and we assure to meet standards in order to deliver quality.",
+   "specs": {
+    "Thickness": "40 mm",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished"
+   },
+   "price": {
+    "value": 951,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wire-mesh-doors-2.jpg",
+     "sm": "assets/doors/wire-mesh-doors-2-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/wire-mesh-doors-2-2.webp",
+     "sm": "assets/doors/wire-mesh-doors-2-2-sm.webp",
+     "w": 288,
+     "h": 631,
+     "cut": true
+    },
+    {
+     "src": "assets/doors/wire-mesh-doors-2-3.jpg",
+     "sm": "assets/doors/wire-mesh-doors-2-3-sm.jpg",
+     "w": 712,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ply-panel-doors-4",
+   "family": "glass",
+   "name": "Ply panel doors",
+   "model": "",
+   "desc": "Embossed well for authentic wood grain texture, our range of ply panel doors are available in variety of designs. These doors add elegance & style to interior and can be painted / polished to match different interiors. These are environmentally friendly products offering long life & trouble free performance and better resistance to transmission of sound. D S Doors offers wide gamut of ply panel doors in myriads of designs, colours, textures and price range for clients from different segments of market.",
+   "specs": {
+    "Thickness": "40 mm",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 721,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ply-panel-doors-4.jpg",
+     "sm": "assets/doors/ply-panel-doors-4-sm.jpg",
+     "w": 422,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": [
+    "rtOGQPF4LtY"
+   ]
+  },
+  {
+   "id": "wire-mesh-doors-3",
+   "family": "glass",
+   "name": "Wire mesh doors",
+   "model": "",
+   "desc": "Designed to cater to the needs of contemporary infrastructure, our wide range of Wire mesh Doors are manufactured with attention every detail. Facets like finish, quality, design & functional aspect are of prime importance and we assure to meet standards in order to deliver quality. Our range of Wire mesh Doors require minimal maintenance and are very durable. The wood used are well seasoned and do not swell or shrink.",
+   "specs": {
+    "Thickness": "40 mm",
+    "Wood": "All Solid Wood",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1050,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wire-mesh-doors-3.jpg",
+     "sm": "assets/doors/wire-mesh-doors-3-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": [
+    "urqnDEMf_eg"
+   ]
+  },
+  {
+   "id": "ply-panel-doors-5",
+   "family": "glass",
+   "name": "Ply panel doors",
+   "model": "",
+   "desc": "Embossed well for authentic wood grain texture, our range of ply panel doors are available in variety of designs. These doors add elegance & style to interior and can be painted / polished to match different interiors. These are environmentally friendly products offering long life & trouble free performance and better resistance to transmission of sound. D S Doors offers wide gamut of ply panel doors in myriads of designs, colours, textures and price range for clients from different segments of market.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Wood": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Size": "Made to order",
+    "Design": "Simple",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 626,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ply-panel-doors-5.jpg",
+     "sm": "assets/doors/ply-panel-doors-5-sm.jpg",
+     "w": 477,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "designed-wire-mesh-doors",
+   "family": "glass",
+   "name": "Designed wire mesh doors",
+   "model": "",
+   "desc": "Designed to cater to the needs of contemporary infrastructure, our wide range of Wire mesh Doors are manufactured with attention every detail. Facets like finish, quality, design & functional aspect are of prime importance and we assure to meet standards in order to deliver quality.",
+   "specs": {
+    "Finish": "Polished"
+   },
+   "price": {
+    "value": 832,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/designed-wire-mesh-doors.jpg",
+     "sm": "assets/doors/designed-wire-mesh-doors-sm.jpg",
+     "w": 454,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ply-panel-doors-6",
+   "family": "glass",
+   "name": "Ply panel doors",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 617,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ply-panel-doors-6.webp",
+     "sm": "assets/doors/ply-panel-doors-6-sm.webp",
+     "w": 433,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "sliding-folding-door",
+   "family": "glass",
+   "name": "Sliding & folding door",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 935,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/sliding-folding-door.webp",
+     "sm": "assets/doors/sliding-folding-door-sm.webp",
+     "w": 663,
+     "h": 927,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-901",
+   "family": "glass",
+   "name": "Folding door",
+   "model": "DSW-901",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-901"
+   },
+   "price": {
+    "value": 1074,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-901.webp",
+     "sm": "assets/doors/dsw-901-sm.webp",
+     "w": 566,
+     "h": 880,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "sliding-door",
+   "family": "glass",
+   "name": "Sliding door",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 1074,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/sliding-door.webp",
+     "sm": "assets/doors/sliding-door-sm.webp",
+     "w": 566,
+     "h": 880,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wire-mesh-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "teak-wood-doors",
+   "family": "designer",
+   "name": "Teak wood doors",
+   "model": "",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 42mm Thickness.",
+   "specs": {
+    "Thickness": "40 mm",
+    "Wood": "Indian",
+    "Opens": "Hinge",
+    "Use": "Home",
+    "Design": "Carved",
+    "Minimum order": "1"
+   },
+   "price": null,
+   "images": [
+    {
+     "src": "assets/doors/teak-wood-doors.jpg",
+     "sm": "assets/doors/teak-wood-doors-sm.jpg",
+     "w": 1000,
+     "h": 750,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/teak-wood-doors-2.jpg",
+     "sm": "assets/doors/teak-wood-doors-2-sm.jpg",
+     "w": 342,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/teak-wood-doors-3.jpg",
+     "sm": "assets/doors/teak-wood-doors-3-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "teak-wood-door"
+   ],
+   "yt": [
+    "6Jioe4ahNYc"
+   ]
+  },
+  {
+   "id": "designer-wooden-door",
+   "family": "designer",
+   "name": "Designer wooden door",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 1895,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/designer-wooden-door.jpg",
+     "sm": "assets/doors/designer-wooden-door-sm.jpg",
+     "w": 515,
+     "h": 588,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/designer-wooden-door-2.jpg",
+     "sm": "assets/doors/designer-wooden-door-2-sm.jpg",
+     "w": 403,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1013",
+   "family": "designer",
+   "name": "Solid wooden door designer",
+   "model": "DS-1013",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design as per Sample 40mm to 42mm Thickness.",
+   "specs": {
+    "Model": "DS-1013",
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Opens": "Hinge",
+    "Use": "Home",
+    "Minimum order": "1 Piece",
+    "Delivery": "15 Days"
+   },
+   "price": null,
+   "images": [
+    {
+     "src": "assets/doors/ds-1013.jpg",
+     "sm": "assets/doors/ds-1013-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/ds-1013-2.jpg",
+     "sm": "assets/doors/ds-1013-2-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/ds-1013-3.jpg",
+     "sm": "assets/doors/ds-1013-3-sm.jpg",
+     "w": 397,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": [
+    "-lvoMrYBzM4"
+   ]
+  },
+  {
+   "id": "dsw-1052",
+   "family": "designer",
+   "name": "Solid wooden door designer",
+   "model": "DSW-1052",
+   "desc": "Solid wooden door designer are available in variety of finish, pattern, polish and colour depending on the type of wood used. Apart from all standard sizes, we also execute order as per client's size & design requirement.",
+   "specs": {
+    "Model": "DSW-1052",
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Exterior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 1904,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1052.jpg",
+     "sm": "assets/doors/dsw-1052-sm.jpg",
+     "w": 446,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": [
+    "G50yPWSCKzg"
+   ]
+  },
+  {
+   "id": "wood-carved-doors-7",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "",
+   "desc": "We offering custom made solid wood carved doors. Made from seasoned & chemically treated wood sheesham, ivory coast teak, Nagpur teak, rose wood, white cedar, maple, white ash, steam beech, sal, champ, mango, meranti etc. by seasoning and chemical treatment plant, CNC & automatic machines.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Wood": "Made to order",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 2308,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wood-carved-doors-7.jpg",
+     "sm": "assets/doors/wood-carved-doors-7-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": [
+    "YfsI8LXDB5M"
+   ]
+  },
+  {
+   "id": "dsw-1061",
+   "family": "designer",
+   "name": "Solid wooden door designer",
+   "model": "DSW-1061",
+   "desc": "We are are well known manufacturers, exporters, suppliers and wholesalers of all kind of Solid Wood Doors from India. The exclusive designer doors are known for rich workmanship & best quality wood. The doors are available in variety of finish, pattern, polish and colour depending on the type of wood used. Apart from all standard sizes, we also execute order as per client's size & design requirement. These doors are preferred by builders, architects, interior designer, homemakers etc., owing to quality & cost benefit.",
+   "specs": {
+    "Model": "DSW-1061",
+    "Thickness": "40 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 2163,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1061.jpg",
+     "sm": "assets/doors/dsw-1061-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": [
+    "G50yPWSCKzg"
+   ]
+  },
+  {
+   "id": "ds-1017",
+   "family": "designer",
+   "name": "Solid wooden door",
+   "model": "DS-1017",
+   "desc": "Designer DS-1017 Apart from all standard sizes, we also execute order as per client's size & design requirement. These doors are preferred by builders, architects, interior designer, homemakers etc., owing to quality & cost benefit.",
+   "specs": {
+    "Model": "DS-1017",
+    "Thickness": "Made to order",
+    "Wood": "Made to order",
+    "Finish": "Made to order",
+    "Position": "Made to order",
+    "Use": "Made to order"
+   },
+   "price": {
+    "value": 850,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1017.jpg",
+     "sm": "assets/doors/ds-1017-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "designer-solid-wood-door",
+   "family": "designer",
+   "name": "Designer solid wood door",
+   "model": "",
+   "desc": "We are are well known manufacturers, exporters, suppliers and wholesalers of all kind of Designer Solid Wood Doors from India. The exclusive designer doors are known for rich workmanship & best quality wood. The doors are available in variety of finish, pattern, polish and colour depending on the type of wood used. Apart from all standard sizes, we also execute order as per client's size & design requirement. These doors are preferred by builders, architects, interior designer, homemakers etc., owing to quality & cost benefit.",
+   "specs": {
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/designer-solid-wood-door.jpg",
+     "sm": "assets/doors/designer-solid-wood-door-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1027",
+   "family": "designer",
+   "name": "Solid wooden door designer",
+   "model": "DS-1027",
+   "desc": "Manufacturers, exporters, suppliers and wholesalers of all kind of Solid Wood Doors from India. The exclusive designer doors are known for rich workmanship & best quality wood.",
+   "specs": {
+    "Model": "DS-1027",
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Opens": "Hinge",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 991,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1027.jpg",
+     "sm": "assets/doors/ds-1027-sm.jpg",
+     "w": 414,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1031",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1031",
+   "desc": "Solid Wooden Eoor Made with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 42mm Thickness.",
+   "specs": {
+    "Model": "DS-1031",
+    "Thickness": "42",
+    "Wood": "Any Wood",
+    "Finish": "Polished",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 586,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1031.jpg",
+     "sm": "assets/doors/ds-1031-sm.jpg",
+     "w": 347,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/ds-1031-2.webp",
+     "sm": "assets/doors/ds-1031-2-sm.webp",
+     "w": 368,
+     "h": 927,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": [
+    "ZWju-7xohKM"
+   ]
+  },
+  {
+   "id": "dsw-1014",
+   "family": "designer",
+   "name": "Solid wooden door designer",
+   "model": "DSW-1014",
+   "desc": "Solid wooden doors with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, with one side design or both side design as per customer requirement.",
+   "specs": {
+    "Model": "DSW-1014",
+    "Thickness": "Made to order",
+    "Wood": "Made to order",
+    "Finish": "Made to order",
+    "Position": "Made to order",
+    "Use": "Made to order"
+   },
+   "price": {
+    "value": 1096,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1014.jpg",
+     "sm": "assets/doors/dsw-1014-sm.jpg",
+     "w": 449,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-2002",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-2002",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Front Side 3D Design with Brass Studs and Back Side 2D Design by CNC Machine 40mm Thickness.",
+   "specs": {
+    "Model": "DS-2002",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 2799,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-2002.webp",
+     "sm": "assets/doors/ds-2002-sm.webp",
+     "w": 444,
+     "h": 955,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1015",
+   "family": "designer",
+   "name": "Solid wooden door designer",
+   "model": "DSW-1015",
+   "desc": "Solid wooden doors with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine.",
+   "specs": {
+    "Model": "DSW-1015",
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 991,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1015.jpg",
+     "sm": "assets/doors/dsw-1015-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1013",
+   "family": "designer",
+   "name": "Solid wooden door designer",
+   "model": "DSW-1013",
+   "desc": "Solid wooden doors with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine.",
+   "specs": {
+    "Model": "DSW-1013",
+    "Thickness": "Made to order",
+    "Wood": "Made to order",
+    "Finish": "Made to order",
+    "Position": "Made to order",
+    "Use": "Made to order"
+   },
+   "price": {
+    "value": 992,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1013.jpg",
+     "sm": "assets/doors/dsw-1013-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1030",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1030",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1030"
+   },
+   "price": {
+    "value": 1022,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1030.webp",
+     "sm": "assets/doors/ds-1030-sm.webp",
+     "w": 385,
+     "h": 940,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1032",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1032",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1032"
+   },
+   "price": {
+    "value": 946,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1032.webp",
+     "sm": "assets/doors/ds-1032-sm.webp",
+     "w": 400,
+     "h": 926,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1040",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1040",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1040"
+   },
+   "price": {
+    "value": 1022,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1040.webp",
+     "sm": "assets/doors/ds-1040-sm.webp",
+     "w": 388,
+     "h": 930,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1043",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1043",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1043"
+   },
+   "price": {
+    "value": 861,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1043.webp",
+     "sm": "assets/doors/ds-1043-sm.webp",
+     "w": 380,
+     "h": 913,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1044",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1044",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1044"
+   },
+   "price": {
+    "value": 891,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1044.webp",
+     "sm": "assets/doors/ds-1044-sm.webp",
+     "w": 360,
+     "h": 937,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1045",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1045",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1045"
+   },
+   "price": {
+    "value": 991,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1045.webp",
+     "sm": "assets/doors/ds-1045-sm.webp",
+     "w": 376,
+     "h": 936,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1046",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1046",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1046"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1046.webp",
+     "sm": "assets/doors/ds-1046-sm.webp",
+     "w": 345,
+     "h": 930,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1048",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1048",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1048"
+   },
+   "price": {
+    "value": 850,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1048.webp",
+     "sm": "assets/doors/ds-1048-sm.webp",
+     "w": 387,
+     "h": 932,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1054",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1054",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1054"
+   },
+   "price": {
+    "value": 991,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1054.webp",
+     "sm": "assets/doors/ds-1054-sm.webp",
+     "w": 388,
+     "h": 937,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1066",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1066",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1066"
+   },
+   "price": {
+    "value": 1672,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1066.webp",
+     "sm": "assets/doors/ds-1066-sm.webp",
+     "w": 463,
+     "h": 929,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1039",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1039",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1039"
+   },
+   "price": {
+    "value": 991,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1039.webp",
+     "sm": "assets/doors/ds-1039-sm.webp",
+     "w": 380,
+     "h": 921,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1017",
+   "family": "designer",
+   "name": "Solid wooden door designer",
+   "model": "DSW-1017",
+   "desc": "Solid Wooden Door Designer Solid Wooden Door Designer.",
+   "specs": {
+    "Model": "DSW-1017"
+   },
+   "price": {
+    "value": 850,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1017.webp",
+     "sm": "assets/doors/dsw-1017-sm.webp",
+     "w": 423,
+     "h": 928,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1012",
+   "family": "designer",
+   "name": "Solid wooden door designer",
+   "model": "DSW-1012",
+   "desc": "Solid Wooden Door Designer Solid Wooden Door Designer.",
+   "specs": {
+    "Model": "DSW-1012"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1012.webp",
+     "sm": "assets/doors/dsw-1012-sm.webp",
+     "w": 444,
+     "h": 974,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "designer-solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wooden-home-furniture",
+   "family": "living",
+   "name": "Wooden home furniture",
+   "model": "",
+   "desc": "Wooden Beds are available in options such as Arjun, Champ, Sheesham and Teak wood. You can also customize the size as well as finish the bed to blend it as per your home decor.",
+   "specs": {
+    "Material": "Made to order",
+    "Size": "Made to order",
+    "Minimum order": "1 Set"
+   },
+   "price": {
+    "value": 50000,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/wooden-home-furniture.jpg",
+     "sm": "assets/rooms/wooden-home-furniture-sm.jpg",
+     "w": 1000,
+     "h": 664,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "solid-wooden-doors",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "",
+   "desc": "Expressing the warmth of Indian homes our wide range of classic solid wooden doors are made using superior quality 100%seasoned wood that assures durability. These are 100% Solid Wood Doors and ensure there is no movement or warping problems. We can supply all interior solid wooden doors, solid wooden front doors, solid wooden entry doors, etc. pre-hung in their frames for easy installation. The solid wooden doors are available at highly cost effective prices and can be procured in metric sizes as well.",
+   "specs": {
+    "Finish": "Polished"
+   },
+   "price": {
+    "value": 850,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/solid-wooden-doors.jpg",
+     "sm": "assets/doors/solid-wooden-doors-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/solid-wooden-doors-2.jpg",
+     "sm": "assets/doors/solid-wooden-doors-2-sm.jpg",
+     "w": 897,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": [
+    "iM5AdSeMpd0"
+   ]
+  },
+  {
+   "id": "dsw-1201",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1201",
+   "desc": "Expressing the warmth of Indian homes our wide range of classic solid wooden doors are made using superior quality 100%seasoned wood that assures durability. These are 100% Solid Wood Doors and ensure there is no movement or warping problems. We can supply all interior solid wooden doors, solid wooden front doors, solid wooden entry doors, etc. pre-hung in their frames for easy installation. The solid wooden doors are available at highly cost effective prices and can be procured in metric sizes as well.",
+   "specs": {
+    "Model": "DSW-1201",
+    "Wood": "Any wood",
+    "Finish": "Polished"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1201.jpg",
+     "sm": "assets/doors/dsw-1201-sm.jpg",
+     "w": 321,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/dsw-1201-2.jpg",
+     "sm": "assets/doors/dsw-1201-2-sm.jpg",
+     "w": 806,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": [
+    "hoXugOU5QWc"
+   ]
+  },
+  {
+   "id": "dsw-1003",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1003",
+   "desc": "Expressing the warmth of Indian homes our wide range of classic solid wooden doors are made using superior quality 100%seasoned wood that assures durability. These are 100% Solid Wood Doors and ensure there is no movement or warping problems. We can supply all interior solid wooden doors, solid wooden front doors, solid wooden entry doors, etc. pre-hung in their frames for easy installation. The solid wooden doors are available at highly cost effective prices and can be procured in metric sizes as well.",
+   "specs": {
+    "Model": "DSW-1003",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1003.jpg",
+     "sm": "assets/doors/dsw-1003-sm.jpg",
+     "w": 441,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": [
+    "I0i2H6vt0Iw"
+   ]
+  },
+  {
+   "id": "dsw-1183b",
+   "family": "designer",
+   "name": "Wooden CNC wave design door",
+   "model": "DSW-1183B",
+   "desc": "Solid wooden doors made by finger and butt joint technology with self cut moulding design made by latest CNC machine.",
+   "specs": {
+    "Model": "DSW-1183B",
+    "Wood": "Made to order",
+    "Finish": "Finished",
+    "Position": "Made to order",
+    "Use": "Home",
+    "Size": "Custmoized",
+    "Design": "Made to order",
+    "Minimum order": "1 sq ft"
+   },
+   "price": {
+    "value": 1209,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1183b.jpg",
+     "sm": "assets/doors/dsw-1183b-sm.jpg",
+     "w": 309,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": [
+    "rtOGQPF4LtY"
+   ]
+  },
+  {
+   "id": "dsw-1007",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1007",
+   "desc": "Expressing the warmth of Indian homes our wide range of classic solid wooden doors are made using superior quality 100%seasoned wood that assures durability. These are 100% Solid Wood Doors and ensure there is no movement or warping problems. We can supply all interior solid wooden doors, solid wooden front doors, solid wooden entry doors, etc. pre-hung in their frames for easy installation. The solid wooden doors are available at highly cost effective prices and can be procured in metric sizes as well.",
+   "specs": {
+    "Model": "DSW-1007",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 850,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1007.jpg",
+     "sm": "assets/doors/dsw-1007-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1002",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1002",
+   "desc": "Expressing the warmth of Indian homes our wide range of classic solid wooden doors are made using superior quality 100%seasoned wood that assures durability. These are 100% Solid Wood Doors and ensure there is no movement or warping problems. We can supply all interior solid wooden doors, solid wooden front doors, solid wooden entry doors, etc. pre-hung in their frames for easy installation. The solid wooden doors are available at highly cost effective prices and can be procured in metric sizes as well.",
+   "specs": {
+    "Model": "DSW-1002",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 861,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1002.jpg",
+     "sm": "assets/doors/dsw-1002-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1009",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1009",
+   "desc": "Expressing the warmth of Indian homes our wide range of classic solid wooden doors are made using superior quality 100%seasoned wood that assures durability. These are 100% Solid Wood Doors and ensure there is no movement or warping problems. We can supply all interior solid wooden doors, solid wooden front doors, solid wooden entry doors, etc. pre-hung in their frames for easy installation. The solid wooden doors are available at highly cost effective prices and can be procured in metric sizes as well.",
+   "specs": {
+    "Model": "DSW-1009",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 850,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1009.jpg",
+     "sm": "assets/doors/dsw-1009-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1026",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1026",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1026"
+   },
+   "price": {
+    "value": 1006,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1026.webp",
+     "sm": "assets/doors/ds-1026-sm.webp",
+     "w": 452,
+     "h": 940,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": [
+    "6Jioe4ahNYc"
+   ]
+  },
+  {
+   "id": "dsw-1070",
+   "family": "designer",
+   "name": "Wooden doors",
+   "model": "DSW-1070",
+   "desc": "Expressing the warmth of Indian homes our wide range of classic solid wooden doors are made using superior quality 100%seasoned wood that assures durability. These are 100% Solid Wood Doors and ensure there is no movement or warping problems. We can supply all interior solid wooden doors, solid wooden front doors, solid wooden entry doors, etc. pre-hung in their frames for easy installation. The solid wooden doors are available at highly cost effective prices and can be procured in metric sizes as well.",
+   "specs": {
+    "Model": "DSW-1070",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": null,
+   "images": [
+    {
+     "src": "assets/doors/dsw-1070.webp",
+     "sm": "assets/doors/dsw-1070-sm.webp",
+     "w": 409,
+     "h": 890,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1006",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1006",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1006"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1006.webp",
+     "sm": "assets/doors/ds-1006-sm.webp",
+     "w": 437,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1003",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1003",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1003"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1003.webp",
+     "sm": "assets/doors/ds-1003-sm.webp",
+     "w": 432,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1011",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1011",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1011"
+   },
+   "price": {
+    "value": 944,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1011.webp",
+     "sm": "assets/doors/ds-1011-sm.webp",
+     "w": 429,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1009",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1009",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1009"
+   },
+   "price": {
+    "value": 850,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1009.webp",
+     "sm": "assets/doors/ds-1009-sm.webp",
+     "w": 434,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1204",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1204",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-1204"
+   },
+   "price": {
+    "value": 561,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1204.webp",
+     "sm": "assets/doors/dsw-1204-sm.webp",
+     "w": 309,
+     "h": 935,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1010",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1010",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1010"
+   },
+   "price": {
+    "value": 944,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1010.webp",
+     "sm": "assets/doors/ds-1010-sm.webp",
+     "w": 423,
+     "h": 924,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1020",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1020",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1020"
+   },
+   "price": {
+    "value": 894,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1020.webp",
+     "sm": "assets/doors/ds-1020-sm.webp",
+     "w": 412,
+     "h": 938,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1029",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1029",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1029"
+   },
+   "price": {
+    "value": 975,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1029.webp",
+     "sm": "assets/doors/ds-1029-sm.webp",
+     "w": 371,
+     "h": 936,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1008",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1008",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1008"
+   },
+   "price": {
+    "value": 850,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1008.webp",
+     "sm": "assets/doors/ds-1008-sm.webp",
+     "w": 440,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1010",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1010",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-1010"
+   },
+   "price": {
+    "value": 602,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1010.webp",
+     "sm": "assets/doors/dsw-1010-sm.webp",
+     "w": 424,
+     "h": 925,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1007",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1007",
+   "desc": "",
+   "specs": {
+    "Model": "DS-1007"
+   },
+   "price": {
+    "value": 850,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1007.webp",
+     "sm": "assets/doors/ds-1007-sm.webp",
+     "w": 421,
+     "h": 937,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1014",
+   "family": "designer",
+   "name": "Solid wooden door",
+   "model": "DS-1014",
+   "desc": "Designer DS-1014 The doors are available in variety of finish, pattern, polish and colour depending on the type of wood used.",
+   "specs": {
+    "Model": "DS-1014",
+    "Thickness": "42 mm",
+    "Wood": "Made to order",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 1096,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1014.jpg",
+     "sm": "assets/doors/ds-1014-sm.jpg",
+     "w": 449,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-door"
+   ],
+   "yt": [
+    "06ANa3_pRgE"
+   ]
+  },
+  {
+   "id": "ds-1002",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1002",
+   "desc": "Are 100% Solid Wood Doors and ensure there is no movement or warping problems.",
+   "specs": {
+    "Model": "DS-1002",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 861,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1002.jpg",
+     "sm": "assets/doors/ds-1002-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/ds-1002-2.jpg",
+     "sm": "assets/doors/ds-1002-2-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1071b",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1071B",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Model": "DS-1071B",
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 1178,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1071b.jpg",
+     "sm": "assets/doors/ds-1071b-sm.jpg",
+     "w": 468,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-door"
+   ],
+   "yt": [
+    "urqnDEMf_eg"
+   ]
+  },
+  {
+   "id": "ds-1016",
+   "family": "designer",
+   "name": "Solid wooden door",
+   "model": "DS-1016",
+   "desc": "Designer DS-1016 Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design as per Sample 40mm to 42mm Thickness.",
+   "specs": {
+    "Model": "DS-1016",
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1016.jpg",
+     "sm": "assets/doors/ds-1016-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-door"
+   ],
+   "yt": [
+    "e3qjxjq26Fc"
+   ]
+  },
+  {
+   "id": "ds-1001",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1001",
+   "desc": "Expressing the warmth of Indian homes our wide range of classic solid wooden doors are made using superior quality 100% seasoned wood that assures durability.",
+   "specs": {
+    "Model": "DS-1001",
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Office"
+   },
+   "price": {
+    "value": 850,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1001.jpg",
+     "sm": "assets/doors/ds-1001-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-door"
+   ],
+   "yt": [
+    "6_wdK-PrVMA"
+   ]
+  },
+  {
+   "id": "solid-wooden-doors-2",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 991,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/solid-wooden-doors-2.jpg",
+     "sm": "assets/doors/solid-wooden-doors-2-sm.jpg",
+     "w": 409,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1032",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1032",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Model": "DSW-1032",
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 946,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1032.jpg",
+     "sm": "assets/doors/dsw-1032-sm.jpg",
+     "w": 403,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1056",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1056",
+   "desc": "Are seasoned wood that assures durability. These are Solid wood doors with Finger and Butt Joint Technology and Self Cut Design by CNC Machine.",
+   "specs": {
+    "Model": "DS-1056",
+    "Material": "Solid wood",
+    "Finish": "Polished",
+    "Position": "Exterior",
+    "Opens": "Hinged",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1056.jpg",
+     "sm": "assets/doors/ds-1056-sm.jpg",
+     "w": 375,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1015",
+   "family": "designer",
+   "name": "Solid wooden door",
+   "model": "DS-1015",
+   "desc": "Designer DS-1015 Apart from all standard sizes, we also execute order as per client's size & design requirement.",
+   "specs": {
+    "Model": "DS-1015",
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 991,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1015.jpg",
+     "sm": "assets/doors/ds-1015-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1012",
+   "family": "designer",
+   "name": "Solid wooden door",
+   "model": "DS-1012",
+   "desc": "Designer DS-1012 We are are well known manufacturers, exporters, suppliers and wholesalers of all kind of Solid Wood Doors from India.",
+   "specs": {
+    "Model": "DS-1012",
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1012.jpg",
+     "sm": "assets/doors/ds-1012-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1066",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1066",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine 40mm Thickness, Design may be one Side or Both Sides as per customer requirement.",
+   "specs": {
+    "Model": "DSW-1066",
+    "Thickness": "42 mm",
+    "Finish": "Polished",
+    "Position": "Interior",
+    "Use": "Office"
+   },
+   "price": {
+    "value": 1672,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1066.webp",
+     "sm": "assets/doors/dsw-1066-sm.webp",
+     "w": 464,
+     "h": 931,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "solid-wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "solid-wooden-doors-3",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Wood": "Any wood",
+    "Finish": "Polished"
+   },
+   "price": {
+    "value": 894,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/solid-wooden-doors-3.jpg",
+     "sm": "assets/doors/solid-wooden-doors-3-sm.jpg",
+     "w": 362,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/solid-wooden-doors-3-2.jpg",
+     "sm": "assets/doors/solid-wooden-doors-3-2-sm.jpg",
+     "w": 665,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/solid-wooden-doors-3-3.webp",
+     "sm": "assets/doors/solid-wooden-doors-3-3-sm.webp",
+     "w": 341,
+     "h": 923,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-door"
+   ],
+   "yt": [
+    "hoXugOU5QWc"
+   ]
+  },
+  {
+   "id": "wooden-doors",
+   "family": "designer",
+   "name": "Wooden doors",
+   "model": "",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 42mm Thickness.",
+   "specs": {
+    "Thickness": "42 mm",
+    "Wood": "Teak Wood",
+    "Finish": "Polished",
+    "Position": "Exterior/Interior",
+    "Opens": "Solid Wood Door",
+    "Use": "Home"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/wooden-doors.jpg",
+     "sm": "assets/doors/wooden-doors-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/wooden-doors-2.webp",
+     "sm": "assets/doors/wooden-doors-2-sm.webp",
+     "w": 445,
+     "h": 955,
+     "cut": true
+    },
+    {
+     "src": "assets/doors/wooden-doors-3.jpg",
+     "sm": "assets/doors/wooden-doors-3-sm.jpg",
+     "w": 473,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/wooden-doors-4.webp",
+     "sm": "assets/doors/wooden-doors-4-sm.webp",
+     "w": 532,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-door"
+   ],
+   "yt": [
+    "w3LGm0TQRoE"
+   ]
+  },
+  {
+   "id": "decorative-doors",
+   "family": "designer",
+   "name": "Decorative doors",
+   "model": "",
+   "desc": "Indefinable finishing of our range of Decorative doors sets standard for markets to follow. We offer a choice of membrane doors ranging from single & elegant to intricate and stylish patterns. The doors have profiled edges and the membrane is pressed with quality veneer, thus assuring durability and safety. These doors are used for kitchen cabinet doors and are available in extensive colours & texture prints. The doors are manufactured at our well integrated facility assuring quality assessment at every stage of development and deliverance of flawless products.",
+   "specs": {
+    "Thickness": "40 mm",
+    "Material": "Solid wood",
+    "Opens": "Hinged",
+    "Minimum order": "1 Piece"
+   },
+   "price": null,
+   "images": [
+    {
+     "src": "assets/doors/decorative-doors.webp",
+     "sm": "assets/doors/decorative-doors-sm.webp",
+     "w": 431,
+     "h": 1000,
+     "cut": true
+    },
+    {
+     "src": "assets/doors/decorative-doors-2.jpg",
+     "sm": "assets/doors/decorative-doors-2-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/decorative-doors-3.jpg",
+     "sm": "assets/doors/decorative-doors-3-sm.jpg",
+     "w": 448,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-door"
+   ],
+   "yt": [
+    "06ANa3_pRgE"
+   ]
+  },
+  {
+   "id": "dsw-1207b",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1207B",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Model": "DSW-1207B",
+    "Thickness": "40 mm",
+    "Finish": "Clear Polish",
+    "Position": "Bedroom"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1207b.webp",
+     "sm": "assets/doors/dsw-1207b-sm.webp",
+     "w": 305,
+     "h": 921,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-door"
+   ],
+   "yt": [
+    "I0i2H6vt0Iw"
+   ]
+  },
+  {
+   "id": "dsw-1031",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1031",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Model": "DSW-1031",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1022,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1031.webp",
+     "sm": "assets/doors/dsw-1031-sm.webp",
+     "w": 368,
+     "h": 926,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1022",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1022",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-1022"
+   },
+   "price": {
+    "value": 1084,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1022.webp",
+     "sm": "assets/doors/dsw-1022-sm.webp",
+     "w": 801,
+     "h": 937,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1029",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1029",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Model": "DSW-1029"
+   },
+   "price": {
+    "value": 975,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1029.webp",
+     "sm": "assets/doors/dsw-1029-sm.webp",
+     "w": 370,
+     "h": 936,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1205b",
+   "family": "designer",
+   "name": "Wooden doors",
+   "model": "DSW-1205B",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-1205B"
+   },
+   "price": null,
+   "images": [
+    {
+     "src": "assets/doors/dsw-1205b.webp",
+     "sm": "assets/doors/dsw-1205b-sm.webp",
+     "w": 310,
+     "h": 989,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-door"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1083b",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1083B",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine 40mm Thickness, Design may be one Side or Both Sides as per customer requirement.",
+   "specs": {
+    "Model": "DS-1083B",
+    "Wood": "Any wood",
+    "Finish": "Polished"
+   },
+   "price": {
+    "value": 2668,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1083b.jpg",
+     "sm": "assets/doors/ds-1083b-sm.jpg",
+     "w": 313,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/ds-1083b-2.jpg",
+     "sm": "assets/doors/ds-1083b-2-sm.jpg",
+     "w": 610,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-doors"
+   ],
+   "yt": [
+    "hoXugOU5QWc"
+   ]
+  },
+  {
+   "id": "dsw-1054",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1054",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Model": "DSW-1054",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 991,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1054.jpg",
+     "sm": "assets/doors/dsw-1054-sm.jpg",
+     "w": 337,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/dsw-1054-2.jpg",
+     "sm": "assets/doors/dsw-1054-2-sm.jpg",
+     "w": 337,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1082",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1082",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Model": "DS-1082",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1084,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1082.jpg",
+     "sm": "assets/doors/ds-1082-sm.jpg",
+     "w": 466,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1046",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1046",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Model": "DSW-1046",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 861,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1046.jpg",
+     "sm": "assets/doors/dsw-1046-sm.jpg",
+     "w": 339,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1259",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1259",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Model": "DSW-1259",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1366,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1259.jpg",
+     "sm": "assets/doors/dsw-1259-sm.jpg",
+     "w": 316,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-1056",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DSW-1056",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine, Both Side Same Design 40mm Thickness.",
+   "specs": {
+    "Model": "DSW-1056",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 897,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-1056.jpg",
+     "sm": "assets/doors/dsw-1056-sm.jpg",
+     "w": 375,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-1151",
+   "family": "designer",
+   "name": "Solid wooden doors",
+   "model": "DS-1151",
+   "desc": "Solid Wooden Door with Finger and Butt Joint Technology and Self Cut Groove Design by CNC Machine 40mm Thickness, Design may be one Side or Both Sides as per customer requirement.",
+   "specs": {
+    "Model": "DS-1151",
+    "Thickness": "Made to order",
+    "Finish": "Polished",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 2022,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-1151.webp",
+     "sm": "assets/doors/ds-1151-sm.webp",
+     "w": 471,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "wooden-doors"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wooden-modular-kitchen",
+   "family": "kitchens",
+   "name": "Wooden modular kitchen",
+   "model": "",
+   "desc": "We hold expertise in kitchen furniture which includes furnish kitchens with modular accessories and cabinet sets. We offer different types of modern kitchen & execute orders for modular kitchen. The modular kitchen sets offered by us are made using superior quality wood and are available in different shapes like L-shaped, U-shaped and designer kitchen. The interior & kitchen layout is as per client's specifications. These modern kitchens are made keeping in mind the growing needs of the customers like good space management, less maintenance etc.",
+   "specs": {
+    "Carcass": "BWP Plywood",
+    "Finish": "High Glossy",
+    "Layout": "Island",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 2320,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/wooden-modular-kitchen.jpg",
+     "sm": "assets/rooms/wooden-modular-kitchen-sm.jpg",
+     "w": 1000,
+     "h": 670,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "kitchen-furniture"
+   ],
+   "yt": [
+    "ir3F55g_zWw"
+   ]
+  },
+  {
+   "id": "modular-kitchen-cabinets",
+   "family": "kitchens",
+   "name": "Modular kitchen cabinets",
+   "model": "",
+   "desc": "We hold expertise in kitchen furniture which includes furnish kitchens with modular accessories and cabinet sets. We offer different types of modern kitchen & execute orders for modular kitchen. The modular kitchen sets offered by us are made using superior quality wood and are available in different shapes like L-shaped, U-shaped and designer kitchen. The interior & kitchen layout is as per client's specifications. These modern kitchens are made keeping in mind the growing needs of the customers like good space management, less maintenance etc.",
+   "specs": {
+    "Material": "Solid wood",
+    "Shutters": "Laminate",
+    "Finish": "Polished",
+    "Layout": "Straight"
+   },
+   "price": {
+    "value": 2320,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/modular-kitchen-cabinets.jpg",
+     "sm": "assets/rooms/modular-kitchen-cabinets-sm.jpg",
+     "w": 1000,
+     "h": 628,
+     "cut": false,
+     "studio": false
+    },
+    {
+     "src": "assets/rooms/modular-kitchen-cabinets-2.jpg",
+     "sm": "assets/rooms/modular-kitchen-cabinets-2-sm.jpg",
+     "w": 1000,
+     "h": 628,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "kitchen-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wood-kitchen-furniture",
+   "family": "kitchens",
+   "name": "Wood kitchen furniture",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 2320,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/wood-kitchen-furniture.jpg",
+     "sm": "assets/rooms/wood-kitchen-furniture-sm.jpg",
+     "w": 1000,
+     "h": 562,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "kitchen-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "modular-kitchens",
+   "family": "kitchens",
+   "name": "Modular kitchens",
+   "model": "",
+   "desc": "We hold expertise in kitchen furniture which includes furnish kitchens with modular accessories and cabinet sets. We offer different types of modern kitchen & execute orders for modular kitchen. The modular kitchen sets offered by us are made using superior quality wood and are available in different shapes like L-shaped, U-shaped and designer kitchen. The interior & kitchen layout is as per client's specifications. These modern kitchens are made keeping in mind the growing needs of the customers like good space management, less maintenance etc.",
+   "specs": {
+    "Material": "Solid wood",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 2320,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/modular-kitchens.jpg",
+     "sm": "assets/rooms/modular-kitchens-sm.jpg",
+     "w": 1000,
+     "h": 630,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "kitchen-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "modular-kitchen",
+   "family": "kitchens",
+   "name": "Modular kitchen",
+   "model": "",
+   "desc": "We hold expertise in kitchen furniture which includes furnish kitchens with modular accessories and cabinet sets. We offer different types of modern kitchen & execute orders for modular kitchen. The modular kitchen sets offered by us are made using superior quality wood and are available in different shapes like L-shaped, U-shaped and designer kitchen. The interior & kitchen layout is as per client's specifications. These modern kitchens are made keeping in mind the growing needs of the customers like good space management, less maintenance etc.",
+   "specs": {
+    "Material": "Solid wood",
+    "Finish": "Glossy"
+   },
+   "price": {
+    "value": 2320,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/modular-kitchen.jpg",
+     "sm": "assets/rooms/modular-kitchen-sm.jpg",
+     "w": 1000,
+     "h": 570,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "kitchen-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "modern-kitchen-furniture",
+   "family": "kitchens",
+   "name": "Modern kitchen furniture",
+   "model": "",
+   "desc": "We hold expertise in kitchen furniture which includes furnish kitchens with modular accessories and cabinet sets. We offer different types of modern kitchen & execute orders for modular kitchen. The modular kitchen sets offered by us are made using superior quality wood and are available in different shapes like L-shaped, U-shaped and designer kitchen. The interior & kitchen layout is as per client's specifications. These modern kitchens are made keeping in mind the growing needs of the customers like good space management, less maintenance etc.",
+   "specs": {
+    "Use": "Domestic",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 1383,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/modern-kitchen-furniture.jpg",
+     "sm": "assets/rooms/modern-kitchen-furniture-sm.jpg",
+     "w": 1000,
+     "h": 653,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "kitchen-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-030",
+   "family": "wardrobes",
+   "name": "Designer wardrobe",
+   "model": "DSW-030",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-030",
+    "Material": "Solid wood",
+    "Carcass": "Plywood",
+    "Finish": "High glossy",
+    "Opens": "Sliding",
+    "Doors": "3 Doors",
+    "Locker": "Without Locker"
+   },
+   "price": {
+    "value": 2500,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-030.jpg",
+     "sm": "assets/rooms/dsw-030-sm.jpg",
+     "w": 1000,
+     "h": 714,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "wardrobe"
+   ],
+   "yt": [
+    "v64RfdKDYkk"
+   ]
+  },
+  {
+   "id": "dsw-wardrobe-036",
+   "family": "wardrobes",
+   "name": "Interior wardrobe",
+   "model": "DSW-WARDROBE-036",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-WARDROBE-036",
+    "Wood": "Solid Wood with Laminated Ply Box",
+    "Material": "Solid wood",
+    "Finish": "Polished",
+    "Opens": "Hinged",
+    "Doors": "2 Doors",
+    "Locker": "Without Locker",
+    "Mirror": "Yes"
+   },
+   "price": {
+    "value": 2500,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-wardrobe-036.jpg",
+     "sm": "assets/rooms/dsw-wardrobe-036-sm.jpg",
+     "w": 675,
+     "h": 1000,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "wardrobe"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-041",
+   "family": "wardrobes",
+   "name": "Bedroom wardrobe closets",
+   "model": "DSW-041",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-041"
+   },
+   "price": {
+    "value": 1600,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-041.jpg",
+     "sm": "assets/rooms/dsw-041-sm.jpg",
+     "w": 1000,
+     "h": 737,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "wardrobe"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-043",
+   "family": "wardrobes",
+   "name": "Wooden wardrobe",
+   "model": "DSW-043",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-043",
+    "Wood": "Particle Board",
+    "Material": "Solid wood",
+    "Finish": "Glossy",
+    "Opens": "Sliding",
+    "Doors": "3 Doors",
+    "Locker": "Without Locker"
+   },
+   "price": {
+    "value": 2000,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-043.jpg",
+     "sm": "assets/rooms/dsw-043-sm.jpg",
+     "w": 768,
+     "h": 787,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "wardrobe"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-042",
+   "family": "wardrobes",
+   "name": "Carved wardrobe",
+   "model": "DSW-042",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-042",
+    "Wood": "Particle Board",
+    "Material": "Solid wood",
+    "Finish": "Glossy",
+    "Opens": "Hinged",
+    "Doors": "4 Doors",
+    "Locker": "Without Locker"
+   },
+   "price": {
+    "value": 1800,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-042.jpg",
+     "sm": "assets/rooms/dsw-042-sm.jpg",
+     "w": 782,
+     "h": 768,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "wardrobe"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-039",
+   "family": "beds",
+   "name": "Wooden designer bed",
+   "model": "DSW-039",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-039",
+    "Material": "Engineered Wood"
+   },
+   "price": {
+    "value": 24500,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-039.jpg",
+     "sm": "assets/rooms/dsw-039-sm.jpg",
+     "w": 1000,
+     "h": 714,
+     "cut": false,
+     "studio": false
+    },
+    {
+     "src": "assets/rooms/dsw-039-2.jpg",
+     "sm": "assets/rooms/dsw-039-2-sm.jpg",
+     "w": 1000,
+     "h": 714,
+     "cut": false,
+     "studio": false
+    },
+    {
+     "src": "assets/rooms/dsw-039-3.jpg",
+     "sm": "assets/rooms/dsw-039-3-sm.jpg",
+     "w": 1000,
+     "h": 714,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "designer-bed"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wooden-designer-bed",
+   "family": "beds",
+   "name": "Wooden designer bed",
+   "model": "",
+   "desc": "Designer Bed sets that are comfortable and stylish for every bedroom interior. The quality and timelessly fashionable designs of our king size and queen size beds are widely appreciated by buyers from all segments of market. Excellent finishes, with sturdy and solid construction are the prime highlights of wooden furniture from D S Doors. The basic frames of our beds are ergonomically designed to suit any mattress.",
+   "specs": {
+    "Material": "Teak Wood"
+   },
+   "price": {
+    "value": 500000,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/wooden-designer-bed.jpg",
+     "sm": "assets/rooms/wooden-designer-bed-sm.jpg",
+     "w": 1000,
+     "h": 1000,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "designer-bed"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-designer-010",
+   "family": "beds",
+   "name": "Designer beds",
+   "model": "DSW-DESIGNER-010",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-DESIGNER-010",
+    "Material": "All wood",
+    "Warranty": "1 Year"
+   },
+   "price": {
+    "value": 79000,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-designer-010.jpg",
+     "sm": "assets/rooms/dsw-designer-010-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "designer-bed"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-040",
+   "family": "beds",
+   "name": "Wooden crafted bed",
+   "model": "DSW-040",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-040"
+   },
+   "price": {
+    "value": 58000,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-040.jpg",
+     "sm": "assets/rooms/dsw-040-sm.jpg",
+     "w": 1000,
+     "h": 664,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "designer-bed"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wooden-bedroom-bed",
+   "family": "beds",
+   "name": "Wooden bedroom bed",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 68000,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/wooden-bedroom-bed.jpg",
+     "sm": "assets/rooms/wooden-bedroom-bed-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "designer-bed"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wooden-double-bed",
+   "family": "beds",
+   "name": "Wooden double bed",
+   "model": "",
+   "desc": "Designer Bed sets that are comfortable and stylish for every bedroom interior. The quality and timelessly fashionable designs of our king size and queen size beds are widely appreciated by buyers from all segments of market. Excellent finishes, with sturdy and solid construction are the prime highlights of wooden furniture from D S Doors. The basic frames of our beds are ergonomically designed to suit any mattress.",
+   "specs": {
+    "Use": "Multipurpose"
+   },
+   "price": {
+    "value": 118500,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/wooden-double-bed.jpg",
+     "sm": "assets/rooms/wooden-double-bed-sm.jpg",
+     "w": 1000,
+     "h": 586,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "wooden-designer-bed"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wooden-crafted-bed",
+   "family": "beds",
+   "name": "Wooden crafted bed",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 60675,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/wooden-crafted-bed.jpg",
+     "sm": "assets/rooms/wooden-crafted-bed-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "wooden-beds"
+   ],
+   "yt": [
+    "ZFg7OodGBn4"
+   ]
+  },
+  {
+   "id": "dsw-designer-013",
+   "family": "beds",
+   "name": "Wood bed",
+   "model": "DSW-DESIGNER-013",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-DESIGNER-013"
+   },
+   "price": {
+    "value": 75000,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-designer-013.jpg",
+     "sm": "assets/rooms/dsw-designer-013-sm.jpg",
+     "w": 1000,
+     "h": 1000,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "wooden-beds"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-033",
+   "family": "dining",
+   "name": "Dining table",
+   "model": "DSW-033",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-033",
+    "Material": "Solid wood",
+    "Seats": "8 Seater",
+    "Set": "With Chairs",
+    "Shape": "Rectangular"
+   },
+   "price": {
+    "value": 196000,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-033.jpg",
+     "sm": "assets/rooms/dsw-033-sm.jpg",
+     "w": 1000,
+     "h": 663,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "dining-table"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-034",
+   "family": "dining",
+   "name": "Crafted dining set",
+   "model": "DSW-034",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-034"
+   },
+   "price": {
+    "value": 135800,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-034.jpg",
+     "sm": "assets/rooms/dsw-034-sm.jpg",
+     "w": 1000,
+     "h": 635,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "dining-table"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-030-2",
+   "family": "dining",
+   "name": "Wooden dining table & chair",
+   "model": "DSW-030",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-030",
+    "Design": "Modern",
+    "Seats": "6 Seater",
+    "Set": "With Chairs",
+    "Shape": "Rectangular"
+   },
+   "price": {
+    "value": 178000,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-030-2.jpg",
+     "sm": "assets/rooms/dsw-030-2-sm.jpg",
+     "w": 1000,
+     "h": 664,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "dining-table"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-032",
+   "family": "dining",
+   "name": "Marble dining room table",
+   "model": "DSW-032",
+   "desc": "With Corian Sheet 1 Table and 8 Chair.",
+   "specs": {
+    "Model": "DSW-032"
+   },
+   "price": {
+    "value": 326500,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-032.jpg",
+     "sm": "assets/rooms/dsw-032-sm.jpg",
+     "w": 1000,
+     "h": 703,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "dining-table"
+   ],
+   "yt": []
+  },
+  {
+   "id": "round-glass-dining-table",
+   "family": "dining",
+   "name": "Round glass dining table",
+   "model": "",
+   "desc": "We are manufaturer of all wooden procuts as per customer requirement and choice.",
+   "specs": {
+    "Material": "Teak Wood",
+    "Use": "Home",
+    "Seats": "6 Seater",
+    "Set": "With Chairs",
+    "Minimum order": "1 Set"
+   },
+   "price": {
+    "value": 215000,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/round-glass-dining-table.jpg",
+     "sm": "assets/rooms/round-glass-dining-table-sm.jpg",
+     "w": 1000,
+     "h": 645,
+     "cut": false,
+     "studio": false
+    },
+    {
+     "src": "assets/rooms/round-glass-dining-table-2.jpg",
+     "sm": "assets/rooms/round-glass-dining-table-2-sm.jpg",
+     "w": 1000,
+     "h": 645,
+     "cut": false,
+     "studio": false
+    },
+    {
+     "src": "assets/rooms/round-glass-dining-table-3.jpg",
+     "sm": "assets/rooms/round-glass-dining-table-3-sm.jpg",
+     "w": 1000,
+     "h": 645,
+     "cut": false,
+     "studio": false
+    },
+    {
+     "src": "assets/rooms/round-glass-dining-table-4.jpg",
+     "sm": "assets/rooms/round-glass-dining-table-4-sm.jpg",
+     "w": 1000,
+     "h": 645,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "dining-table"
+   ],
+   "yt": []
+  },
+  {
+   "id": "living-room-dining-set",
+   "family": "dining",
+   "name": "Living room dining set",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 277225,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/living-room-dining-set.jpg",
+     "sm": "assets/rooms/living-room-dining-set-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "dining-table"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dining-table",
+   "family": "dining",
+   "name": "Dining table",
+   "model": "",
+   "desc": "Solid wood dining chairs can be used as a garden furniture as well.",
+   "specs": {
+    "Material": "Solid wood",
+    "Use": "Made to order",
+    "Seats": "8 Seater",
+    "Shape": "Rectangular"
+   },
+   "price": {
+    "value": 216000,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dining-table.jpg",
+     "sm": "assets/rooms/dining-table-sm.jpg",
+     "w": 1000,
+     "h": 726,
+     "cut": false,
+     "studio": false
+    },
+    {
+     "src": "assets/rooms/dining-table-2.jpg",
+     "sm": "assets/rooms/dining-table-2-sm.jpg",
+     "w": 1000,
+     "h": 726,
+     "cut": false,
+     "studio": false
+    },
+    {
+     "src": "assets/rooms/dining-table-3.jpg",
+     "sm": "assets/rooms/dining-table-3-sm.jpg",
+     "w": 1000,
+     "h": 726,
+     "cut": false,
+     "studio": false
+    },
+    {
+     "src": "assets/rooms/dining-table-4.jpg",
+     "sm": "assets/rooms/dining-table-4-sm.jpg",
+     "w": 1000,
+     "h": 726,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "dining-table"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-025-2",
+   "family": "dining",
+   "name": "Wooden dining table set",
+   "model": "DSW-025",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-025",
+    "Material": "Solid Wood",
+    "Use": "Home",
+    "Seats": "4 Seater"
+   },
+   "price": {
+    "value": 93000,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-025-2.jpg",
+     "sm": "assets/rooms/dsw-025-2-sm.jpg",
+     "w": 1000,
+     "h": 664,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "dining-table"
+   ],
+   "yt": []
+  },
+  {
+   "id": "designer-sofa-dsw",
+   "family": "living",
+   "name": "Designer sofa DSW",
+   "model": "",
+   "desc": "Traditional as well as contemporary, our array of sofa sets encompasses all varieties to match the variegated tastes and preferences of our customers. Expert craftsmanship, quality wood and termite treatment make our Sofa Sets last for years. Our comfortable range can be availed in a variety of designs, sizes and finishes and can also be customized as per client's specific requirements.",
+   "specs": {
+    "Material": "Made to order",
+    "Use": "Internal",
+    "Size": "Made to order",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 48000,
+    "unit": "set of 2"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/designer-sofa-dsw.jpg",
+     "sm": "assets/rooms/designer-sofa-dsw-sm.jpg",
+     "w": 1000,
+     "h": 718,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "sofa-set"
+   ],
+   "yt": []
+  },
+  {
+   "id": "sofa-set",
+   "family": "living",
+   "name": "Sofa set",
+   "model": "",
+   "desc": "Designer Sofa Set made with Veneer with polish as per customized and as per requirments.",
+   "specs": {},
+   "price": {
+    "value": 28500,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/sofa-set.jpg",
+     "sm": "assets/rooms/sofa-set-sm.jpg",
+     "w": 1000,
+     "h": 716,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "sofa-set"
+   ],
+   "yt": []
+  },
+  {
+   "id": "designer-two-seater-sofa",
+   "family": "living",
+   "name": "Designer two seater sofa",
+   "model": "",
+   "desc": "Traditional as well as contemporary, our array of sofa sets encompasses all varieties to match the variegated tastes and preferences of our customers. Expert craftsmanship, quality wood and termite treatment make our Sofa Sets last for years. Our comfortable range can be availed in a variety of designs, sizes and finishes and can also be customized as per client's specific requirements.",
+   "specs": {
+    "Material": "Solid wood",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 48000,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/designer-two-seater-sofa.jpg",
+     "sm": "assets/rooms/designer-two-seater-sofa-sm.jpg",
+     "w": 500,
+     "h": 500,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "sofa-set"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wooden-sofa-set",
+   "family": "living",
+   "name": "Wooden sofa set",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 17280,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/wooden-sofa-set.jpg",
+     "sm": "assets/rooms/wooden-sofa-set-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "sofa-set"
+   ],
+   "yt": [
+    "v64RfdKDYkk"
+   ]
+  },
+  {
+   "id": "sofa-set-dsw",
+   "family": "living",
+   "name": "Sofa set DSW",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 17280,
+    "unit": "set"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/sofa-set-dsw.jpg",
+     "sm": "assets/rooms/sofa-set-dsw-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "sofa-set"
+   ],
+   "yt": []
+  },
+  {
+   "id": "contemporary-sofa",
+   "family": "living",
+   "name": "Contemporary sofa",
+   "model": "",
+   "desc": "Traditional as well as contemporary, our array of sofa sets encompasses all varieties to match the variegated tastes and preferences of our customers. Expert craftsmanship, quality wood and termite treatment make our Sofa Sets last for years. Our comfortable range can be availed in a variety of designs, sizes and finishes and can also be customized as per client's specific requirements.",
+   "specs": {
+    "Finish": "Matte",
+    "Use": "Living room"
+   },
+   "price": {
+    "value": 16800,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/contemporary-sofa.jpg",
+     "sm": "assets/rooms/contemporary-sofa-sm.jpg",
+     "w": 1000,
+     "h": 664,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "sofa-set"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wooden-tv-unit",
+   "family": "living",
+   "name": "Wooden TV unit",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 2250,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/wooden-tv-unit.jpg",
+     "sm": "assets/rooms/wooden-tv-unit-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "tv-unit"
+   ],
+   "yt": []
+  },
+  {
+   "id": "stand-tv-unit",
+   "family": "living",
+   "name": "Stand TV unit",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 2400,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/stand-tv-unit.jpg",
+     "sm": "assets/rooms/stand-tv-unit-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "tv-unit"
+   ],
+   "yt": []
+  },
+  {
+   "id": "tv-unit",
+   "family": "living",
+   "name": "TV unit",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 2500,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/tv-unit.jpg",
+     "sm": "assets/rooms/tv-unit-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "tv-unit"
+   ],
+   "yt": []
+  },
+  {
+   "id": "mirror-dressing-table",
+   "family": "living",
+   "name": "Mirror dressing table",
+   "model": "",
+   "desc": "Solid Wooden Carved Dressing in different wood and sizes as per cutomized.",
+   "specs": {
+    "Material": "Solid wood",
+    "Size": "Made to order",
+    "Warranty": "1 Year"
+   },
+   "price": {
+    "value": 134000,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/mirror-dressing-table.jpg",
+     "sm": "assets/rooms/mirror-dressing-table-sm.jpg",
+     "w": 738,
+     "h": 1000,
+     "cut": false,
+     "studio": true
+    },
+    {
+     "src": "assets/rooms/mirror-dressing-table-2.jpg",
+     "sm": "assets/rooms/mirror-dressing-table-2-sm.jpg",
+     "w": 738,
+     "h": 1000,
+     "cut": false,
+     "studio": true
+    },
+    {
+     "src": "assets/rooms/mirror-dressing-table-3.jpg",
+     "sm": "assets/rooms/mirror-dressing-table-3-sm.jpg",
+     "w": 738,
+     "h": 1000,
+     "cut": false,
+     "studio": true
+    },
+    {
+     "src": "assets/rooms/mirror-dressing-table-4.jpg",
+     "sm": "assets/rooms/mirror-dressing-table-4-sm.jpg",
+     "w": 1000,
+     "h": 1000,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "dressing-table"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dresing-table-011",
+   "family": "living",
+   "name": "Crafted dressing table",
+   "model": "DRESING-TABLE-011",
+   "desc": "Vanity Dressing Table.",
+   "specs": {
+    "Model": "DRESING-TABLE-011"
+   },
+   "price": {
+    "value": 25250,
+    "unit": "each"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dresing-table-011.jpg",
+     "sm": "assets/rooms/dresing-table-011-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "dressing-table"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dressing-table",
+   "family": "living",
+   "name": "Dressing table",
+   "model": "",
+   "desc": "Made of Teak Wood and will be customised as per requirement.",
+   "specs": {
+    "Material": "Solid wood",
+    "Use": "Dressing usage",
+    "Shape": "On requirement",
+    "Warranty": "1 year for manufacturing defect"
+   },
+   "price": {
+    "value": 65000,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dressing-table.jpg",
+     "sm": "assets/rooms/dressing-table-sm.jpg",
+     "w": 1000,
+     "h": 1000,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "dressing-table"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-015",
+   "family": "stairs",
+   "name": "Spiral stair",
+   "model": "DSW-015",
+   "desc": "Solid Wooden Stairs Design and Size will be as per requirements.",
+   "specs": {
+    "Model": "DSW-015",
+    "Material": "Solid wood",
+    "Finish": "Polished",
+    "Stair": "Curved",
+    "Risers": "Open Riser"
+   },
+   "price": {
+    "value": 3500,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-015.jpg",
+     "sm": "assets/rooms/dsw-015-sm.jpg",
+     "w": 1000,
+     "h": 685,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "stair-case"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-stair-005",
+   "family": "stairs",
+   "name": "Wood stair case",
+   "model": "DSW-STAIR-005",
+   "desc": "Staircases may be all sorts sizes and arrangements (with or without landings etc) to suit different properties but the main parts which go up to make any stair case are fairly common. A typical staircase is illustrated below with the main parts identified.",
+   "specs": {
+    "Model": "DSW-STAIR-005",
+    "Material": "Made to order",
+    "Use": "Internal",
+    "Size": "Made to order",
+    "Design": "Made to order",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 1900,
+    "unit": "running ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-stair-005.jpg",
+     "sm": "assets/rooms/dsw-stair-005-sm.jpg",
+     "w": 511,
+     "h": 707,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "stair-case"
+   ],
+   "yt": []
+  },
+  {
+   "id": "stair-011",
+   "family": "stairs",
+   "name": "Circular stair set",
+   "model": "STAIR-011",
+   "desc": "",
+   "specs": {
+    "Model": "STAIR-011",
+    "Material": "Solid wood"
+   },
+   "price": {
+    "value": 1875,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/stair-011.jpg",
+     "sm": "assets/rooms/stair-011-sm.jpg",
+     "w": 688,
+     "h": 939,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "stair-case"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-stair-006",
+   "family": "stairs",
+   "name": "Staircase set",
+   "model": "DSW-STAIR-006",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-STAIR-006",
+    "Material": "Made to order",
+    "Use": "Internal",
+    "Size": "Made to order",
+    "Design": "Made to order",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 3500,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/dsw-stair-006.jpg",
+     "sm": "assets/rooms/dsw-stair-006-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "stair-case"
+   ],
+   "yt": []
+  },
+  {
+   "id": "stair-004",
+   "family": "stairs",
+   "name": "Spiral stair set",
+   "model": "STAIR-004",
+   "desc": "",
+   "specs": {
+    "Model": "STAIR-004",
+    "Finish": "Polished",
+    "Use": "Made to order",
+    "Size": "Made to order"
+   },
+   "price": {
+    "value": 2500,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/stair-004.jpg",
+     "sm": "assets/rooms/stair-004-sm.jpg",
+     "w": 1000,
+     "h": 1000,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "stairs-staircases"
+   ],
+   "yt": []
+  },
+  {
+   "id": "crafted-stair-case",
+   "family": "stairs",
+   "name": "Crafted stair case",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 1495,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/crafted-stair-case.jpg",
+     "sm": "assets/rooms/crafted-stair-case-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "stairs-staircases"
+   ],
+   "yt": []
+  },
+  {
+   "id": "staircase-sets",
+   "family": "stairs",
+   "name": "Staircase sets",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 2635,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/staircase-sets.jpg",
+     "sm": "assets/rooms/staircase-sets-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "stairs-staircases"
+   ],
+   "yt": []
+  },
+  {
+   "id": "stair-010",
+   "family": "stairs",
+   "name": "Circular stairs",
+   "model": "STAIR-010",
+   "desc": "Staircases may be all sorts sizes and arrangements (with or without landings etc) to suit different properties but the main parts which go up to make any stair case are fairly common. A typical staircase is illustrated below with the main parts identified.",
+   "specs": {
+    "Model": "STAIR-010",
+    "Material": "Solid wood",
+    "Finish": "Customize",
+    "Use": "Home",
+    "Size": "Customize"
+   },
+   "price": {
+    "value": 2150,
+    "unit": "running feet"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/stair-010.jpg",
+     "sm": "assets/rooms/stair-010-sm.jpg",
+     "w": 755,
+     "h": 1000,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "spiral-staircase"
+   ],
+   "yt": []
+  },
+  {
+   "id": "furniture-for-office",
+   "family": "office",
+   "name": "Furniture for office",
+   "model": "",
+   "desc": "Offering a vast assortment of office furniture from chairs & tables to cabinets and more. The array offered is the right blend of creative genuineness and space management. Use of seasoned wood like sheesham, ivory coast teak, Nagpur-teak, rose wood, white cedar, maple, white ash, steam beech, sal, champ, mango, meranti etc., enables us to deliver variety, in terms of designs, cost and quality. Thus meeting the demands of buyers from different segment. Our array of furniture is widely popular amongst international buyers and importers for superior quality & variety.",
+   "specs": {
+    "Material": "Solid wood",
+    "Use": "Internal"
+   },
+   "price": {
+    "value": 3467,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/furniture-for-office.jpg",
+     "sm": "assets/rooms/furniture-for-office-sm.jpg",
+     "w": 1000,
+     "h": 564,
+     "cut": false,
+     "studio": false
+    },
+    {
+     "src": "assets/rooms/furniture-for-office-2.jpg",
+     "sm": "assets/rooms/furniture-for-office-2-sm.jpg",
+     "w": 1000,
+     "h": 564,
+     "cut": false,
+     "studio": false
+    },
+    {
+     "src": "assets/rooms/furniture-for-office-3.jpg",
+     "sm": "assets/rooms/furniture-for-office-3-sm.jpg",
+     "w": 1000,
+     "h": 796,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "office-furniture"
+   ],
+   "yt": [
+    "06ANa3_pRgE"
+   ]
+  },
+  {
+   "id": "executive-office-furniture",
+   "family": "office",
+   "name": "Executive office furniture",
+   "model": "",
+   "desc": "Offering a vast assortment of office furniture from chairs & tables to cabinets and more. The array offered is the right blend of creative genuineness and space management. Use of seasoned wood like sheesham, ivory coast teak, Nagpur-teak, rose wood, white cedar, maple, white ash, steam beech, sal, champ, mango, meranti etc., enables us to deliver variety, in terms of designs, cost and quality. Thus meeting the demands of buyers from different segment. Our array of modern office furniture is widely popular amongst international buyers and importers for superior quality & variety.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Use": "Internal",
+    "Size": "Made to order",
+    "Design": "Made to order",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 298500,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/executive-office-furniture.jpg",
+     "sm": "assets/rooms/executive-office-furniture-sm.jpg",
+     "w": 1000,
+     "h": 783,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "office-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "designer-office-furniture-of08",
+   "family": "office",
+   "name": "Designer office furniture OF08",
+   "model": "",
+   "desc": "Offering a vast assortment of office furniture from chairs & tables to cabinets and more. The array offered is the right blend of creative genuineness and space management. Use of seasoned wood like sheesham, ivory coast teak, Nagpur-teak, rose wood, white cedar, maple, white ash, steam beech, sal, champ, mango, meranti etc., enables us to deliver variety, in terms of designs, cost and quality. Thus meeting the demands of buyers from different segment. Our array of modern office furniture is widely popular amongst international buyers and importers for superior quality & variety.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Use": "Internal",
+    "Design": "Made to order",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 2634,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/designer-office-furniture-of08.jpg",
+     "sm": "assets/rooms/designer-office-furniture-of08-sm.jpg",
+     "w": 1000,
+     "h": 755,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "office-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wooden-table",
+   "family": "office",
+   "name": "Wooden table",
+   "model": "",
+   "desc": "From simple two seater coffee tables to four seater dining sets and from 6 seater to family dining sets of eight seater, we are experts in furniture making. Apart from wooden tables, we also offer variety of sleek tables that are a combination of materials like wood, MDF board, glass, steel etc.",
+   "specs": {
+    "Material": "NATURAL WOOD",
+    "Size": "6 ft * 3 ft",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 48000,
+    "unit": "piece"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/wooden-table.jpg",
+     "sm": "assets/rooms/wooden-table-sm.jpg",
+     "w": 1000,
+     "h": 563,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "office-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "furniture-for-office-of09",
+   "family": "office",
+   "name": "Furniture for office OF09",
+   "model": "",
+   "desc": "Offering a vast assortment of office furniture from chairs & tables to cabinets and more. The array offered is the right blend of creative genuineness and space management. Use of seasoned wood like sheesham, ivory coast teak, Nagpur-teak, rose wood, white cedar, maple, white ash, steam beech, sal, champ, mango, meranti etc., enables us to deliver variety, in terms of designs, cost and quality. Thus meeting the demands of buyers from different segment. Our array of modern office furniture is widely popular amongst international buyers and importers for superior quality & variety.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Finish": "Made to order",
+    "Use": "Internal",
+    "Design": "Made to order",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 3500,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/furniture-for-office-of09.jpg",
+     "sm": "assets/rooms/furniture-for-office-of09-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "office-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "wood-official-furniture",
+   "family": "office",
+   "name": "Wood official furniture",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 3475,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/wood-official-furniture.jpg",
+     "sm": "assets/rooms/wood-official-furniture-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "office-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "office-furniture-set-of07",
+   "family": "office",
+   "name": "Office furniture set OF07",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 2445,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/office-furniture-set-of07.jpg",
+     "sm": "assets/rooms/office-furniture-set-of07-sm.jpg",
+     "w": 1000,
+     "h": 1000,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "office-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "official-furniture",
+   "family": "office",
+   "name": "Official furniture",
+   "model": "",
+   "desc": "",
+   "specs": {},
+   "price": {
+    "value": 2465,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/official-furniture.jpg",
+     "sm": "assets/rooms/official-furniture-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "office-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "modern-office-furniture",
+   "family": "office",
+   "name": "Modern office furniture",
+   "model": "",
+   "desc": "Offering a vast assortment of office furniture from chairs & tables to cabinets and more. The array offered is the right blend of creative genuineness and space management. Use of seasoned wood like sheesham, ivory coast teak, Nagpur-teak, rose wood, white cedar, maple, white ash, steam beech, sal, champ, mango, meranti etc., enables us to deliver variety, in terms of designs, cost and quality. Thus meeting the demands of buyers from different segment. Our array of modern office furniture is widely popular amongst international buyers and importers for superior quality & variety.",
+   "specs": {
+    "Material": "Engineered Wood",
+    "Shape": "L Shaped"
+   },
+   "price": {
+    "value": 3316,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/modern-office-furniture.jpg",
+     "sm": "assets/rooms/modern-office-furniture-sm.jpg",
+     "w": 1000,
+     "h": 604,
+     "cut": false,
+     "studio": true
+    },
+    {
+     "src": "assets/rooms/modern-office-furniture-2.jpg",
+     "sm": "assets/rooms/modern-office-furniture-2-sm.jpg",
+     "w": 1000,
+     "h": 604,
+     "cut": false,
+     "studio": true
+    },
+    {
+     "src": "assets/rooms/modern-office-furniture-3.jpg",
+     "sm": "assets/rooms/modern-office-furniture-3-sm.jpg",
+     "w": 1000,
+     "h": 604,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "office-furniture"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-452b",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DS-452B",
+   "desc": "Made from 100% seasoned & chemically treated wood sheesham, ivory coast teak, Nagpur teak, rose wood, white cedar, maple, white ash, steam beech, sal, champ, mango, meranti etc. by seasoning and chemical treatment plant, CNC & automatic machines.",
+   "specs": {
+    "Model": "DS-452B",
+    "Wood": "Teak Wood",
+    "Finish": "Polished",
+    "Use": "Home",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 626,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-452b.jpg",
+     "sm": "assets/doors/ds-452b-sm.jpg",
+     "w": 452,
+     "h": 1000,
+     "cut": false
+    },
+    {
+     "src": "assets/doors/ds-452b-2.webp",
+     "sm": "assets/doors/ds-452b-2-sm.webp",
+     "w": 236,
+     "h": 500,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": [
+    "v64RfdKDYkk"
+   ]
+  },
+  {
+   "id": "fine-timber-logs",
+   "family": "timber",
+   "name": "Fine timber logs",
+   "model": "",
+   "desc": "D.S. Doors is a well known timber trader from India. Our well laid facility backs us to process timber and supply in abundance. In compliance to code of processing & trading, we have installed timber processing plant with boilers and oil pumps for effective seasonings, horizontal trolley-saw-machine & vertical-saw-machine for log sawing, vacuum pressure system, chemical-treatment-plant and other required facilities. We hold good Raw Material Stocks so as to meet the market needs within less lead time.",
+   "specs": {
+    "Thickness": "Made to order",
+    "Use": "Internal",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 5100,
+    "unit": "cu ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/fine-timber-logs.jpg",
+     "sm": "assets/rooms/fine-timber-logs-sm.jpg",
+     "w": 1000,
+     "h": 1000,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-446",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DS-446",
+   "desc": "Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DS-446",
+    "Thickness": "40 mm",
+    "Wood": "All Solid Wood",
+    "Position": "Made to order",
+    "Use": "Made to order",
+    "Size": "Made to order",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 896,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-446.jpg",
+     "sm": "assets/doors/ds-446-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-504",
+   "family": "panel",
+   "name": "Heavy panel doors",
+   "model": "DS-504",
+   "desc": "Solid Wooden Panelling Door Made in All Types of Wood as per requirement. Size and colour also will be as per requirement.",
+   "specs": {
+    "Model": "DS-504",
+    "Material": "Solid wood",
+    "Finish": "Polished",
+    "Design": "Standard",
+    "Shape": "Made to order"
+   },
+   "price": {
+    "value": 1116,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-504.jpg",
+     "sm": "assets/doors/ds-504-sm.jpg",
+     "w": 504,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-430",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DS-430",
+   "desc": "These wooden panel doors are suitable for your bedrooms and bathrooms. Solid Wooden Panel Door with One Side Overlap Moulding.",
+   "specs": {
+    "Model": "DS-430",
+    "Thickness": "Made to order",
+    "Material": "Made to order",
+    "Finish": "Made to order",
+    "Position": "Made to order",
+    "Use": "Internal",
+    "Design": "Made to order",
+    "Minimum order": "1 Square Feet"
+   },
+   "price": {
+    "value": 1006,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-430.jpg",
+     "sm": "assets/doors/ds-430-sm.jpg",
+     "w": 447,
+     "h": 1000,
+     "cut": false
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-736",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DS-736",
+   "desc": "Carving wood with high level of symmetry has never been an easy task, thus to deliver quality at par with royal standards and within minimal possible time.",
+   "specs": {
+    "Model": "DS-736",
+    "Finish": "Antique Finish",
+    "Position": "Main Entrance"
+   },
+   "price": {
+    "value": 1255,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-736.webp",
+     "sm": "assets/doors/ds-736-sm.webp",
+     "w": 436,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": [
+    "YfsI8LXDB5M"
+   ]
+  },
+  {
+   "id": "ds-739",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DS-739",
+   "desc": "",
+   "specs": {
+    "Model": "DS-739"
+   },
+   "price": {
+    "value": 2252,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-739.webp",
+     "sm": "assets/doors/ds-739-sm.webp",
+     "w": 418,
+     "h": 912,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": [
+    "556HyxMLpdM"
+   ]
+  },
+  {
+   "id": "dsw-614-2",
+   "family": "panel",
+   "name": "Wood paneling doors",
+   "model": "DSW-614",
+   "desc": "These doors are made using different types of wood such as sheesham, ivory coast teak, Nagpur-teak, rose wood, white cedar, maple, white ash, steam beech, sal and others as per the buyer's requirement.",
+   "specs": {
+    "Model": "DSW-614",
+    "Wood": "Sheesham",
+    "Finish": "Polished",
+    "Position": "Main Entrance"
+   },
+   "price": {
+    "value": 1410,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-614-2.webp",
+     "sm": "assets/doors/dsw-614-2-sm.webp",
+     "w": 444,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-735-2",
+   "family": "carved",
+   "name": "Wood carved doors",
+   "model": "DSW-735",
+   "desc": "",
+   "specs": {
+    "Model": "DSW-735"
+   },
+   "price": {
+    "value": 1993,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-735-2.webp",
+     "sm": "assets/doors/dsw-735-2-sm.webp",
+     "w": 417,
+     "h": 930,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": [
+    "YfsI8LXDB5M"
+   ]
+  },
+  {
+   "id": "fine-timber",
+   "family": "timber",
+   "name": "Fine timber",
+   "model": "",
+   "desc": "",
+   "specs": {
+    "Shape": "All shape"
+   },
+   "price": {
+    "value": 6100,
+    "unit": "cu ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/fine-timber.jpg",
+     "sm": "assets/rooms/fine-timber-sm.jpg",
+     "w": 944,
+     "h": 944,
+     "cut": false,
+     "studio": true
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-531",
+   "family": "panel",
+   "name": "Heavy panel doors",
+   "model": "DS-531",
+   "desc": "",
+   "specs": {
+    "Model": "DS-531"
+   },
+   "price": {
+    "value": 880,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-531.webp",
+     "sm": "assets/doors/ds-531-sm.webp",
+     "w": 418,
+     "h": 925,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": []
+  },
+  {
+   "id": "dsw-622-2",
+   "family": "panel",
+   "name": "Wooden paneling doors",
+   "model": "DSW-622",
+   "desc": "These doors are made using different types of wood such as sheesham, ivory coast teak, Nagpur-teak, rose wood, white cedar, maple, white ash, steam beech, sal and others as per the buyer's requirement.",
+   "specs": {
+    "Model": "DSW-622"
+   },
+   "price": {
+    "value": 881,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/dsw-622-2.webp",
+     "sm": "assets/doors/dsw-622-2-sm.webp",
+     "w": 422,
+     "h": 1000,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": []
+  },
+  {
+   "id": "ds-459b",
+   "family": "panel",
+   "name": "Wooden panel doors",
+   "model": "DS-459B",
+   "desc": "Aesthetically pleasing, economical and durable is our array of Wooden Paneling Doors.",
+   "specs": {
+    "Model": "DS-459B"
+   },
+   "price": {
+    "value": 799,
+    "unit": "sq ft"
+   },
+   "images": [
+    {
+     "src": "assets/doors/ds-459b.webp",
+     "sm": "assets/doors/ds-459b-sm.webp",
+     "w": 457,
+     "h": 944,
+     "cut": true
+    }
+   ],
+   "pages": [
+    "timber-and-traders"
+   ],
+   "yt": []
+  },
+  {
+   "id": "timber",
+   "family": "timber",
+   "name": "Timber",
+   "model": "",
+   "desc": "We are dealing in best quality wood.",
+   "specs": {
+    "Wood": "Teak"
+   },
+   "price": {
+    "value": 6850,
+    "unit": "cu ft"
+   },
+   "images": [
+    {
+     "src": "assets/rooms/timber.jpg",
+     "sm": "assets/rooms/timber-sm.jpg",
+     "w": 1000,
+     "h": 563,
+     "cut": false,
+     "studio": false
+    }
+   ],
+   "pages": [
+    "new-items"
+   ],
+   "yt": []
+  }
+ ]
+}

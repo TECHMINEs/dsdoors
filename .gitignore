@@ -1,0 +1,14 @@
+Source material/
+Logos/
+src/banned.txt
+tools/*/out/
+
+.DS_Store
+Thumbs.db
+.env*
+node_modules/
+__pycache__/
+*.log
+*.bak
+*-copy.*
+*.zip

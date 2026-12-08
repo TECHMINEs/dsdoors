@@ -1,0 +1,63 @@
+# id	source	crop l,t,r,b (px of the original, blank = all)	lift	warm	colour
+cnc	c2cb65cb	0,250,2000,1375	.35	0
+beams	extra/beams-clean.png	200,40,1600,828	.05	0
+fingerjoint	extra/yt-fingerjoint.jpg	0,0,1280,720	.05	0
+sunpanel	137a0f19	0,0,1080,720	.05	0
+showroom	748a6f3e	0,0,1280,720	.25	-.15
+team	92321c44		.0	0
+award	f05561ea	4,6,684,470	.1	0
+directors	0643d62b	60,20,1000,683	.04	-.2
+building	extra/tower-clean.png	0,20,1094,840	0	0	1.04
+hall	extra/lobby-glass-chandelier.jpg		.12	-.2
+walnut	extra/bedroom-walnut-site.jpg	0,0,1600,900	.1	0
+kitchen-dark	bbc04868	0,60,2000,1339	.12	-.35
+kitchen-zebrano	2f65fc4f	20,20,1480,840	0	-.1	.78
+kitchen-island	35a07db9	20,10,1990,1250	.05	-.35
+kitchen-white	78e89766	20,10,1990,1250	.0	0
+bed-rose	4a2dad6a	60,120,1960,1400	.05	0
+bed-float	70a4e42d	60,120,1010,680	.05	0
+dining-white	52b40c9a	0,90,2000,1420	.1	-.2
+dining-carved	7cdbeb8f	0,20,1024,679	.14	-.2
+dining-walnut	2a0230b2	30,60,1024,650	.05	-.1
+dining-scallop	7649d6e9	60,30,980,640	.05	0
+dining-ladder	22618cdf	60,90,1000,720	.16	-.1
+sofa-set	8759c3b0	20,90,1010,620	.08	-.85	1
+wardrobe-carved	83a84e63	0,0,978,1449	0	0
+wardrobe-flower	d457e488	30,20,900,720	.08	-.7	1
+dresser	5674e691	40,20,1440,1980	.03	-.1
+table-slab	fc520b73	0,86,1280,720	.1	0
+stair-dark	a9b6ca2b	0,120,688,939	.1	-.1
+roomdoor	e876d0ac		.05	0
+sofa-teak	20fc943a		0	0
+# from the 2025-26 catalogue
+kitchen-108	catalogue-2025/cut/kitchen-108.png		.04	0
+kitchen-109	catalogue-2025/cut/kitchen-109.png		.04	0
+kitchen-110	catalogue-2025/cut/kitchen-110.png		.04	0
+kitchen-111	catalogue-2025/cut/kitchen-111.png		.04	0
+wardrobe-222	catalogue-2025/cut/wardrobe-222.png		.04	0
+wardrobe-219	catalogue-2025/cut/wardrobe-219.png		.04	0
+wardrobe-223	catalogue-2025/cut/wardrobe-223.png		.04	0
+wardrobe-221	catalogue-2025/cut/wardrobe-221.png		.04	0
+wardrobe-208	catalogue-2025/cut/wardrobe-208.png		.04	0
+sofa-058	catalogue-2025/cut/sofa-058.png		.04	0
+sofa-042	catalogue-2025/cut/sofa-042.png		.04	0
+sofa-045	catalogue-2025/cut/sofa-045.png		.04	0
+bed-060	catalogue-2025/cut/bed-060.png		.04	0
+bed-061	catalogue-2025/cut/bed-061.png		.04	0
+dining-054	catalogue-2025/cut/dining-054.png		.04	0
+dining-034	catalogue-2025/cut/dining-034.png		.04	0
+dining-035	catalogue-2025/cut/dining-035.png		.04	0
+vanity-301	catalogue-2025/cut/vanity-301.png		.04	0
+dressing-033	catalogue-2025/cut/dressing-033.png		.04	0
+tv-025	catalogue-2025/cut/tv-025.png		.04	0
+tv-026	catalogue-2025/cut/tv-026.png		.04	0
+stall	catalogue-2025/cut/stall.png		.04	0
+stairs-009	catalogue-2025/cut/stairs-009.png		.04	0
+cladding	From Downloads/Photos/20260305_151241_IMG_4515.JPG	1014,3300,3260,4900	.1		
+workshop	Client 2026-12-07/workshop.jpg	150,0,1326,735	.2	6	1.16
+router	Client 2026-12-07/cnc-router-clean.png	442,100,1560,799	.06	0	1.12
+router-bed	Client 2026-12-07/cnc-router-2-clean.png	62,470,900,1518	.1	0	1.14
+polishing	Client 2026-12-07/polishing-clean.png	0,0,1280,704	.16	4	1.1
+joint	Client 2026-12-07/frame-joint-clean.png	0,110,720,1244	.04	0	1.06
+kot	Client 2026-12-07/kot-factory-clean.png		.12	-.35	1.1
+bronze	Client 2026-12-07/bronze-slat-door.webp		.1	0	1.04
